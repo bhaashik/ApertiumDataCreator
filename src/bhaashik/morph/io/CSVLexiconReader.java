@@ -30,6 +30,9 @@ public class CSVLexiconReader implements LexiconReader {
                 }
 
                 String lemma = parts[0].trim();
+                if (lemma.isEmpty()) {
+                    continue; // A blank lemma can generate an empty FST input.
+                }
                 String specificParadigm = parts[2].trim();
                 String paradigmCategory = parts[3].trim();
 
