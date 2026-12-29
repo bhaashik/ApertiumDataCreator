@@ -80,33 +80,6 @@ public class ApertiumMonodixWriter implements DictionaryWriter {
         this.vibhaktiHandling = handling;
     }
 
-    /**
-     * Helper class to represent a unique pardef with stem/suffix split.
-     */
-    private static class PardefInfo {
-        final String pardefName;      // Format: stem/lemma_suffix__category
-        final String stem;
-        final String lemmaSuffix;
-        final String categoryName;
-        final SpecificParadigm paradigm;
-        final ParCatFeatureStructures featureStructures;
-
-        PardefInfo(String stem, String lemmaSuffix, String categoryName,
-                   SpecificParadigm paradigm, ParCatFeatureStructures featureStructures) {
-            this.stem = stem;
-            this.lemmaSuffix = lemmaSuffix;
-            this.categoryName = categoryName;
-            // Format: stem/suffix__category (or just stem__category if suffix is empty)
-            if (lemmaSuffix.isEmpty()) {
-                this.pardefName = stem + "__" + categoryName;
-            } else {
-                this.pardefName = stem + "/" + lemmaSuffix + "__" + categoryName;
-            }
-            this.paradigm = paradigm;
-            this.featureStructures = featureStructures;
-        }
-    }
-
     @Override
     public void writeDictionary(File outputFile, List<ParadigmCategory> categories,
                                ParadigmCategoryToFSSetMap fsMap, List<LexiconEntry> lexicon) throws IOException {
@@ -121,263 +94,115 @@ public class ApertiumMonodixWriter implements DictionaryWriter {
 
             writeSymbolDefinitions(writer, fsMap);
 
-            // CORRECT APPROACH: One pardef per paradigm category with stem/suffix naming
-            writeParadigmDefinitionsWithStemSuffix(writer, categories, fsMap);
-
-            // Extract stems for lexicon entries and write with stem-only format
-            writeMainSectionWithStems(writer, categories, lexicon);
-
+            writePatterns(writer, categories, fsMap, lexicon);
             writeFooter(writer);
         }
 
         System.out.println("✓ Exported Apertium monodix to: " + outputFile.getAbsolutePath());
     }
 
-    /**
-     * Helper method to find longest common prefix between two strings.
-     */
-    private int findLCP(String s1, String s2) {
-        int minLen = Math.min(s1.length(), s2.length());
-        int i = 0;
-        while (i < minLen && s1.charAt(i) == s2.charAt(i)) {
-            i++;
+    private record Key(String category, String model) {}
+    private record Rule(int remove, String replacement, String tags) {}
+    private record Pattern(Key key, int width, List<Rule> rules) {}
+    private record Binding(Pattern pattern, String ending) {}
+
+    // Keep the edit for each dialect separately. One irregular variant can
+    // shorten the shared prefix without changing the other variants' edits.
+    private Pattern pattern(Key key, List<SpecificParadigm> models, ParCatFeatureStructures features) {
+        var slots = new ArrayList<>(features.getEntries());
+        List<Rule> rules = new ArrayList<>();
+        int width = 0;
+        for (SpecificParadigm model : models) {
+            List<WordForm> forms = model.getWordForms();
+            if (forms.size() != slots.size()) {
+                System.err.println("Incomplete paradigm " + key + ": " + forms.size() + "/" + slots.size());
+            }
+            for (int i = 0; i < forms.size(); i++) {
+                String tags = generateTagsFromFeatureStructure(slots.get(i).getFeatureStructure());
+                for (String variant : forms.get(i).getVariants()) {
+                    if (variant.equals("-")) continue;
+                    int prefix = stemExtractor.extract(key.model(), variant).getStem().length();
+                    int remove = key.model().length() - prefix;
+                    width = Math.max(width, remove);
+                    rules.add(new Rule(remove, variant.substring(prefix), tags));
+                }
+            }
         }
-        return i;
+        return new Pattern(key, width, rules);
     }
 
-    /**
-     * Extracts stem from a paradigm by finding the longest common prefix of ALL its word forms.
-     * This is the correct approach according to Apertium best practices.
-     *
-     * @param paradigm the paradigm to extract stem from
-     * @return the stem (common prefix of all word forms)
-     */
-    private String extractStemFromParadigm(SpecificParadigm paradigm) {
-        if (paradigm == null || paradigm.getWordForms().isEmpty()) {
-            return "";
-        }
-
-        // Start with the lemma as the initial stem candidate
-        String stem = paradigm.getLemma().getLemmaString();
-
-        // Find longest common prefix with all word forms
-        for (WordForm wf : paradigm.getWordForms()) {
-            for (String variant : wf.getVariants()) {
-                if (variant != null && !variant.isEmpty()) {
-                    int lcp = findLCP(stem, variant);
-                    stem = stem.substring(0, lcp);
-                }
-            }
-        }
-
-        return stem;
+    private Binding bind(Pattern pattern, String lemma) {
+        // A model can apply to a lemma with a different ending. Share a
+        // definition only when its lexical suffix reconstructs that lemma.
+        int start = Math.max(0, lemma.length() - pattern.width());
+        return new Binding(pattern, lemma.substring(start));
     }
 
-    /**
-     * NEW CORRECT APPROACH: Extracts stems for all lexicon entries and groups them by
-     * unique stem/suffix/category combinations.
-     *
-     * This implements the Apertium standard format where:
-     * - Each pardef represents a unique stem/suffix split pattern
-     * - Multiple lexicon entries can share the same pardef if they have the same stem/suffix/category
-     *
-     * @param categories list of paradigm categories
-     * @param fsMap feature structure map
-     * @param lexicon list of lexicon entries
-     * @return map of pardef name → PardefInfo with grouped entries
-     */
-    private Map<String, PardefInfo> extractStemsAndGroupPardefs(
-            List<ParadigmCategory> categories, ParadigmCategoryToFSSetMap fsMap,
-            List<LexiconEntry> lexicon) {
-
-        // Map: pardef name → PardefInfo (using inner class)
-        Map<String, PardefInfo> pardefs = new LinkedHashMap<>();
-
-        // Create lookup maps for efficiency
-        Map<String, ParadigmCategory> categoryMap = new HashMap<>();
-        for (ParadigmCategory cat : categories) {
-            categoryMap.put(cat.getCategoryName(), cat);
-        }
-
-        // Extract stem for each paradigm category (cache for reuse)
-        Map<String, String> categoryStemMap = new HashMap<>();
-        for (ParadigmCategory category : categories) {
-            if (!category.getParadigms().isEmpty()) {
-                SpecificParadigm paradigm = category.getParadigms().get(0);
-                String stem = extractStemFromParadigm(paradigm);
-                categoryStemMap.put(category.getCategoryName(), stem);
+    private void writePatterns(FileWriter writer, List<ParadigmCategory> categories,
+                               ParadigmCategoryToFSSetMap features, List<LexiconEntry> lexicon) throws IOException {
+        Map<Key, List<SpecificParadigm>> groups = new LinkedHashMap<>();
+        for (var category : categories) {
+            for (var model : category.getParadigms()) {
+                Key key = new Key(category.getCategoryName(), model.getLemma().getLemmaString());
+                groups.computeIfAbsent(key, k -> new ArrayList<>()).add(model);
             }
         }
-
-        // Process each lexicon entry
-        for (LexiconEntry entry : lexicon) {
-            String lemma = entry.getLemma();
-            String categoryName = entry.getParadigmCategory();
-
-            ParadigmCategory category = categoryMap.get(categoryName);
-            if (category == null || category.getParadigms().isEmpty()) {
-                System.out.println("⚠ Warning: No paradigm found for category: " + categoryName);
-                continue;
-            }
-
-            ParCatFeatureStructures parCatFS = fsMap.getParadigmCategoryFSSet(categoryName);
-            if (parCatFS == null) {
-                System.out.println("⚠ Warning: No feature structures for category: " + categoryName);
-                continue;
-            }
-
-            // Get the paradigm's stem pattern
-            String paradigmStem = categoryStemMap.get(categoryName);
-            if (paradigmStem == null) {
-                paradigmStem = "";
-            }
-
-            // Calculate stem for this lexicon entry
-            // Strategy: use the same stem length ratio as the paradigm
-            SpecificParadigm paradigm = category.getParadigms().get(0);
-            String paradigmLemma = paradigm.getLemma().getLemmaString();
-
-            String entryStem;
-            String entryLemmaSuffix;
-
-            if (paradigmStem.isEmpty()) {
-                // Paradigm has no stem (all suffix) - use full lemma as suffix
-                entryStem = "";
-                entryLemmaSuffix = lemma;
-            } else if (paradigmStem.equals(paradigmLemma)) {
-                // Paradigm has no suffix (all stem) - use full lemma as stem
-                entryStem = lemma;
-                entryLemmaSuffix = "";
-            } else {
-                // Calculate stem length based on paradigm's ratio
-                int paradigmStemLen = paradigmStem.length();
-                int paradigmLemmaLen = paradigmLemma.length();
-
-                // Apply same split ratio to lexicon entry
-                // But ensure the split point makes sense for this entry
-                if (lemma.length() >= paradigmStemLen) {
-                    entryStem = lemma.substring(0, paradigmStemLen);
-                    entryLemmaSuffix = lemma.substring(paradigmStemLen);
-                } else {
-                    // Entry is shorter than paradigm stem - use full lemma as stem
-                    entryStem = lemma;
-                    entryLemmaSuffix = "";
-                }
-            }
-
-            // Store stem and suffix in the entry for later use
-            entry.setStem(entryStem);
-            entry.setLemmaSuffix(entryLemmaSuffix);
-
-            // Generate pardef name: stem/lemmaSuffix__category
-            String pardefName = entry.getPardefName();
-            if (pardefName == null) {
-                System.out.println("⚠ Warning: Could not generate pardef name for entry: " + lemma);
-                continue;
-            }
-
-            // Group entries by pardef name
-            if (!pardefs.containsKey(pardefName)) {
-                PardefInfo pardefInfo = new PardefInfo(
-                        entryStem, entryLemmaSuffix, categoryName, paradigm, parCatFS);
-                pardefs.put(pardefName, pardefInfo);
-            }
+        Map<Key, Pattern> patterns = new LinkedHashMap<>();
+        Map<Binding, String> names = new LinkedHashMap<>();
+        Set<Key> standalone = new LinkedHashSet<>();
+        for (var group : groups.entrySet()) {
+            Key key = group.getKey();
+            Pattern p = pattern(key, group.getValue(), features.getParadigmCategoryFSSet(key.category()));
+            if (p.rules().isEmpty()) continue;
+            patterns.put(key, p);
+            standalone.add(key);
+            Binding b = bind(p, key.model());
+            String stem = key.model().substring(0, key.model().length() - b.ending().length());
+            names.put(b, stem + "/" + b.ending() + "__" + key.category());
         }
 
-        System.out.println("✓ Grouped " + lexicon.size() + " entries into " + pardefs.size() + " unique pardefs");
+        Map<Key, Integer> missing = new LinkedHashMap<>();
+        for (var entry : lexicon) {
+            Key key = new Key(entry.getParadigmCategory(), entry.getSpecificParadigm());
+            Pattern p = patterns.get(key);
+            if (p == null) {
+                missing.merge(key, 1, Integer::sum);
+                continue;
+            }
+            if (entry.getLemma().equals(key.model())) standalone.remove(key);
+            Binding b = bind(p, entry.getLemma());
+            names.computeIfAbsent(b, k -> key.model() + "#edit" + names.size() + "__" + key.category());
+        }
+        missing.forEach((k, n) -> System.err.println("Unresolved " + k + ": " + n));
 
-        return pardefs;
+        writer.write("  <pardefs>\n");
+        for (var def : names.entrySet()) {
+            Binding b = def.getKey();
+            String ending = b.ending();
+            writer.write("    <pardef n=\"" + escapeXml(def.getValue()) + "\">\n");
+            for (Rule rule : b.pattern().rules()) {
+                String left = ending.substring(0, Math.max(0, ending.length() - rule.remove())) + rule.replacement();
+                writer.write("      <e><p><l>" + escapeXml(left) + "</l><r>" + escapeXml(ending)
+                        + rule.tags() + "</r></p></e>\n");
+            }
+            writer.write("    </pardef>\n");
+        }
+        writer.write("  </pardefs>\n  <section id=\"main\" type=\"standard\">\n");
+        for (var entry : lexicon) {
+            Pattern p = patterns.get(new Key(entry.getParadigmCategory(), entry.getSpecificParadigm()));
+            if (p != null) writeEntry(writer, names, bind(p, entry.getLemma()), entry.getLemma());
+        }
+        // Keep every source model reachable even if absent from the CSV.
+        for (Key key : standalone) {
+            writeEntry(writer, names, bind(patterns.get(key), key.model()), key.model());
+        }
+        writer.write("  </section>\n");
     }
 
-    /**
-     * OLD APPROACH - Generates PardefInfo for each unique stem/suffix combination in the lexicon.
-     * This creates too many pardefs (one per lexicon entry) - NOT RECOMMENDED.
-     */
-    private Map<String, PardefInfo> generatePardefInfoForLexicon(
-            List<ParadigmCategory> categories, ParadigmCategoryToFSSetMap fsMap,
-            List<LexiconEntry> lexicon) {
-
-        Map<String, PardefInfo> pardefs = new LinkedHashMap<>();
-
-        // Create a lookup map for categories
-        Map<String, ParadigmCategory> categoryMap = new HashMap<>();
-        for (ParadigmCategory cat : categories) {
-            categoryMap.put(cat.getCategoryName(), cat);
-        }
-
-        for (LexiconEntry entry : lexicon) {
-            String lemma = entry.getLemma();
-            String categoryName = entry.getParadigmCategory();
-
-            ParadigmCategory category = categoryMap.get(categoryName);
-            if (category == null || category.getParadigms().isEmpty()) {
-                System.out.println("⚠ Warning: No paradigm found for category: " + categoryName);
-                continue;
-            }
-
-            ParCatFeatureStructures parCatFS = fsMap.getParadigmCategoryFSSet(categoryName);
-            if (parCatFS == null) {
-                System.out.println("⚠ Warning: No feature structures for category: " + categoryName);
-                continue;
-            }
-
-            // Use first paradigm as template (could match by specific paradigm name if needed)
-            SpecificParadigm paradigm = category.getParadigms().get(0);
-            String paradigmLemma = paradigm.getLemma().getLemmaString();
-
-            // Extract stem by finding longest common prefix of lexicon lemma and paradigm lemma
-            // This handles cases where the lexicon lemma should follow the same morphological
-            // pattern as the paradigm template
-            int lemmaLCP = findLCP(lemma, paradigmLemma);
-
-            String entryStem;
-            String entryLemmaSuffix;
-
-            // If there's meaningful overlap (at least 2 characters) between lexicon and paradigm lemmas,
-            // use paradigm's stem-suffix ratio. Otherwise, treat lexicon lemma as non-decomposable.
-            if (lemmaLCP >= 2 && lemmaLCP < Math.min(lemma.length(), paradigmLemma.length())) {
-                // Calculate paradigm's stem from its own lemma and inflected forms
-                String paradStem = paradigmLemma;
-                for (WordForm wf : paradigm.getWordForms()) {
-                    for (String variant : wf.getVariants()) {
-                        int lcp = findLCP(paradStem, variant);
-                        paradStem = paradStem.substring(0, lcp);
-                    }
-                }
-
-                // Apply similar stem-suffix split to lexicon lemma
-                int paradStemLen = paradStem.length();
-                if (paradStemLen > 0 && paradStemLen < lemma.length()) {
-                    entryStem = lemma.substring(0, paradStemLen);
-                    entryLemmaSuffix = lemma.substring(paradStemLen);
-                } else {
-                    // Paradigm stem extraction failed, use full lemma
-                    entryStem = lemma;
-                    entryLemmaSuffix = "";
-                }
-            } else {
-                // No morphological relationship - use full lemma as stem
-                entryStem = lemma;
-                entryLemmaSuffix = "";
-            }
-
-            // Generate unique pardef name for this entry
-            String pardefName;
-            if (entryLemmaSuffix.isEmpty()) {
-                pardefName = entryStem + "__" + categoryName;
-            } else {
-                pardefName = entryStem + "/" + entryLemmaSuffix + "__" + categoryName;
-            }
-
-            if (!pardefs.containsKey(pardefName)) {
-                PardefInfo pardefInfo = new PardefInfo(
-                    entryStem, entryLemmaSuffix, categoryName, paradigm, parCatFS);
-                pardefs.put(pardefName, pardefInfo);
-            }
-        }
-
-        System.out.println("✓ Generated " + pardefs.size() + " unique pardefs for " + lexicon.size() + " lexicon entries");
-        return pardefs;
+    private void writeEntry(FileWriter writer, Map<Binding, String> names, Binding b, String lemma) throws IOException {
+        String stem = lemma.substring(0, lemma.length() - b.ending().length());
+        writer.write("    <e lm=\"" + escapeXml(lemma) + "\"><i>" + escapeXml(stem)
+                + "</i><par n=\"" + escapeXml(names.get(b)) + "\"/></e>\n");
     }
 
     private void writeHeader(FileWriter writer) throws IOException {
@@ -392,7 +217,7 @@ public class ApertiumMonodixWriter implements DictionaryWriter {
     private void writeAlphabet(FileWriter writer, Set<Character> alphabet) throws IOException {
         writer.write("  <alphabet>");
         for (Character c : alphabet) {
-            writer.write(c.toString());
+            writer.write(escapeXml(c.toString()));
         }
         writer.write("</alphabet>\n\n");
     }
@@ -427,7 +252,7 @@ public class ApertiumMonodixWriter implements DictionaryWriter {
             for (SpecificParadigm paradigm : category.getParadigms()) {
                 collectAdditionalChars(alphabet, additionalChars, paradigm.getLemma().getLemmaString());
                 for (WordForm wf : paradigm.getWordForms()) {
-                    collectAdditionalChars(alphabet, additionalChars, wf.getForm());
+                    for (String v : wf.getVariants()) collectAdditionalChars(alphabet, additionalChars, v);
                 }
             }
         }
@@ -507,143 +332,9 @@ public class ApertiumMonodixWriter implements DictionaryWriter {
             }
             // Also add the value if it's not just a flag like 'y'
             if (!value.isEmpty() && !value.equals("y") && !value.equals("n")) {
-                symbols.add(value);
+                symbols.add(key + "_" + value);
             }
         }
-    }
-
-    /**
-     * NEW: Writes paradigm definitions with proper stem/suffix split format.
-     */
-    private void writeParadigmDefinitionsNew(FileWriter writer, Map<String, PardefInfo> pardefs) throws IOException {
-        writer.write("  <pardefs>\n");
-
-        for (PardefInfo pardefInfo : pardefs.values()) {
-            writeParadigmDefinitionNew(writer, pardefInfo);
-        }
-
-        writer.write("  </pardefs>\n\n");
-    }
-
-    /**
-     * NEW: Writes a single pardef with stem/suffix split and variant support.
-     */
-    private void writeParadigmDefinitionNew(FileWriter writer, PardefInfo pardefInfo) throws IOException {
-        writer.write("    <pardef n=\"" + escapeXml(pardefInfo.pardefName) + "\">\n");
-
-        SpecificParadigm paradigm = pardefInfo.paradigm;
-        String paradigmLemma = paradigm.getLemma().getLemmaString();
-        List<WordForm> wordForms = paradigm.getWordForms();
-        List<FeatureStructureEntry> fsEntries = new ArrayList<>(pardefInfo.featureStructures.getEntries());
-
-        int formCount = Math.min(wordForms.size(), fsEntries.size());
-
-        for (int i = 0; i < formCount; i++) {
-            WordForm wf = wordForms.get(i);
-            FeatureStructureEntry fsEntry = fsEntries.get(i);
-            FeatureStructure fs = fsEntry.getFeatureStructure();
-
-            // Handle variants - generate multiple <e> entries for each variant
-            for (String variant : wf.getVariants()) {
-                // Extract suffix from this variant relative to the STEM
-                // This ensures <l> is never empty for valid word forms
-                String inflectedSuffix;
-                if (variant.startsWith(pardefInfo.stem)) {
-                    inflectedSuffix = variant.substring(pardefInfo.stem.length());
-                } else {
-                    // Fallback: variant doesn't start with stem, use full variant
-                    // This handles irregular forms
-                    inflectedSuffix = variant;
-                }
-
-                writer.write("      <e>\n");
-                writer.write("        <p>\n");
-
-                // <l> = surface form suffix (for ANALYSIS)
-                writer.write("          <l>" + escapeXml(inflectedSuffix) + "</l>\n");
-
-                // <r> = lemma_suffix + morphological tags (for GENERATION)
-                writer.write("          <r>" + escapeXml(pardefInfo.lemmaSuffix));
-                writer.write(generateTagsFromFeatureStructure(fs));
-                writer.write("</r>\n");
-
-                writer.write("        </p>\n");
-                writer.write("      </e>\n");
-            }
-        }
-
-        writer.write("    </pardef>\n");
-    }
-
-    /**
-     * OLD method - kept for reference, can be removed after testing.
-     */
-    private void writeParadigmDefinitions(FileWriter writer, List<ParadigmCategory> categories,
-                                         ParadigmCategoryToFSSetMap fsMap) throws IOException {
-        writer.write("  <pardefs>\n");
-
-        for (ParadigmCategory category : categories) {
-            String catName = category.getCategoryName();
-            ParCatFeatureStructures parCatFS = fsMap.getParadigmCategoryFSSet(catName);
-
-            if (parCatFS == null || category.getParadigms().isEmpty()) {
-                continue;
-            }
-
-            writeParadigmDefinition(writer, category, parCatFS);
-        }
-
-        writer.write("  </pardefs>\n\n");
-    }
-
-    private void writeParadigmDefinition(FileWriter writer, ParadigmCategory category,
-                                        ParCatFeatureStructures parCatFS) throws IOException {
-
-        String pardefName = category.getCategoryName();
-        writer.write("    <pardef n=\"" + escapeXml(pardefName) + "\">\n");
-
-        // Use first paradigm as template for the category
-        if (category.getParadigms().isEmpty()) {
-            writer.write("    </pardef>\n");
-            return;
-        }
-
-        SpecificParadigm templateParadigm = category.getParadigms().get(0);
-        String lemma = templateParadigm.getLemma().getLemmaString();
-        List<WordForm> wordForms = templateParadigm.getWordForms();
-        List<FeatureStructureEntry> fsEntries = new ArrayList<>(parCatFS.getEntries());
-
-        int formCount = Math.min(wordForms.size(), fsEntries.size());
-
-        for (int i = 0; i < formCount; i++) {
-            WordForm wf = wordForms.get(i);
-            FeatureStructureEntry fsEntry = fsEntries.get(i);
-            FeatureStructure fs = fsEntry.getFeatureStructure();
-
-            // Handle all variants for this word form
-            for (String variant : wf.getVariants()) {
-                // Use stem extraction strategy to get the suffix
-                StemExtractionStrategy.StemAffixResult extraction =
-                    stemExtractor.extract(lemma, variant);
-
-                writer.write("      <e>\n");
-                writer.write("        <p>\n");
-
-                // <l> = surface form suffix (for ANALYSIS: surface → lemma)
-                // If vibhakti is ATTACHED, it's already in the inflected suffix
-                writer.write("          <l>" + escapeXml(extraction.getInflectedSuffix()) + "</l>\n");
-
-                // <r> = morphological tags (for GENERATION: lemma+tags → surface)
-                writer.write("          <r>");
-                writer.write(generateTagsFromFeatureStructure(fs));
-                writer.write("</r>\n");
-
-                writer.write("        </p>\n");
-                writer.write("      </e>\n");
-            }
-        }
-
-        writer.write("    </pardef>\n");
     }
 
     private String generateTagsFromFeatureStructure(FeatureStructure fs) {
@@ -674,6 +365,8 @@ public class ApertiumMonodixWriter implements DictionaryWriter {
         for (Map.Entry<String, String> entry : fs.getAdditionalFeatures().entrySet()) {
             if (!entry.getValue().isEmpty() && entry.getValue().equals("y")) {
                 addTag(tags, entry.getKey());
+            } else if (!entry.getValue().isEmpty() && !entry.getValue().equals("n")) {
+                addTag(tags, entry.getKey() + "_" + entry.getValue());
             }
         }
 
@@ -716,218 +409,6 @@ public class ApertiumMonodixWriter implements DictionaryWriter {
     private void addTag(StringBuilder sb, String value) {
         if (value != null && !value.isEmpty() && !value.equals("0") && !value.equals("any")) {
             sb.append("<s n=\"").append(escapeXml(value)).append("\"/>");
-        }
-    }
-
-    /**
-     * NEW: Writes main section with only stems in <i> tags and proper pardef references.
-     */
-    private void writeMainSectionNew(FileWriter writer, List<LexiconEntry> lexicon,
-                                     Map<String, PardefInfo> pardefs) throws IOException {
-        writer.write("  <section id=\"main\" type=\"standard\">\n");
-
-        for (LexiconEntry entry : lexicon) {
-            String lemma = entry.getLemma();
-            String stem = entry.getStem();
-            String pardefName = entry.getPardefName();
-
-            // Skip entries that don't have stem/suffix computed
-            if (stem == null || pardefName == null) {
-                System.out.println("⚠ Warning: Skipping entry without stem/suffix: " + lemma);
-                continue;
-            }
-
-            // Write lexicon entry using only the stem in <i> tag
-            // Format: <e lm="full_lemma"><i>stem</i><par n="stem/suffix__category"/></e>
-            writer.write("    <e lm=\"" + escapeXml(lemma) + "\">");
-            writer.write("<i>" + escapeXml(stem) + "</i>");
-            writer.write("<par n=\"" + escapeXml(pardefName) + "\"/>");
-            writer.write("</e>\n");
-        }
-
-        writer.write("  </section>\n");
-    }
-
-    /**
-     * OLD method - kept for reference, can be removed after testing.
-     */
-    private void writeMainSection(FileWriter writer, List<LexiconEntry> lexicon) throws IOException {
-        writer.write("  <section id=\"main\" type=\"standard\">\n");
-
-        for (LexiconEntry entry : lexicon) {
-            writer.write("    <e lm=\"" + escapeXml(entry.getLemma()) + "\">\n");
-            writer.write("      <i>" + escapeXml(entry.getLemma()) + "</i>\n");
-            writer.write("      <par n=\"" + escapeXml(entry.getParadigmCategory()) + "\"/>\n");
-            writer.write("    </e>\n");
-        }
-
-        writer.write("  </section>\n");
-    }
-
-    /**
-     * CORRECT APPROACH: Writes paradigm definitions with stem/suffix naming convention.
-     * Based on Bhojpuri Apertium example - one pardef per paradigm category.
-     */
-    private void writeParadigmDefinitionsWithStemSuffix(FileWriter writer, List<ParadigmCategory> categories,
-                                                        ParadigmCategoryToFSSetMap fsMap) throws IOException {
-        writer.write("  <pardefs>\n");
-
-        for (ParadigmCategory category : categories) {
-            String catName = category.getCategoryName();
-            ParCatFeatureStructures parCatFS = fsMap.getParadigmCategoryFSSet(catName);
-
-            if (parCatFS == null || category.getParadigms().isEmpty()) {
-                continue;
-            }
-
-            // Use first paradigm as the prototypical example
-            SpecificParadigm paradigm = category.getParadigms().get(0);
-            String paradigmLemma = paradigm.getLemma().getLemmaString();
-
-            // Extract stem from paradigm's lemma using its word forms
-            String paradigmStem = extractStemFromParadigm(paradigm);
-            String paradigmSuffix = paradigmLemma.substring(paradigmStem.length());
-
-            // Generate pardef name: stem/suffix__category (e.g., "ध/ी__Noun_f")
-            String pardefName;
-            if (paradigmSuffix.isEmpty()) {
-                pardefName = paradigmStem + "/__" + catName;
-            } else if (paradigmStem.isEmpty()) {
-                pardefName = "/" + paradigmSuffix + "__" + catName;
-            } else {
-                pardefName = paradigmStem + "/" + paradigmSuffix + "__" + catName;
-            }
-
-            writeParadigmDefinitionWithName(writer, pardefName, paradigm, parCatFS, paradigmStem, paradigmSuffix);
-        }
-
-        writer.write("  </pardefs>\n\n");
-    }
-
-    /**
-     * Writes a single pardef with the correct stem/suffix format.
-     */
-    private void writeParadigmDefinitionWithName(FileWriter writer, String pardefName,
-                                                  SpecificParadigm paradigm,
-                                                  ParCatFeatureStructures parCatFS,
-                                                  String paradigmStem,
-                                                  String paradigmSuffix) throws IOException {
-        writer.write("    <pardef n=\"" + escapeXml(pardefName) + "\">\n");
-
-        List<WordForm> wordForms = paradigm.getWordForms();
-        List<FeatureStructureEntry> fsEntries = new ArrayList<>(parCatFS.getEntries());
-
-        int formCount = Math.min(wordForms.size(), fsEntries.size());
-
-        for (int i = 0; i < formCount; i++) {
-            WordForm wf = wordForms.get(i);
-            FeatureStructureEntry fsEntry = fsEntries.get(i);
-            FeatureStructure fs = fsEntry.getFeatureStructure();
-
-            // Handle variants
-            for (String variant : wf.getVariants()) {
-                // Extract inflected suffix from variant relative to paradigm stem
-                String inflectedSuffix;
-                if (variant.startsWith(paradigmStem)) {
-                    inflectedSuffix = variant.substring(paradigmStem.length());
-                } else {
-                    inflectedSuffix = variant;
-                }
-
-                writer.write("      <e>\n");
-                writer.write("        <p>\n");
-                writer.write("          <l>" + escapeXml(inflectedSuffix) + "</l>\n");
-                writer.write("          <r>" + escapeXml(paradigmSuffix));
-                writer.write(generateTagsFromFeatureStructure(fs));
-                writer.write("</r>\n");
-                writer.write("        </p>\n");
-                writer.write("      </e>\n");
-            }
-        }
-
-        writer.write("    </pardef>\n");
-    }
-
-    /**
-     * CORRECT APPROACH: Writes lexicon entries with individual stem extraction.
-     * Each entry extracts its own stem and writes it in <i> tag.
-     */
-    private void writeMainSectionWithStems(FileWriter writer, List<ParadigmCategory> categories,
-                                           List<LexiconEntry> lexicon) throws IOException {
-        writer.write("  <section id=\"main\" type=\"standard\">\n");
-
-        // Create category lookup map
-        Map<String, ParadigmCategory> categoryMap = new HashMap<>();
-        for (ParadigmCategory cat : categories) {
-            categoryMap.put(cat.getCategoryName(), cat);
-        }
-
-        // Build pardef name map (category → pardef name)
-        Map<String, String> pardefNameMap = new HashMap<>();
-        for (ParadigmCategory category : categories) {
-            if (category.getParadigms().isEmpty()) continue;
-
-            SpecificParadigm paradigm = category.getParadigms().get(0);
-            String paradigmLemma = paradigm.getLemma().getLemmaString();
-            String paradigmStem = extractStemFromParadigm(paradigm);
-            String paradigmSuffix = paradigmLemma.substring(paradigmStem.length());
-
-            String pardefName;
-            if (paradigmSuffix.isEmpty()) {
-                pardefName = paradigmStem + "/__" + category.getCategoryName();
-            } else if (paradigmStem.isEmpty()) {
-                pardefName = "/" + paradigmSuffix + "__" + category.getCategoryName();
-            } else {
-                pardefName = paradigmStem + "/" + paradigmSuffix + "__" + category.getCategoryName();
-            }
-
-            pardefNameMap.put(category.getCategoryName(), pardefName);
-        }
-
-        // Write lexicon entries
-        for (LexiconEntry entry : lexicon) {
-            String lemma = entry.getLemma();
-            String categoryName = entry.getParadigmCategory();
-
-            ParadigmCategory category = categoryMap.get(categoryName);
-            if (category == null || category.getParadigms().isEmpty()) {
-                continue;
-            }
-
-            // Extract stem for this individual entry
-            String entryStem = extractStemForLexiconEntry(lemma, category);
-            String pardefName = pardefNameMap.get(categoryName);
-
-            if (pardefName == null) {
-                continue;
-            }
-
-            // Write entry with stem-only format
-            writer.write("    <e lm=\"" + escapeXml(lemma) + "\">");
-            writer.write("<i>" + escapeXml(entryStem) + "</i>");
-            writer.write("<par n=\"" + escapeXml(pardefName) + "\"/>");
-            writer.write("</e>\n");
-        }
-
-        writer.write("  </section>\n");
-    }
-
-    /**
-     * Extracts stem for a specific lexicon entry based on its paradigm pattern.
-     */
-    private String extractStemForLexiconEntry(String lemma, ParadigmCategory category) {
-        SpecificParadigm paradigm = category.getParadigms().get(0);
-        String paradigmLemma = paradigm.getLemma().getLemmaString();
-        String paradigmStem = extractStemFromParadigm(paradigm);
-
-        // Calculate suffix length from paradigm
-        int suffixLength = paradigmLemma.length() - paradigmStem.length();
-
-        // Apply same suffix length to the lexicon entry
-        if (suffixLength >= lemma.length()) {
-            return "";  // Entire lemma is suffix
-        } else {
-            return lemma.substring(0, lemma.length() - suffixLength);
         }
     }
 

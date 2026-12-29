@@ -73,6 +73,7 @@ public class DotPFormatParadigmReader implements ParadigmReader {
             throw new IOException("No .p files found in: " + directory);
         }
 
+        java.util.Arrays.sort(pFiles);
         for (File pFile : pFiles) {
             String paradigmCatName = pFile.getName().replace(".p", "");
             int numForms = formCountProvider.getFormCount(paradigmCatName);

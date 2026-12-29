@@ -12,30 +12,23 @@ This API provides a complete framework for:
 
 ## Dependencies
 
-- **Java 8+** - Required for compilation and execution
+- **Java 17+** - Required for compilation and execution
 - **Sanscript Java** - For WX notation and Indic script transliteration
   - Repository: https://github.com/indic-transliteration/sanscript.java
-  - Included in `lib/sanscript-classes/` directory
+  - Compiled into `bin/` by the commands below
 - **JUnit 4.13.2** - For running unit tests (included in `lib/`)
 - **Hamcrest 1.3** - For test assertions (included in `lib/`)
 
 ## Building the Project
 
 ```bash
-# Clone the Sanscript library (already done if lib/sanscript-source exists)
-git clone https://github.com/indic-transliteration/sanscript.java lib/sanscript-source
-
-# Compile Sanscript
-javac -d lib/sanscript-classes lib/sanscript-source/src/main/java/com/wellebee/sanskrit/Sanscript.java
-
-# Compile the main project
-javac -d bin -cp "lib/sanscript-classes" src/bhaashik/morph/**/*.java
-
-# Compile tests (optional)
-javac -d bin -cp "bin:lib/junit-4.13.2.jar:lib/hamcrest-core-1.3.jar:lib/sanscript-classes" test/bhaashik/morph/*.java
-
-# Run tests (optional)
-java -cp "bin:lib/junit-4.13.2.jar:lib/hamcrest-core-1.3.jar:lib/sanscript-classes" org.junit.runner.JUnitCore bhaashik.morph.MonolingualDictionaryTest bhaashik.morph.MorphologicalUnitTest bhaashik.morph.StemExtractionTest bhaashik.morph.TAMMapperTest bhaashik.morph.WXConverterTest
+# From the repository root, use Bash and JDK 17+.
+if [ ! -d lib/sanscript-source ]; then
+    git clone https://github.com/indic-transliteration/sanscript.java lib/sanscript-source
+    git -C lib/sanscript-source checkout --detach ef3ff1eebb749480cfd6ab3394baa008aa06753a
+fi
+java -m jdk.compiler/com.sun.tools.javac.Main -encoding UTF-8 -d bin -cp 'lib/jackson-annotations-2.19.0.jar:lib/jackson-core-2.19.0.jar:lib/jackson-databind-2.19.0.jar:lib/jackson-dataformat-xml-2.19.0.jar:lib/junit-4.13.2.jar:lib/hamcrest-core-1.3.jar' lib/sanscript-source/src/main/java/com/wellebee/sanskrit/Sanscript.java $(find src test -name '*.java')
+java -cp 'bin:lib/junit-4.13.2.jar:lib/hamcrest-core-1.3.jar' org.junit.runner.JUnitCore bhaashik.morph.MonolingualDictionaryTest bhaashik.morph.MorphologicalUnitTest bhaashik.morph.StemExtractionTest bhaashik.morph.TAMMapperTest bhaashik.morph.WXConverterTest bhaashik.morph.CSVLexiconReaderTest bhaashik.morph.MonodixConversionTest
 ```
 
 **Note:** On Windows, use semicolons (`;`) instead of colons (`:`) in classpaths.
@@ -92,15 +85,14 @@ wordform2_2
 ...
 ```
 
-Example (Noun_m.p):
+Example from Bhojpuri Advrb_e.p:
+
 ```
-Noun_m
-घर
-घर
-घरों
-लड़का
-लड़का
-लड़कों
+Advrb_e
+aba
+abbai/abai/aBI/abahi/abahI
+kala
+kalai/kAlhai/kalE/kAlhE
 ```
 
 ### 2. Feature Structure Files (Markdown)
@@ -147,68 +139,22 @@ wa	rahA
 
 ## Usage
 
-### Quick Start with Wrapper Scripts
+### Command line
 
-The easiest way to generate monodix files is using the provided wrapper scripts:
-
-**Windows:**
-```bat
-REM Build the project first
-javac -d bin -cp "lib/sanscript-classes" src/bhaashik/morph/**/*.java
-
-REM Create all three dictionaries
-create-all-monodix.bat
-
-REM Or create individual dictionaries
-create-bhojpuri-monodix.bat
-create-maithili-monodix.bat
-create-magahi-monodix.bat
-```
-
-**Linux/Mac:**
-```bash
-# Build the project first
-javac -d bin -cp "lib/sanscript-classes" src/bhaashik/morph/**/*.java
-
-# Create all three dictionaries
-bash create-all-monodix.sh
-
-# Or create individual dictionaries
-bash create-bhojpuri-monodix.sh
-bash create-maithili-monodix.sh
-bash create-magahi-monodix.sh
-```
-
-### Command Line (Advanced)
+After compiling, run `bash tools/verify_monodix.sh` to rebuild and check all three
+WX dictionaries in a fresh directory. To create one dictionary separately:
 
 ```bash
-# Using default paths (looks in input/ directory)
-java -cp "bin:lib/sanscript-classes" bhaashik.morph.ApertiumCreatorMain
-
-# With custom paths
-java -cp "bin:lib/sanscript-classes" bhaashik.morph.ApertiumCreatorMain \
-  --language <language> \
-  --paradigm-dir <paradigm-dir> \
-  --lexicon-file <lexicon-file> \
-  --feature-file <feature-file> \
-  --tam-file <tam-file> \
-  --output <output.dix> \
-  --script <script> \
-  --vibhakti-mode <mode>
+base=input/bhojpuri/morphological-paradigms-and-lexicon
+d=$(mktemp -d)
+java -cp bin bhaashik.morph.ApertiumCreatorMain "$base/paradigms" \
+  "$base/lexicon/dict.final.txt" . "$d/bhojpuri.dix" Bhojpuri
 ```
 
-Example:
-```bash
-java -cp "bin:lib/sanscript-classes" bhaashik.morph.ApertiumCreatorMain \
-  --language Bhojpuri \
-  --paradigm-dir input/Bhojpuri-Magahi-and-Maithili-Linguistic-Resources/bhojpuri/paradigms \
-  --lexicon-file input/Bhojpuri-Magahi-and-Maithili-Linguistic-Resources/bhojpuri/lexicon.txt \
-  --feature-file input/B_M_M_Word-generation-ver-1.9.0.formatted.txt \
-  --tam-file TAM-Mapping.md \
-  --output bhojpuri-monodix.dix \
-  --script Devanagari \
-  --vibhakti-mode ATTACHED
-```
+The third argument points at the repository root for the shared structured
+feature table. Run from the root so the generator can also read `TAM-Mapping.md`.
+The existing `create-all-monodix.sh` wrapper overwrites the three files in
+`output/`. Use Git LFS when updating those artifacts.
 
 ### Programmatic API
 
@@ -287,29 +233,64 @@ The API generates Apertium monodix XML files (.dix) with:
 - **`<pardefs>`** - Paradigm definitions (inflection patterns)
 - **`<section id="main">`** - Lexicon entries
 
-### Compiling to FST
+### Regenerating and checking the WX dictionaries
 
-Use Apertium's `lt-comp` to compile the .dix file to FST:
-
-```bash
-# For analysis (left-to-right)
-lt-comp lr bhojpuri-monodix.dix bhojpuri-analyzer.bin
-
-# For generation (right-to-left)
-lt-comp rl bhojpuri-monodix.dix bhojpuri-generator.bin
-```
-
-### Using the FST
+Build first. In the cloud environment run `source /workspace/.apertium/activate`.
+From the repository root, run:
 
 ```bash
-# Analysis
-echo "घरों" | lt-proc bhojpuri-analyzer.bin
-# Output: ^घर<n><m><pl><o>$
-
-# Generation
-echo "^घर<n><m><pl><o>$" | lt-proc -g bhojpuri-generator.bin
-# Output: घरों
+bash tools/verify_monodix.sh
 ```
+
+This builds all three dictionaries in a fresh directory, compares them with
+the working tree XML or Git LFS pointers, compiles both directions and writes
+per-language JSON reports. It requires Bash, Python 3.10+, Git LFS and lttoolbox.
+Use the printed directory as `d` in the commands below.
+
+The audit compares each available model with the source forms and tags, checks
+CSV-to-model bindings and tests complete candidate sets for inputs from the
+paradigms. Pass `--all` to include every distinct input expanded from the XML
+(uses several GB of RAM). Pass `--strict` to fail on missing source models and
+truncated blocks as well as conversion errors. To reuse an existing build:
+
+```bash
+python3 tools/audit_monodix.py "$d" --all --strict
+```
+
+### Candidate lookup for disambiguation
+
+Send one pretokenized WX form or one lemma with tags per line. Each JSON line
+retains its input and lists the distinct candidates in sorted order. Unknown
+inputs return an empty array. Preserve input order when attaching sentence
+context. Ordering carries no ranking information.
+
+```bash
+printf '%s\n' kalai Gara | python3 tools/morph_candidates.py "$d/bhojpuri.lr.bin"
+echo 'kala<adv><emph>' | python3 tools/morph_candidates.py --generate "$d/bhojpuri.rl.bin"
+```
+
+The second query returns `kAlhE`, `kAlhai`, `kalE` and `kalai`. The helper
+uses case-sensitive lexical-unit lookup. Standard Apertium stream processing
+also supports ambiguity with `lt-proc -c` for analysis and `lt-proc -c -g`
+for generation.
+
+### Source conventions
+
+- The third and fourth CSV fields identify the specific model and its category.
+  The reader recognizes `Pst_Perf_Prtcpl_yal` as `Pst_Perf_Prtcpl_yala` and
+  `Noun_f_e_rednt` as `Noun_f_rednt_e`. Unresolved references are reported
+  and skipped. Models without their own CSV entry remain directly queryable.
+- Each slash-separated variant gets a separate rule with the slot's tags.
+  Repeated model blocks contribute alternatives. A dash consumes a slot without
+  adding a form. The shared structured Markdown supplies features for all three
+  languages. Source/translation pairs, reserved positions and combined tables
+  are handled by the BMM reader. Agreement attributes use tags such as
+  `agr_gen_m`. The Magahi plural slot in `Pro_d_a_e1` follows `Pro_d_a`.
+- Each variant changes a suffix of the model, measured from its longest common
+  prefix with the model. The same cut length and replacement apply to other
+  lemmas assigned to it. The lexical side always restores the actual lemma.
+  The audit verifies this transfer mechanically. Non-model inflections still
+  require linguistic evaluation.
 
 ## Extending the API
 
@@ -390,13 +371,13 @@ The project includes comprehensive unit tests covering:
 **Running tests:**
 ```bash
 # Windows
-java -cp "bin;lib/junit-4.13.2.jar;lib/hamcrest-core-1.3.jar;lib/sanscript-classes" org.junit.runner.JUnitCore bhaashik.morph.MonolingualDictionaryTest bhaashik.morph.MorphologicalUnitTest bhaashik.morph.StemExtractionTest bhaashik.morph.TAMMapperTest bhaashik.morph.WXConverterTest
+java -cp "bin;lib/junit-4.13.2.jar;lib/hamcrest-core-1.3.jar;lib/sanscript-classes" org.junit.runner.JUnitCore bhaashik.morph.MonolingualDictionaryTest bhaashik.morph.MorphologicalUnitTest bhaashik.morph.StemExtractionTest bhaashik.morph.TAMMapperTest bhaashik.morph.WXConverterTest bhaashik.morph.CSVLexiconReaderTest bhaashik.morph.MonodixConversionTest
 
 # Linux/Mac
-java -cp "bin:lib/junit-4.13.2.jar:lib/hamcrest-core-1.3.jar:lib/sanscript-classes" org.junit.runner.JUnitCore bhaashik.morph.MonolingualDictionaryTest bhaashik.morph.MorphologicalUnitTest bhaashik.morph.StemExtractionTest bhaashik.morph.TAMMapperTest bhaashik.morph.WXConverterTest
+java -cp "bin:lib/junit-4.13.2.jar:lib/hamcrest-core-1.3.jar:lib/sanscript-classes" org.junit.runner.JUnitCore bhaashik.morph.MonolingualDictionaryTest bhaashik.morph.MorphologicalUnitTest bhaashik.morph.StemExtractionTest bhaashik.morph.TAMMapperTest bhaashik.morph.WXConverterTest bhaashik.morph.CSVLexiconReaderTest bhaashik.morph.MonodixConversionTest
 ```
 
-**Test results:** 33 tests pass ✅
+Run the source and FST checks above separately from JUnit.
 
 ## Supported Languages
 

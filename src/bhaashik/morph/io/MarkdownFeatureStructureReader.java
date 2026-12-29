@@ -15,16 +15,20 @@ import java.util.regex.Pattern;
  */
 public class MarkdownFeatureStructureReader implements FeatureStructureReader {
 
+    private static final String BMM_TABLE = "B_M_M_Word-generation-ver-1.9.0.formatted-structured-for-csv-for-dix-generation.md";
     private static final Pattern FS_PATTERN = Pattern.compile("<fs\\s+af='([^']*)'([^>]*)>");
-    private static final Pattern ATTR_PATTERN = Pattern.compile("(\\w+)='([^']*)'");
+    private static final Pattern ATTR_PATTERN = Pattern.compile("(\\w+)\\s*=\\s*'([^']*)'");
 
     @Override
     public ParadigmCategoryToFSSetMap readFeatureStructures(File source) throws IOException {
         ParadigmCategoryToFSSetMap map = new ParadigmCategoryToFSSetMap();
 
-        if (source.isDirectory()) {
+        File structured = new File(source.getParentFile(), BMM_TABLE);
+        if (source.getName().equals("B_M_M_Word-generation-ver-1.9.0.formatted.txt") && structured.isFile()) {
+            readBmm(structured, map);
+        } else if (source.isDirectory()) {
             // First try the structured markdown file
-            File structuredFile = new File(source, "input/B_M_M_Word-generation-ver-1.9.0.formatted-structured-for-csv-for-dix-generation.md");
+            File structuredFile = new File(source, "input/" + BMM_TABLE);
             if (structuredFile.exists()) {
                 System.out.println("Reading feature structures from: " + structuredFile.getName());
                 readStructuredMarkdownFile(structuredFile, map);
@@ -59,10 +63,87 @@ public class MarkdownFeatureStructureReader implements FeatureStructureReader {
         return map;
     }
 
-    /**
-     * Read the structured markdown file with escaped markup
-     */
+    // BMM interleaves source features, translation examples and agreement notes.
+    // Preserve source order, including repeated tags. A Hindi output is not a slot.
+    private void readBmm(File source, ParadigmCategoryToFSSetMap map) throws IOException {
+        Map<String, List<FeatureStructure>> raw = new LinkedHashMap<>();
+        String category = null;
+        for (String line : java.nio.file.Files.readAllLines(source.toPath())) {
+            String s = line.trim().replace("\\", "");
+            if (s.startsWith("[[[")) break;
+            if (s.startsWith("[[") && s.endsWith("]]")) {
+                category = s.substring(2, s.length() - 2);
+            } else if (category != null && s.startsWith("<fs") && !s.contains(" TO ")) {
+                FeatureStructure fs = parseFeatureStructure(s);
+                if (fs != null) raw.computeIfAbsent(category, k -> new ArrayList<>()).add(fs);
+            }
+        }
+        for (String name : new ArrayList<>(raw.keySet())) {
+            if (name.startsWith("Adj_all")) raw.put(name.replace("Adj_all", "Adj_All"), raw.get(name));
+        }
+        for (String required : List.of("Conjunction/Interjection", "Post-position", "Genitive-Postposition",
+                "PstPerf_Minus_Aux_ila")) {
+            if (!raw.containsKey(required)) throw new IOException("Missing BMM section " + required);
+        }
+        raw.put("Conjctn", raw.get("Conjunction/Interjection"));
+        raw.put("Intrjctn", raw.get("Conjunction/Interjection"));
+        raw.put("Post_ptn", raw.get("Post-position"));
+        raw.put("Parsarg", raw.get("Post-position"));
+        raw.put("Noun_sh", raw.get("Genitive-Postposition"));
+        List<FeatureStructure> past = raw.get("PstPerf_Minus_Aux_ila");
+        if (past.size() != 24) throw new IOException("Expected two 12-slot past tense tables");
+        raw.put("PstPerf_Minus_Aux_ila1", past.subList(12, 24));
+        raw.put("PstPerf_Minus_Aux_ila", past.subList(0, 12));
+        for (var item : raw.entrySet()) {
+            String c = item.getKey();
+            List<FeatureStructure> rows = item.getValue();
+            // Source/target pairs repeat for each pronoun. Only the first
+            // inflection table defines the slot layout, not one table per lemma.
+            if (c.startsWith("Pro_") || c.startsWith("RaRTI") || c.startsWith("Dexis")) {
+                List<FeatureStructure> sourceRows = new ArrayList<>();
+                for (int i = 0; i < rows.size(); i += 2) sourceRows.add(rows.get(i));
+                rows = sourceRows;
+            }
+            int[] slots = slotOrder(c, rows.size());
+            ParCatFeatureStructures set = new ParCatFeatureStructures();
+            for (int i = 0; i < slots.length; i++) {
+                if (slots[i] >= rows.size()) {
+                    throw new IOException("Missing BMM feature for " + c + " at slot " + (i + 1));
+                }
+                FeatureStructure fs = rows.get(slots[i]);
+                // The emphatic direct table gives only singular examples. Magahi
+                // fills the plural position defined by the base Pro_d_a table.
+                if (c.startsWith("Pro_d_a_e") && i == 1) {
+                    fs = new FeatureStructure(fs.getLemma(), fs.getCategory(), fs.getGender(), "pl",
+                            fs.getPerson(), fs.getGrammaticalCase(), fs.getVibhakti(), fs.getTam(),
+                            fs.getAdditionalFeatures());
+                }
+                set.addEntry(new FeatureStructureEntry(fs, fs.getLemma(), ""));
+            }
+            map.addParadigmCatogory(c, set);
+        }
+    }
+
+    // Indices in the feature table for each physical .p line. Reserved
+    // positions marked "-" still consume a line but emit no rule.
+    private static int[] slotOrder(String c, int size) {
+        if (c.startsWith("Pro_o_")) return new int[]{0,0};
+        if (c.equals("Pro_self")) return new int[]{0,0,1,2,3,4};
+        if (c.matches("Pro_[uma](_e1?)?")) return new int[]{0,0,1,2,3,4,5,5,6,7,8,9};
+        if (c.equals("Future")) return new int[]{0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,16,16,16,17,17,17,17};
+        if (c.equals("subj")) return new int[]{0,1,2,3,4,5,6,7,8,8,8,8};
+        if (c.startsWith("Dexis") || c.startsWith("Pst_Perf_Prtcpl_yala")) size = 1;
+        if (c.startsWith("Pro_d_")) size = 2;
+        if (c.startsWith("RaRTI_") && !c.equals("RaRTI_self")) size = 16;
+        if (c.equals("optative_ilA")) size = 12;
+        return java.util.stream.IntStream.range(0, size).toArray();
+    }
+
     private void readStructuredMarkdownFile(File file, ParadigmCategoryToFSSetMap map) throws IOException {
+        if (file.getName().equals(BMM_TABLE)) {
+            readBmm(file, map);
+            return;
+        }
         try (BufferedReader reader = new BufferedReader(new FileReader(file))) {
             String line;
             String currentCategoryName = null;
@@ -230,7 +311,7 @@ public class MarkdownFeatureStructureReader implements FeatureStructureReader {
         String tam = parts[7];
 
         // Parse additional attributes (emph, emph1, agr_gen, etc.)
-        Map<String, String> additionalFeatures = new HashMap<>();
+        Map<String, String> additionalFeatures = new LinkedHashMap<>();
         if (restAttributes != null && !restAttributes.trim().isEmpty()) {
             Matcher attrMatcher = ATTR_PATTERN.matcher(restAttributes);
             while (attrMatcher.find()) {

@@ -22,27 +22,49 @@ public class CSVLexiconReader implements LexiconReader {
         try (BufferedReader reader = new BufferedReader(new FileReader(file))) {
             String line;
             while ((line = reader.readLine()) != null) {
-                // Remove quotes and split by comma
-                String[] parts = line.replace("\"", "").split(",");
+                String[] fields = firstFourFields(line);
+                if (fields == null || fields[0].isEmpty()) continue;
 
-                if (parts.length < 4) {
-                    continue; // Skip malformed lines
-                }
-
-                String lemma = parts[0].trim();
-                if (lemma.isEmpty()) {
-                    continue; // A blank lemma can generate an empty FST input.
-                }
-                String specificParadigm = parts[2].trim();
-                String paradigmCategory = parts[3].trim();
-
-                LexiconEntry entry = new LexiconEntry(lemma, specificParadigm, paradigmCategory);
+                // Historical category spellings in the BMM dictionaries.
+                String category = switch (fields[3]) {
+                    case "Pst_Perf_Prtcpl_yal" -> "Pst_Perf_Prtcpl_yala";
+                    case "Noun_f_e_rednt" -> "Noun_f_rednt_e";
+                    default -> fields[3];
+                };
+                LexiconEntry entry = new LexiconEntry(fields[0], fields[2], category);
                 entries.add(entry);
             }
         }
 
         System.out.println("✓ Read " + entries.size() + " lexicon entries from " + file.getName());
         return entries;
+    }
+
+    // BMM records occupy one line. Quoted commas and doubled quotes
+    // belong to the field. The remaining columns are free-text metadata.
+    private static String[] firstFourFields(String line) {
+        String[] fields = new String[4];
+        int index = 0;
+        boolean quoted = false;
+        StringBuilder field = new StringBuilder();
+        for (int i = 0; i <= line.length(); i++) {
+            char ch = i == line.length() ? ',' : line.charAt(i);
+            if (ch == '"') {
+                if (quoted && i + 1 < line.length() && line.charAt(i + 1) == '"') {
+                    field.append('"');
+                    i++;
+                } else {
+                    quoted = !quoted;
+                }
+            } else if (ch == ',' && !quoted) {
+                fields[index++] = field.toString().trim();
+                if (index == fields.length) return fields;
+                field.setLength(0);
+            } else {
+                field.append(ch);
+            }
+        }
+        return null;
     }
 
     @Override
