@@ -99,3 +99,7 @@ NLPRL, IIT (BHU), under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/b
 git clone --no-checkout https://github.com/singhakr/Bhojpuri-Magahi-and-Maithili-Linguistic-Resources.git /tmp/varanasi-source
 python3 -B tools/audit_varanasi.py /tmp/varanasi-source
 ```
+
+## Team review
+
+Use the [request letter](team-request.md) with the [editable workbook](requests.xlsx). To create a fresh blank workbook, install XlsxWriter and run `python3 -B tools/varanasi_requests.py /tmp/requests.xlsx`. Save returned answers separately.
