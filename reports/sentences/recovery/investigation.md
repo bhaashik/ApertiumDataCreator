@@ -40,7 +40,7 @@ alone cannot settle gender, paradigm or sense.
 ## Remaining words
 
 Each list ranks the 50 most frequent WX forms after excluding both forms of
-optional recovery. Together they account for **35,586 of 168,105** uncovered
+optional recovery. Together they account for **35,586 of 168,085** uncovered
 positions. Context examples show the first occurrence with the most frequent
 corpus tag. Line numbers refer to the bundled POS file. Groups count distinct
 normalized sentences. Raw counts use whitespace boundaries in each language's
@@ -126,16 +126,15 @@ python3 -B tools/investigate_unknowns.py "$SENTENCES" "$BHTB" "$MGTB"
 
 The Project Varanasi release places Maithili .p files under `lexicon/`.
 Its [PstPerf_Plus_Aux_e1_yale.p](https://github.com/singhakr/Bhojpuri-Magahi-and-Maithili-Linguistic-Resources/blob/f8e59647f4c12c85461a33b6f5c59e7b46f81d2d/maithili/morphological-paradigms-and-lexicon/lexicon/PstPerf_Plus_Aux_e1_yale.p)
-is absent from the active local paradigm directory. The other 120 .p files
-and dict.final match by Git blob ID. The missing category has ten models
+has been restored to the active local paradigm directory. The other 120 .p files
+and dict.final match by Git blob ID. The restored category has ten models
 and 184 slash-separated alternatives across their single feature slots.
 The local feature table already supplies `v yale yA emph1`.
 
-After building the Java classes, pass the unmodified file to
-`bash tools/trial_maithili.sh /path/to/PstPerf_Plus_Aux_e1_yale.p`.
+After building the Java classes, run `bash tools/trial_maithili.sh`.
 The script verifies both the file and the lexicon by Git blob ID, regenerates
 in a temporary directory, compiles both directions, runs the exhaustive audit,
-and probes baseline unknowns. The trial leaves the published profiles untouched.
+and checks the seven formerly unknown spellings below. The trial leaves the published profiles untouched.
 
 | WX surface | Corpus spelling | Positions | Lemma |
 |---|---|---:|---|
@@ -148,11 +147,25 @@ and probes baseline unknowns. The trial leaves the published profiles untouched.
 | liKalo | लिखलो | 1 | liKa |
 
 These 20 positions are outside the top 50. Eighteen carry VM and two are
-untagged. Restoring this source file and regenerating the registries and
-both dictionary profiles deserves priority over inferring new paradigms
-from similar spellings. The incomplete Noun_f_e1 block remains unchanged.
+untagged. Both profiles now include the 20 positions in their baseline analyses.
+The Maithili corpus gained 186 candidate readings in all, including new
+alternatives on already recognized tokens. The incomplete Noun_f_e1 block remains unchanged.
 
 The [trial audit](maithili-trial.json) resolved all 6,585 references in
 this category. Unresolved Maithili references fell from 28,964 to 22,379.
 All 5,399,140 analyzer inputs and 1,694,095 generator inputs matched the
 expected sets in the legacy profile. The audit found zero conversion errors.
+
+### Integrated release checks
+
+The [source audit](../../../output/audit/maithili.json) for each profile
+reproduces the trial report byte for byte. Relative to commit `4b65e26`,
+both XML files gained ten paradigm definitions and 6,585 entries. Removing
+these additions and aligning renumbered internal paradigm identifiers
+reproduced the previous XML exactly. The number of distinct lemma strings
+remains 127,243.
+
+The [profile comparison](../../notation/maithili-profiles.json) counts
+11,247,216 distinct surface–analysis pairs, up by 81,782. The additional
+78,441 analyzer inputs and 6,584 generator inputs are distinct keys.
+Repeated lexicon rows and shared surfaces need not add distinct keys.

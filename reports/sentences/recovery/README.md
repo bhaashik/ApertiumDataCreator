@@ -10,8 +10,8 @@ The scope excludes empty fields and tokens flagged for script review.
 |---|---:|---:|---:|---:|---:|
 | [Bhojpuri](bhojpuri-unknown.tsv) | 63,995 | 15,796 | 971 | 16,487 | 47,508 |
 | [Magahi](magahi-unknown.tsv) | 55,005 | 0 | 391 | 391 | 54,614 |
-| [Maithili](maithili-unknown.tsv) | 66,223 | 0 | 240 | 240 | 65,983 |
-| Total | 185,223 | 15,796 | 1,602 | 17,118 | 168,105 |
+| [Maithili](maithili-unknown.tsv) | 66,203 | 0 | 240 | 240 | 65,963 |
+| Total | 185,203 | 15,796 | 1,602 | 17,118 | 168,085 |
 
 Of the Bhojpuri positions, 280 have both kinds of evidence. A span covers
 the expression as a whole. It does not license a standalone reading for either

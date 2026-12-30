@@ -21,9 +21,9 @@ Each line has four tab-separated fields. Comments describe the source evidence.
 
 ## Remaining gaps
 
-[The unresolved reference list](unresolved.tsv) groups the 44,807 remaining rows
+[The unresolved reference list](unresolved.tsv) groups the 38,222 remaining rows
 by language, category and model, with a one-based CSV record number and lemma
-for each group. Missing categories account for 28,825 rows and missing models
+for each group. Missing categories account for 22,240 rows and missing models
 within existing categories account for 15,982.
 
 Counts refer to lexicon rows, including repeated references. The largest
@@ -33,13 +33,18 @@ groups require additional source material.
 |---|---:|---:|---:|
 | Bhojpuri | 7,466 | 324 | 7,142 |
 | Magahi | 8,776 | 75 | 8,701 |
-| Maithili | 29,704 | 740 | 28,964 |
-| Total | 45,946 | 1,139 | 44,807 |
+| Maithili | 29,704 | 7,325 | 22,379 |
+| Total | 45,946 | 7,724 | 38,222 |
 
 * All three lexicons distinguish `Adv_Time_e1_wai` from `Adv_Time_e_wai`.
   The former has 22,239 references and no matching paradigm file.
-* Maithili lacks `PstPerf_Plus_Aux_e1_yale.p` for 6,585 references.
-  The separate `PstPerf_Plus_Aux_yale1.p` only supplies `jA` → `gela`.
+* Maithili's recovered total includes 740 repairs and 6,585 references
+  resolved by restoring [PstPerf_Plus_Aux_e1_yale.p](../Bhojpuri-Magahi-and-Maithili-Linguistic-Resources/maithili/paradigms/PstPerf_Plus_Aux_e1_yale.p)
+  verbatim from [Project Varanasi, NLPRL, IIT (BHU)](https://github.com/singhakr/Bhojpuri-Magahi-and-Maithili-Linguistic-Resources/blob/f8e59647f4c12c85461a33b6f5c59e7b46f81d2d/maithili/morphological-paradigms-and-lexicon/lexicon/PstPerf_Plus_Aux_e1_yale.p)
+  under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+  Git blob `287a413ccba09d933bac8bcfeb84fadd8cccb12d` contains ten
+  models and 184 variants. The audit counts restored rows as ordinary
+  source entries. The separate `PstPerf_Plus_Aux_yale1.p` remains intact.
 * Maithili `Noun_f_e1.p` contains only `ladZikI`. The feature table calls
   for four slots. The only version in Git history (81a6dab) gives 5 singular
   direct, 18 plural direct and 4 singular oblique variants. There is no

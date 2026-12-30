@@ -2,7 +2,7 @@
 
 [Coverage](coverage.json) measures the bundled v1.3 POS corpora. Of 632,418
 token positions across 43,334 sentence records, 254,141 have multiple
-readings and 83,717 have one. Another 185,223 converted to WX but had no
+readings and 83,737 have one. Another 185,203 converted to WX but had no
 reading in either analyzer. The 109,163 positions marked `script_review`
 include punctuation and input that could not be converted safely. The
 remaining 174 positions were empty. Agreement between analyzers measures

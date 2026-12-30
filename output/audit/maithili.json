@@ -1,18 +1,18 @@
 {
   "counts": {
-    "dialect_forms": 14867,
-    "files": 120,
+    "dialect_forms": 15051,
+    "files": 121,
     "incomplete": 1,
-    "lr_ambiguous": 4495031,
-    "lr_inputs": 5320699,
+    "lr_ambiguous": 4495111,
+    "lr_inputs": 5399140,
     "model_only": 15,
     "repaired": 740,
-    "rl_ambiguous": 1446273,
-    "rl_inputs": 1687511,
+    "rl_ambiguous": 1452857,
+    "rl_inputs": 1694095,
     "source": 625668,
-    "templates": 646,
-    "unresolved": 28964,
-    "xml": 596719
+    "templates": 656,
+    "unresolved": 22379,
+    "xml": 603304
   },
   "errors": {},
   "examples": {},
@@ -429,46 +429,6 @@
       471341,
       "pIoAibA"
     ],
-    "PstPerf_Plus_Aux_e1_yale/CU": [
-      194518,
-      "cU"
-    ],
-    "PstPerf_Plus_Aux_e1_yale/KA": [
-      647,
-      "A"
-    ],
-    "PstPerf_Plus_Aux_e1_yale/ho": [
-      234237,
-      "ho"
-    ],
-    "PstPerf_Plus_Aux_e1_yale/kara": [
-      311317,
-      "kara"
-    ],
-    "PstPerf_Plus_Aux_e1_yale/le": [
-      342332,
-      "le"
-    ],
-    "PstPerf_Plus_Aux_e1_yale/pI": [
-      271400,
-      "jI"
-    ],
-    "PstPerf_Plus_Aux_e1_yale/se": [
-      69593,
-      "avare"
-    ],
-    "PstPerf_Plus_Aux_e1_yale/so": [
-      26610,
-      "ajo"
-    ],
-    "PstPerf_Plus_Aux_e1_yale/uTa": [
-      1801,
-      "abalamba"
-    ],
-    "PstPerf_Plus_Aux_e1_yale/xe": [
-      622160,
-      "xe"
-    ],
     "kara/xe": [
       622150,
       "xe"
@@ -608,23 +568,13 @@
     "Noun_m_rednt_e1/sonarA": 1,
     "Noun_m_rednt_e1/suwavAz": 12,
     "Noun_m_rednt_e1/x5": 2,
-    "PstPerf_Plus_Aux_e1_yale/CU": 3,
-    "PstPerf_Plus_Aux_e1_yale/KA": 3609,
-    "PstPerf_Plus_Aux_e1_yale/ho": 1,
-    "PstPerf_Plus_Aux_e1_yale/kara": 1,
-    "PstPerf_Plus_Aux_e1_yale/le": 1,
-    "PstPerf_Plus_Aux_e1_yale/pI": 3,
-    "PstPerf_Plus_Aux_e1_yale/se": 6,
-    "PstPerf_Plus_Aux_e1_yale/so": 27,
-    "PstPerf_Plus_Aux_e1_yale/uTa": 2933,
-    "PstPerf_Plus_Aux_e1_yale/xe": 1,
     "kara/xe": 1,
     "kara_e/xe": 1,
     "kara_e1/xe": 1,
     "subj/xe": 1
   },
   "unresolved_by_reason": {
-    "missing_category": 13170,
+    "missing_category": 6585,
     "missing_model": 15794
   }
 }

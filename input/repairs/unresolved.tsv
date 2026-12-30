@@ -71,11 +71,9 @@ magahi	kara_e	xe	1	missing_model	481479	xe
 magahi	kara_e1	xe	1	missing_model	481478	xe
 magahi	subj	xe	1	missing_model	481495	xe
 maithili	Adv_Time_e1_wai	KA	3609	missing_category	623	A
-maithili	PstPerf_Plus_Aux_e1_yale	KA	3609	missing_category	647	A
 maithili	Noun_f_e1	BAsA	3484	missing_model	25540	ajawarA
 maithili	Noun_f_rednt_e	COMdZiyA	2982	missing_model	30854	akonAçmiyA
 maithili	Adv_Time_e1_wai	uTa	2933	missing_category	1777	abalamba
-maithili	PstPerf_Plus_Aux_e1_yale	uTa	2933	missing_category	1801	abalamba
 maithili	Noun_f_e1	Orawa	2444	missing_model	4432	aBAva
 maithili	Noun_f_rednt	COMdZiyA	1491	missing_model	30857	akonAçmiyA
 maithili	Noun_f_rednt_e1	COMdZiyA	1491	missing_model	30855	akonAçmiyA
@@ -89,7 +87,6 @@ maithili	Noun_f_e1	gudZiyA	81	missing_model	78414	AwmabaMcanA
 maithili	Noun_f_e1	qwu	81	missing_model	84000	aXaramaXu
 maithili	Noun_f_e1	bahU	63	missing_model	107596	bahU
 maithili	Adv_Time_e1_wai	so	27	missing_category	26586	ajo
-maithili	PstPerf_Plus_Aux_e1_yale	so	27	missing_category	26610	ajo
 maithili	Noun_f_e1	Poto	15	missing_model	99837	BABo
 maithili	Noun_m_rednt_e1	suwavAz	12	missing_model	267224	JAzbabAz
 maithili	Noun_f_e1	mAz	8	missing_model	117960	balEyAz
@@ -97,7 +94,6 @@ maithili	Adv_Time_e1_wai	se	6	missing_category	69569	avare
 maithili	Noun_m	brUne	6	missing_model	118489	bAlke
 maithili	Noun_m_e	brUne	6	missing_model	118488	bAlke
 maithili	Noun_m_e1	brUne	6	missing_model	118487	bAlke
-maithili	PstPerf_Plus_Aux_e1_yale	se	6	missing_category	69593	avare
 maithili	Noun_f_rednt	brUne	5	missing_model	146701	belexeiyA
 maithili	Noun_f_rednt_e	brUne	5	missing_model	146700	belexeiyA
 maithili	Noun_f_rednt_e1	brUne	5	missing_model	146699	belexeiyA
@@ -110,8 +106,6 @@ maithili	Adv_Time_e1_wai	CU	3	missing_category	194470	cU
 maithili	Adv_Time_e1_wai	pI	3	missing_category	271376	jI
 maithili	Noun_f_rednt_e	BAsA	3	missing_model	243448	IvavA
 maithili	Noun_f_rednt_e	rAwa	3	missing_model	208338	elektrAniksiyA
-maithili	PstPerf_Plus_Aux_e1_yale	CU	3	missing_category	194518	cU
-maithili	PstPerf_Plus_Aux_e1_yale	pI	3	missing_category	271400	jI
 maithili	Noun_f	brUne	2	missing_model	146698	belexe
 maithili	Noun_f_e	brUne	2	missing_model	146697	belexe
 maithili	Noun_f_e1	brUne	2	missing_model	146696	belexe
@@ -179,10 +173,6 @@ maithili	Noun_m_rednt_e	sonarA	1	missing_model	282736	JulanamA
 maithili	Noun_m_rednt_e1	Gara	1	missing_model	320946	kastamamA
 maithili	Noun_m_rednt_e1	brUne	1	missing_model	353216	mahe
 maithili	Noun_m_rednt_e1	sonarA	1	missing_model	282735	JulanamA
-maithili	PstPerf_Plus_Aux_e1_yale	ho	1	missing_category	234237	ho
-maithili	PstPerf_Plus_Aux_e1_yale	kara	1	missing_category	311317	kara
-maithili	PstPerf_Plus_Aux_e1_yale	le	1	missing_category	342332	le
-maithili	PstPerf_Plus_Aux_e1_yale	xe	1	missing_category	622160	xe
 maithili	kara	xe	1	missing_model	622150	xe
 maithili	kara_e	xe	1	missing_model	622149	xe
 maithili	kara_e1	xe	1	missing_model	622148	xe

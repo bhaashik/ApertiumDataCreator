@@ -24,8 +24,8 @@
     "remaining": 54614
   },
   "maithili": {
-    "unknown": 66223,
-    "types": 12638,
+    "unknown": 66203,
+    "types": 12631,
     "direct_variants": 0,
     "primary_lemma": 437,
     "span_positions": 240,
@@ -33,6 +33,6 @@
     "supplemental_positions": 0,
     "supplemental_pairs": 0,
     "supplemental_types": 0,
-    "remaining": 65983
+    "remaining": 65963
   }
 }

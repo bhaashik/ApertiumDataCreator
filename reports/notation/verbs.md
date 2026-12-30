@@ -1,6 +1,6 @@
 # Verb, TAM, auxiliary and honorific review
 
-**Decision.** Retain Hindi-extended v1 and expose BMM category and agreement information alongside candidates. No lexical forms were added or removed. The new [feature table](verb-features.tsv) gives each observed verb bundle a unique source category within its language. The [lookup helper](../../tools/verb_candidates.py) preserves the original candidate array and attaches metadata to each verb reading. This supports contextual disambiguation without ranking candidates.
+**Decision.** Retain Hindi-extended v1 and expose BMM category and agreement information alongside candidates. The Maithili profiles include the [restored source paradigm](../../input/repairs/README.md). The new [feature table](verb-features.tsv) gives each observed verb bundle a unique source category within its language. The [lookup helper](../../tools/verb_candidates.py) preserves the original candidate array and attaches metadata to each verb reading. This supports contextual disambiguation without ranking candidates.
 
 ## Exhaustive checks
 
@@ -8,14 +8,14 @@
 |---|---:|---:|---:|---:|---:|
 | [Bhojpuri](bhojpuri-verbs.json) | 817,281 | 554,680 | 1,691,680 | 398,790 | 4,129 |
 | [Magahi](magahi-verbs.json) | 896,358 | 682,026 | 2,624,338 | 470,338 | 5,225 |
-| [Maithili](maithili-verbs.json) | 814,621 | 513,567 | 2,358,665 | 415,074 | 6,855 |
+| [Maithili](maithili-verbs.json) | 893,415 | 520,151 | 2,440,447 | 415,119 | 7,208 |
 
-Every distinct verb pair in the converted XML occurred in both compiled directions. For every surface the converted legacy analysis set, including homographs, matched the extended analyzer. The corresponding lexical keys produced identical generation sets. The checks cover 6,674,683 pairs. Multiple XML paths can yield the same pair. The audit preserves XML path counts separately.
+Every distinct verb pair in the converted XML occurred in both compiled directions. For every surface the converted legacy analysis set, including homographs, matched the extended analyzer. The corresponding lexical keys produced identical generation sets. The checks cover 6,756,465 pairs. Multiple XML paths can yield the same pair. The audit preserves XML path counts separately.
 
 ## Which distinctions matter?
 
 * **Tense, aspect and mood (TAM).** The [translation table](../../TAM-Mapping.md) has five observed many-to-one groups. Hindi nA covers ba and yeke, yA covers ila and yale, yA1 covers ila1 and yale1, wA_huA covers wa1 and wai1, and hE covers A and hE. Keep both fields even when identical. Retain mood versus mood1 and negation. The root category has no TAM.
-* **Auxiliaries.** Bhojpuri has 44 source categories. Magahi lacks a realized hE_neg category and Maithili lacks PstPerf_Plus_Aux_e1_yale. A category name such as PstPerf_Plus_Aux_yale describes a construction. It cannot establish that the token itself is an auxiliary. Keep the broad verb tag. Use source category as evidence alongside the sentence.
+* **Auxiliaries.** Bhojpuri and Maithili each have 44 source categories. Magahi lacks a realized hE_neg category. A category name such as PstPerf_Plus_Aux_yale describes a construction. It cannot establish that the token itself is an auxiliary. Keep the broad verb tag. Use source category as evidence alongside the sentence.
 * **Agreement.** Preserve gender, number and person only where the source specifies them. The separate agr_* attributes in other categories must not be copied onto verbs. Missing values are null in the helper. Registered slots reflect the original feature table, including Hindi-oriented distinctions. They need not describe overt agreement in every dialect.
 * **Honorifics.** Each language has 12 marked bundles, six Future, three subj and three hE_spl_h. All mark second person. False means the flag is absent. [Magahi LexD](https://github.com/apertium/apertium-mag/blob/b181381c10d4c41cd250704c3a4f59ba3e85e1cc/apertium-mag.mag.lexd#L943-L965) distinguishes subject person from object person and honorific level. Do not reinterpret object honorifics as BMM second-person agreement or force a Hindi politeness grade.
 * **Ambiguity.** Maithili `mAraba` has 13 verb readings, including a gerund and six honorific future readings. Its honorific slots 3, 7, 11, 15, 19 and 23 include gender-unspecified alternatives. The pilot keeps all of them. The exact slots are regression-tested.

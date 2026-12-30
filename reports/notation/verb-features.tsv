@@ -347,6 +347,7 @@ maithili	PstPerf_Minus_Aux_ila1	6	ila1	yA1	3	pl	m	False	v m pl 3 ila1 yA1	bmm_v 
 maithili	PstPerf_Minus_Aux_ila1	7	ila1	yA1	1	sg	f	False	v f sg 1 ila1 yA1	bmm_v p1 f sg bmm_ila1 bmm_yA1
 maithili	PstPerf_Minus_Aux_ila1	8	ila1	yA1	1	pl	f	False	v f pl 1 ila1 yA1	bmm_v p1 f pl bmm_ila1 bmm_yA1
 maithili	PstPerf_Minus_Aux_ila1	9	ila1	yA1	2	sg	f	False	v f sg 2 ila1 yA1	bmm_v p2 f sg bmm_ila1 bmm_yA1
+maithili	PstPerf_Plus_Aux_e1_yale	1	yale	yA	-	-	-	False	v yale yA emph1	bmm_v bmm_yale bmm_yA bmm_emph1
 maithili	PstPerf_Plus_Aux_e_yale	1	yale	yA	-	-	-	False	v yale yA emph	bmm_v bmm_yale bmm_yA bmm_emph
 maithili	PstPerf_Plus_Aux_yale	1	yale	yA	-	-	-	False	v yale yA	bmm_v bmm_yale bmm_yA
 maithili	PstPerf_Plus_Aux_yale1	1	yale1	yA1	-	-	-	False	v yale1 yA1	bmm_v bmm_yale1 bmm_yA1

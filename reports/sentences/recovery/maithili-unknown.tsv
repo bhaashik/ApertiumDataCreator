@@ -1322,7 +1322,6 @@ geleUz	गेलेऊँ	11	VAUX:11		0	0
 nirGAriwa	निर्घारित	11	NN:11		0	0
 BanasiyA	भनसिया	11	NN:11		0	0
 rUcigara	रूचिगर	11	JJ:11		0	0
-pahuzcalahUz	पहुँचलहूँ	11	VM:11		0	0
 lokinika	लोकिनिक	11	NN:11		0	0
 raMgayoxXA	रंगयोद्धा	11	NN:11		0	0
 rAIwa	राईत	11	NN:11		0	0
@@ -4923,7 +4922,6 @@ sampUrNAnanxaka	सम्पूर्णानन्दक	2	NNP:2		0	0
 kASIme	काशीमे	2	NNP:1 NN:1		0	0
 aelApara	अएलापर	2	VM:1 PSP:1		0	0
 anwarvIkRA	अन्तर्वीक्षा	2	NN:2		0	0
-bEsalo	बैसलो	2	VM:2		0	0
 wAvawa	तावत	2	NST:2		0	0
 eksapartaka	एक्सपर्टक	2	NN:2		0	0
 vaswukez	वस्तुकेँ	2	NN:2		0	0
@@ -5663,7 +5661,6 @@ sAMJaka	सांझक	2	NN:2		0	0
 simiwa	सिमित	2	NN:2		0	0
 GaNtA	घण्टा	2	NN:2		0	0
 najZara	नज़र	2	NN:2		0	0
-xabocalO	दबोचलौ	2	VM:2		0	0
 dabbA	डब्बा	2	NN:2		0	0
 buJipadEwa	बुझिपडैत	2	VM:2		0	0
 KidkIka	खिड्कीक	2	NN:2		0	0
@@ -5881,7 +5878,6 @@ gaI	गई	2	-:1 VAUX:1		0	0
 howe	होते	2	-:1 UNK:1		0	0
 gaye	गये	2	-:2		0	0
 hoMge	होंगे	2	-:2		0	0
-xeKalahUz	देखलहूँ	2	-:2		0	0
 bilamba	बिलम्ब	2	-:1 NN:1		0	0
 BakwiBAvasaz	भक्तिभावसँ	2	NN:1 RB:1		0	0
 vyApAra	व्यापार	2	NN:2		0	0
@@ -6176,7 +6172,6 @@ lEpatopa	लैपटोप	1	NN:1		0	0
 anaTewE	अनठेतै	1	VM:1		0	0
 BoraharavA	भोरहरवा	1	NN:1		0	0
 kelahina	केलहिन	1	VM:1		0	0
-BetalO	भेटलौ	1	VM:1		0	0
 lebOka	लेबौक	1	VAUX:1		0	0
 AnalOM	आनलौं	1	VM:1		0	0
 paDZalA	पढ़ला	1	VM:1		0	0
@@ -11838,7 +11833,6 @@ sawkarmaka	सत्कर्मक	1	NN:1		0	0
 xuSmasana	दुश्मसन	1	NN:1		0	0
 banOnAi	बनौनाइ	1	VM:1		0	0
 CodZabez	छोड़बेँ	1	VM:1		0	0
-uTalO	उठलौ	1	VM:1		0	0
 sUryaka	सूर्यक	1	NN:1		0	0
 xeKabez	देखबेँ	1	VM:1		0	0
 anhUrA	अन्हूरा	1	VM:1		0	0
@@ -11934,7 +11928,6 @@ naRtaya	नष्टय	1	NN:1		0	0
 bAala	बाअल	1	NNP:1		0	0
 xaNdevawa	दण्डेवत	1	NN:1		0	0
 kqpe	कृपे	1	NN:1		0	0
-liKalo	लिखलो	1	VM:1		0	0
 banEka	बनैक	1	VM:1		0	0
 uTani	उठनि	1	VAUX:1		0	0
 xUwaka	दूतक	1	NN:1		0	0

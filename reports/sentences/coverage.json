@@ -33,18 +33,18 @@
   },
   "maithili": {
     "ambiguous": 89961,
-    "candidates": 472625,
+    "candidates": 472811,
     "distinct_WX": 19247,
     "distinct_sentences": 8458,
     "empty": 159,
     "mismatches": 0,
-    "multiple_lemmas": 19679,
-    "multiple_pos": 35187,
+    "multiple_lemmas": 19680,
+    "multiple_pos": 35188,
     "script_review": 32401,
     "sentences": 13061,
     "tokens": 219577,
-    "unique": 30833,
-    "unknown": 66223,
+    "unique": 30853,
+    "unknown": 66203,
     "with_source_pos": 210986
   }
 }

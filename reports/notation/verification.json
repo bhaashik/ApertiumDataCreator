@@ -46,24 +46,24 @@
     "errors": {}
   },
   "maithili": {
-    "original_sha256": "9cd3b04f8736a4f64f37790fcb9f6e2132c66ab853ca199880227e29f95f7634",
-    "restored_sha256": "9cd3b04f8736a4f64f37790fcb9f6e2132c66ab853ca199880227e29f95f7634",
-    "extended_sha256": "4abea400048a4b68e23eb1660272fb24e050193cc0d8749fc210fa07d664960d",
-    "audit_sha256": "d472aa970ec7aa179c1f827039b172f864e1adbddc99cfb0c21607cf614d9e95",
+    "original_sha256": "9f232e2a418050a51dbeb283a496ccdd777385f476358ccd30a1ddfaf82291f2",
+    "restored_sha256": "9f232e2a418050a51dbeb283a496ccdd777385f476358ccd30a1ddfaf82291f2",
+    "extended_sha256": "2bfe703d43a62fb877bcaae31f6f07e1cb02fadc62965c78af8fa296f1f7317d",
+    "audit_sha256": "150a67f4b9993f84a5988fe9f8d9fdc0bcce5ee8170f303fd825e7310d100e3f",
     "counts": {
-      "dialect_forms": 14867,
-      "files": 120,
+      "dialect_forms": 15051,
+      "files": 121,
       "incomplete": 1,
-      "lr_ambiguous": 4495031,
-      "lr_inputs": 5320699,
+      "lr_ambiguous": 4495111,
+      "lr_inputs": 5399140,
       "model_only": 15,
       "repaired": 740,
-      "rl_ambiguous": 1446273,
-      "rl_inputs": 1687511,
+      "rl_ambiguous": 1452857,
+      "rl_inputs": 1694095,
       "source": 625668,
-      "templates": 646,
-      "unresolved": 28964,
-      "xml": 596719
+      "templates": 656,
+      "unresolved": 22379,
+      "xml": 603304
     },
     "errors": {}
   }
