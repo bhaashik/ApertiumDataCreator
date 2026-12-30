@@ -1,0 +1,77 @@
+{
+  "revision": "f8e59647f4c12c85461a33b6f5c59e7b46f81d2d",
+  "commits": 11,
+  "historical_paths": 365,
+  "bhojpuri": {
+    "paradigms": 121,
+    "groups": 38,
+    "rows": 7142,
+    "distinct_bindings": 7142,
+    "shared_time_rows": 7021
+  },
+  "magahi": {
+    "paradigms": 120,
+    "groups": 33,
+    "rows": 8701,
+    "distinct_bindings": 8701,
+    "shared_time_rows": 8633
+  },
+  "maithili": {
+    "paradigms": 121,
+    "groups": 107,
+    "rows": 22379,
+    "distinct_bindings": 18965,
+    "shared_time_rows": 6585,
+    "noun": {
+      "model": "ladZikI",
+      "rows": 8095,
+      "distinct_lemmas": 6448,
+      "slot_counts": [
+        5,
+        18,
+        4
+      ],
+      "missing_features": [
+        "n",
+        "f",
+        "pl",
+        "3",
+        "o",
+        "emph1"
+      ],
+      "other_tables": {
+        "Noun_f": {
+          "models": 16,
+          "unequal_plural_sets": []
+        },
+        "Noun_f_e": {
+          "models": 16,
+          "unequal_plural_sets": [
+            "BAsA"
+          ]
+        },
+        "Noun_f_rednt_e1": {
+          "models": 14,
+          "unequal_plural_sets": []
+        },
+        "Noun_m_e1": {
+          "models": 16,
+          "unequal_plural_sets": [
+            "ladZikA"
+          ]
+        },
+        "Noun_m_rednt_e1": {
+          "models": 15,
+          "unequal_plural_sets": []
+        }
+      },
+      "direct_plural_surfaces": 116036,
+      "exact_model_hits": {
+        "raw-text/maithili-all.txt": {},
+        "pos-tagged/maithili-pos-tagged-ver-1.3.txt": {},
+        "chunked/maithili-chunked-ver-1.3.txt": {}
+      },
+      "direct_plural_surface_hits": 3
+    }
+  }
+}

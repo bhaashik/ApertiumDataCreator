@@ -60,3 +60,5 @@ inputs and their complete candidate sets. Each language's JSON report lists
 repaired and unresolved groups, example CSV records, incomplete blocks and
 conversion errors. Add `--strict` to also fail on unresolved or incomplete
 source data.
+
+The [Project Varanasi investigation](../../reports/varanasi/README.md) checks all remaining groups against the original release and history.
