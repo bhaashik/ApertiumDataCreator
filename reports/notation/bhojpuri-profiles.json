@@ -1,0 +1,13 @@
+{
+  "bundles": 486,
+  "byte_round_trip": true,
+  "categories": 121,
+  "duplicate_paths": 454529,
+  "lr_inputs": 2184723,
+  "lr_multiple_outputs": 1155071,
+  "mismatches": 0,
+  "pairs": 4333887,
+  "rl_inputs": 1543616,
+  "rl_multiple_outputs": 1167249,
+  "xml_paths": 4788416
+}

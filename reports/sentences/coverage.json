@@ -1,0 +1,50 @@
+{
+  "bhojpuri": {
+    "ambiguous": 100991,
+    "candidates": 386956,
+    "distinct_WX": 21210,
+    "distinct_sentences": 12005,
+    "empty": 7,
+    "mismatches": 0,
+    "multiple_lemmas": 31126,
+    "multiple_pos": 49747,
+    "script_review": 36230,
+    "sentences": 15259,
+    "tokens": 234673,
+    "unique": 33450,
+    "unknown": 63995,
+    "with_source_pos": 228843
+  },
+  "magahi": {
+    "ambiguous": 63189,
+    "candidates": 244002,
+    "distinct_WX": 11979,
+    "distinct_sentences": 7928,
+    "empty": 8,
+    "mismatches": 0,
+    "multiple_lemmas": 21767,
+    "multiple_pos": 32493,
+    "script_review": 40532,
+    "sentences": 15014,
+    "tokens": 178168,
+    "unique": 19434,
+    "unknown": 55005,
+    "with_source_pos": 171585
+  },
+  "maithili": {
+    "ambiguous": 89961,
+    "candidates": 472625,
+    "distinct_WX": 19247,
+    "distinct_sentences": 8458,
+    "empty": 159,
+    "mismatches": 0,
+    "multiple_lemmas": 19679,
+    "multiple_pos": 35187,
+    "script_review": 32401,
+    "sentences": 13061,
+    "tokens": 219577,
+    "unique": 30833,
+    "unknown": 66223,
+    "with_source_pos": 210986
+  }
+}

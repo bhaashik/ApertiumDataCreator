@@ -259,6 +259,8 @@ python3 tools/audit_monodix.py "$d" --all --strict
 
 ### Hindi-extended v1
 
+See [sentence candidates and full profile checks](reports/sentences/README.md) for the unranked readings used in contextual disambiguation experiments.
+
 Run `bash tools/verify_monodix.sh --extended --all` for the separate
 [Hindi-extended dictionaries](output/hindi-extended/). The
 [notation guide and reversible mapping tables](reports/notation/README.md)

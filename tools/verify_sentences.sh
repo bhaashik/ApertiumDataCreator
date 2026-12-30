@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+# Exercise both compiled profiles, then export and audit every POS corpus.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+: "${LEGACY:?Set LEGACY to the directory with the original FSTs}"
+: "${EXTENDED:?Set EXTENDED to the directory with Hindi-extended v1 FSTs}"
+target=$(mktemp -d "${TMPDIR:-/tmp}/sentences.XXXXXXXX")
+echo "Candidate records and reports in $target"
+python3 -B -m unittest discover -s tools -p 'test_*.py'
+for lang in bhojpuri magahi maithili; do
+    python3 -B tools/sentence_candidates.py "$EXTENDED" "$lang" --corpus \
+        > "$target/$lang.jsonl" 2> "$target/$lang.stats" || { cat "$target/$lang.stats" >&2; exit 1; }
+done
+python3 -B tools/audit_sentences.py "$target" "$LEGACY" > "$target/coverage.json"
+cmp "$target/coverage.json" reports/sentences/coverage.json
+echo "All three corpora matched the legacy analyzers and saved coverage."
