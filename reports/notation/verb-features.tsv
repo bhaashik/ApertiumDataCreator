@@ -1,0 +1,411 @@
+language	category	slots	source_TAM	Hindi_TAM	person	number	gender	honorific	legacy	extended
+bhojpuri	Adv_Time_e_wai	1	wai	we_hI	-	-	-	False	v wai we_hI emph	bmm_v bmm_wai bmm_we_hI bmm_emph
+bhojpuri	Asp_Habitual_ala	1	ala	yA_asp	-	-	-	False	v ala yA_asp	bmm_v bmm_ala bmm_yA_asp
+bhojpuri	Future	1	gA	gA	1	sg	m	False	v m sg 1 gA gA	bmm_v fut p1 m sg bmm_gA bmm_gA
+bhojpuri	Future	10	gA	gA	2	sg	f	False	v f sg 2 gA gA	bmm_v fut p2 f sg bmm_gA bmm_gA
+bhojpuri	Future	11	gA	gA	2	sg	f	True	v f sg 2 gA gA hon	bmm_v fut p2 f sg bmm_gA bmm_gA bmm_hon
+bhojpuri	Future	12	gA	gA	3	sg	f	False	v f sg 3 gA gA	bmm_v fut p3 f sg bmm_gA bmm_gA
+bhojpuri	Future	13	gA	gA	1	pl	f	False	v f pl 1 gA gA	bmm_v fut p1 f pl bmm_gA bmm_gA
+bhojpuri	Future	14	gA	gA	2	pl	f	False	v f pl 2 gA gA	bmm_v fut p2 f pl bmm_gA bmm_gA
+bhojpuri	Future	15	gA	gA	2	pl	f	True	v f pl 2 gA gA hon	bmm_v fut p2 f pl bmm_gA bmm_gA bmm_hon
+bhojpuri	Future	16	gA	gA	3	pl	f	False	v f pl 3 gA gA	bmm_v fut p3 f pl bmm_gA bmm_gA
+bhojpuri	Future	19	gA	gA	2	sg	-	True	v sg 2 gA gA hon	bmm_v fut p2 sg bmm_gA bmm_gA bmm_hon
+bhojpuri	Future	2	gA	gA	2	sg	m	False	v m sg 2 gA gA	bmm_v fut p2 m sg bmm_gA bmm_gA
+bhojpuri	Future	23	gA	gA	2	pl	-	True	v pl 2 gA gA hon	bmm_v fut p2 pl bmm_gA bmm_gA bmm_hon
+bhojpuri	Future	3	gA	gA	2	sg	m	True	v m sg 2 gA gA hon	bmm_v fut p2 m sg bmm_gA bmm_gA bmm_hon
+bhojpuri	Future	4	gA	gA	3	sg	m	False	v m sg 3 gA gA	bmm_v fut p3 m sg bmm_gA bmm_gA
+bhojpuri	Future	5	gA	gA	1	pl	m	False	v m pl 1 gA gA	bmm_v fut p1 m pl bmm_gA bmm_gA
+bhojpuri	Future	6	gA	gA	2	pl	m	False	v m pl 2 gA gA	bmm_v fut p2 m pl bmm_gA bmm_gA
+bhojpuri	Future	7	gA	gA	2	pl	m	True	v m pl 2 gA gA hon	bmm_v fut p2 m pl bmm_gA bmm_gA bmm_hon
+bhojpuri	Future	8	gA	gA	3	pl	m	False	v m pl 3 gA gA	bmm_v fut p3 m pl bmm_gA bmm_gA
+bhojpuri	Future	9	gA	gA	1	sg	f	False	v f sg 1 gA gA	bmm_v fut p1 f sg bmm_gA bmm_gA
+bhojpuri	Future_e	1	gA	gA	-	-	-	False	v gA gA emph	bmm_v fut bmm_gA bmm_gA bmm_emph
+bhojpuri	Future_e1	1	gA	gA	-	-	-	False	v gA gA emph1	bmm_v fut bmm_gA bmm_gA bmm_emph1
+bhojpuri	Gerund_ba	1	ba	nA	-	-	-	False	v ba nA	bmm_v bmm_ba bmm_nA
+bhojpuri	Gerund_ba_e	1	ba	nA	-	-	-	False	v ba nA emph	bmm_v bmm_ba bmm_nA bmm_emph
+bhojpuri	Gerund_ba_e1	1	ba	nA	-	-	-	False	v ba nA emph1	bmm_v bmm_ba bmm_nA bmm_emph1
+bhojpuri	Infinitive_yeke	1	yeke	nA	-	sg	m	False	v m sg yeke nA	bmm_v inf m sg bmm_yeke bmm_nA
+bhojpuri	Infinitive_yeke	2	yeke	nA	-	pl	m	False	v m pl yeke nA	bmm_v inf m pl bmm_yeke bmm_nA
+bhojpuri	Infinitive_yeke	3	yeke	nA	-	sg	f	False	v f sg yeke nA	bmm_v inf f sg bmm_yeke bmm_nA
+bhojpuri	Infinitive_yeke	4	yeke	nA	-	pl	f	False	v f pl yeke nA	bmm_v inf f pl bmm_yeke bmm_nA
+bhojpuri	Infinitive_yeke_e	1	yeke	nA	-	sg	m	False	v m sg yeke nA emph	bmm_v inf m sg bmm_yeke bmm_nA bmm_emph
+bhojpuri	Infinitive_yeke_e1	1	yeke	nA	-	-	-	False	v yeke nA emph1	bmm_v inf bmm_yeke bmm_nA bmm_emph1
+bhojpuri	Optative1_Aux_ha	1	hE	hE	1	sg	-	False	v sg 1 hE hE mood1	bmm_v p1 sg bmm_hE bmm_hE bmm_mood1
+bhojpuri	Optative_Aux_ha	1	hE	hE	1	sg	-	False	v sg 1 hE hE mood	bmm_v p1 sg bmm_hE bmm_hE bmm_mood
+bhojpuri	Pres_Prog_Asp_Aux_A	1	A	hE	1	sg	m	False	v m sg 1 A hE	bmm_v p1 m sg bmm_A bmm_hE
+bhojpuri	Pres_Prog_Asp_Aux_A	10	A	hE	2	pl	f	False	v f pl 2 A hE	bmm_v p2 f pl bmm_A bmm_hE
+bhojpuri	Pres_Prog_Asp_Aux_A	11	A	hE	3	sg	f	False	v f sg 3 A hE	bmm_v p3 f sg bmm_A bmm_hE
+bhojpuri	Pres_Prog_Asp_Aux_A	12	A	hE	3	pl	f	False	v f pl 3 A hE	bmm_v p3 f pl bmm_A bmm_hE
+bhojpuri	Pres_Prog_Asp_Aux_A	2	A	hE	1	pl	m	False	v m pl 1 A hE	bmm_v p1 m pl bmm_A bmm_hE
+bhojpuri	Pres_Prog_Asp_Aux_A	3	A	hE	2	sg	m	False	v m sg 2 A hE	bmm_v p2 m sg bmm_A bmm_hE
+bhojpuri	Pres_Prog_Asp_Aux_A	4	A	hE	2	pl	m	False	v m pl 2 A hE	bmm_v p2 m pl bmm_A bmm_hE
+bhojpuri	Pres_Prog_Asp_Aux_A	5	A	hE	3	sg	m	False	v m sg 3 A hE	bmm_v p3 m sg bmm_A bmm_hE
+bhojpuri	Pres_Prog_Asp_Aux_A	6	A	hE	3	pl	m	False	v m pl 3 A hE	bmm_v p3 m pl bmm_A bmm_hE
+bhojpuri	Pres_Prog_Asp_Aux_A	7	A	hE	1	sg	f	False	v f sg 1 A hE	bmm_v p1 f sg bmm_A bmm_hE
+bhojpuri	Pres_Prog_Asp_Aux_A	8	A	hE	1	pl	f	False	v f pl 1 A hE	bmm_v p1 f pl bmm_A bmm_hE
+bhojpuri	Pres_Prog_Asp_Aux_A	9	A	hE	2	sg	f	False	v f sg 2 A hE	bmm_v p2 f sg bmm_A bmm_hE
+bhojpuri	Pres_Prog_Asp_e1_wa	1	wa	rahA	-	-	-	False	v wa rahA emph1	bmm_v bmm_wa bmm_rahA bmm_emph1
+bhojpuri	Pres_Prog_Asp_e_wa	1	wa	rahA	-	-	-	False	v wa rahA emph	bmm_v bmm_wa bmm_rahA bmm_emph
+bhojpuri	Pres_Prog_Asp_wa	1	wa	rahA	-	-	-	False	v wa rahA	bmm_v bmm_wa bmm_rahA
+bhojpuri	Pres_Prtcpl_e1_wa1	1	wa1	wA_huA	-	-	-	False	v wa1 wA_huA emph1	bmm_v bmm_wa1 bmm_wA_huA bmm_emph1
+bhojpuri	Pres_Prtcpl_e_wa1	1	wa1	wA_huA	-	-	-	False	v wa1 wA_huA emph	bmm_v bmm_wa1 bmm_wA_huA bmm_emph
+bhojpuri	Pres_Prtcpl_rdp_wai1	1	wai1	wA_huA	-	-	-	False	v wai1 wA_huA rdp	bmm_v bmm_wai1 bmm_wA_huA bmm_rdp
+bhojpuri	Pres_Prtcpl_wa1	1	wa1	wA_huA	-	-	-	False	v wa1 wA_huA	bmm_v bmm_wa1 bmm_wA_huA
+bhojpuri	PstPerf_Minus_Aux_ila	1	ila	yA	1	sg	m	False	v m sg 1 ila yA	bmm_v p1 m sg bmm_ila bmm_yA
+bhojpuri	PstPerf_Minus_Aux_ila	10	ila	yA	2	pl	f	False	v f pl 2 ila yA	bmm_v p2 f pl bmm_ila bmm_yA
+bhojpuri	PstPerf_Minus_Aux_ila	11	ila	yA	3	sg	f	False	v f sg 3 ila yA	bmm_v p3 f sg bmm_ila bmm_yA
+bhojpuri	PstPerf_Minus_Aux_ila	12	ila	yA	3	pl	f	False	v f pl 3 ila yA	bmm_v p3 f pl bmm_ila bmm_yA
+bhojpuri	PstPerf_Minus_Aux_ila	2	ila	yA	1	pl	m	False	v m pl 1 ila yA	bmm_v p1 m pl bmm_ila bmm_yA
+bhojpuri	PstPerf_Minus_Aux_ila	3	ila	yA	2	sg	m	False	v m sg 2 ila yA	bmm_v p2 m sg bmm_ila bmm_yA
+bhojpuri	PstPerf_Minus_Aux_ila	4	ila	yA	2	pl	m	False	v m pl 2 ila yA	bmm_v p2 m pl bmm_ila bmm_yA
+bhojpuri	PstPerf_Minus_Aux_ila	5	ila	yA	3	sg	m	False	v m sg 3 ila yA	bmm_v p3 m sg bmm_ila bmm_yA
+bhojpuri	PstPerf_Minus_Aux_ila	6	ila	yA	3	pl	m	False	v m pl 3 ila yA	bmm_v p3 m pl bmm_ila bmm_yA
+bhojpuri	PstPerf_Minus_Aux_ila	7	ila	yA	1	sg	f	False	v f sg 1 ila yA	bmm_v p1 f sg bmm_ila bmm_yA
+bhojpuri	PstPerf_Minus_Aux_ila	8	ila	yA	1	pl	f	False	v f pl 1 ila yA	bmm_v p1 f pl bmm_ila bmm_yA
+bhojpuri	PstPerf_Minus_Aux_ila	9	ila	yA	2	sg	f	False	v f sg 2 ila yA	bmm_v p2 f sg bmm_ila bmm_yA
+bhojpuri	PstPerf_Minus_Aux_ila1	1	ila1	yA1	1	sg	m	False	v m sg 1 ila1 yA1	bmm_v p1 m sg bmm_ila1 bmm_yA1
+bhojpuri	PstPerf_Minus_Aux_ila1	10	ila1	yA1	2	pl	f	False	v f pl 2 ila1 yA1	bmm_v p2 f pl bmm_ila1 bmm_yA1
+bhojpuri	PstPerf_Minus_Aux_ila1	11	ila1	yA1	3	sg	f	False	v f sg 3 ila1 yA1	bmm_v p3 f sg bmm_ila1 bmm_yA1
+bhojpuri	PstPerf_Minus_Aux_ila1	12	ila1	yA1	3	pl	f	False	v f pl 3 ila1 yA1	bmm_v p3 f pl bmm_ila1 bmm_yA1
+bhojpuri	PstPerf_Minus_Aux_ila1	2	ila1	yA1	1	pl	m	False	v m pl 1 ila1 yA1	bmm_v p1 m pl bmm_ila1 bmm_yA1
+bhojpuri	PstPerf_Minus_Aux_ila1	3	ila1	yA1	2	sg	m	False	v m sg 2 ila1 yA1	bmm_v p2 m sg bmm_ila1 bmm_yA1
+bhojpuri	PstPerf_Minus_Aux_ila1	4	ila1	yA1	2	pl	m	False	v m pl 2 ila1 yA1	bmm_v p2 m pl bmm_ila1 bmm_yA1
+bhojpuri	PstPerf_Minus_Aux_ila1	5	ila1	yA1	3	sg	m	False	v m sg 3 ila1 yA1	bmm_v p3 m sg bmm_ila1 bmm_yA1
+bhojpuri	PstPerf_Minus_Aux_ila1	6	ila1	yA1	3	pl	m	False	v m pl 3 ila1 yA1	bmm_v p3 m pl bmm_ila1 bmm_yA1
+bhojpuri	PstPerf_Minus_Aux_ila1	7	ila1	yA1	1	sg	f	False	v f sg 1 ila1 yA1	bmm_v p1 f sg bmm_ila1 bmm_yA1
+bhojpuri	PstPerf_Minus_Aux_ila1	8	ila1	yA1	1	pl	f	False	v f pl 1 ila1 yA1	bmm_v p1 f pl bmm_ila1 bmm_yA1
+bhojpuri	PstPerf_Minus_Aux_ila1	9	ila1	yA1	2	sg	f	False	v f sg 2 ila1 yA1	bmm_v p2 f sg bmm_ila1 bmm_yA1
+bhojpuri	PstPerf_Plus_Aux_e1_yale	1	yale	yA	-	-	-	False	v yale yA emph1	bmm_v bmm_yale bmm_yA bmm_emph1
+bhojpuri	PstPerf_Plus_Aux_e_yale	1	yale	yA	-	-	-	False	v yale yA emph	bmm_v bmm_yale bmm_yA bmm_emph
+bhojpuri	PstPerf_Plus_Aux_yale	1	yale	yA	-	-	-	False	v yale yA	bmm_v bmm_yale bmm_yA
+bhojpuri	PstPerf_Plus_Aux_yale1	1	yale1	yA1	-	-	-	False	v yale1 yA1	bmm_v bmm_yale1 bmm_yA1
+bhojpuri	Pst_Perf_Prtcpl_yala	1	yala	yA_huA	-	-	-	False	v yala yA_huA	bmm_v bmm_yala bmm_yA_huA
+bhojpuri	Pst_Perf_Prtcpl_yala1	1	yala1	yA1_huA	-	-	-	False	v yala1 yA1_huA	bmm_v bmm_yala1 bmm_yA1_huA
+bhojpuri	Root	1	-	-	-	-	-	False	v	bmm_v
+bhojpuri	hE	1	hE	hE	1	sg	-	False	v sg 1 hE hE	bmm_v p1 sg bmm_hE bmm_hE
+bhojpuri	hE	2	hE	hE	2	sg	-	False	v sg 2 hE hE	bmm_v p2 sg bmm_hE bmm_hE
+bhojpuri	hE	3	hE	hE	3	sg	-	False	v sg 3 hE hE	bmm_v p3 sg bmm_hE bmm_hE
+bhojpuri	hE	4	hE	hE	1	pl	-	False	v pl 1 hE hE	bmm_v p1 pl bmm_hE bmm_hE
+bhojpuri	hE	5	hE	hE	2	pl	-	False	v pl 2 hE hE	bmm_v p2 pl bmm_hE bmm_hE
+bhojpuri	hE	6	hE	hE	3	pl	-	False	v pl 3 hE hE	bmm_v p3 pl bmm_hE bmm_hE
+bhojpuri	hE_e	1	hE	hE	3	sg	-	False	v sg 3 hE hE emph	bmm_v p3 sg bmm_hE bmm_hE bmm_emph
+bhojpuri	hE_e1	1	hE	hE	3	sg	-	False	v sg 3 hE hE emph1	bmm_v p3 sg bmm_hE bmm_hE bmm_emph1
+bhojpuri	hE_neg	1	hE	hE	1	sg	-	False	v sg 1 hE hE neg	bmm_v p1 sg bmm_hE bmm_hE bmm_neg
+bhojpuri	hE_neg	2	hE	hE	2	sg	-	False	v sg 2 hE hE neg	bmm_v p2 sg bmm_hE bmm_hE bmm_neg
+bhojpuri	hE_neg	3	hE	hE	3	sg	-	False	v sg 3 hE hE neg	bmm_v p3 sg bmm_hE bmm_hE bmm_neg
+bhojpuri	hE_neg	4	hE	hE	1	pl	-	False	v pl 1 hE hE neg	bmm_v p1 pl bmm_hE bmm_hE bmm_neg
+bhojpuri	hE_neg	5	hE	hE	2	pl	-	False	v pl 2 hE hE neg	bmm_v p2 pl bmm_hE bmm_hE bmm_neg
+bhojpuri	hE_neg	6	hE	hE	3	pl	-	False	v pl 3 hE hE neg	bmm_v p3 pl bmm_hE bmm_hE bmm_neg
+bhojpuri	hE_spl	1	hE	hE	-	pl	-	False	v pl hE hE	bmm_v pl bmm_hE bmm_hE
+bhojpuri	hE_spl_h	1	hE	hE	2	sg	-	True	v sg 2 hE hE hon	bmm_v p2 sg bmm_hE bmm_hE bmm_hon
+bhojpuri	hE_spl_h	2	hE	hE	2	pl	-	True	v pl 2 hE hE hon	bmm_v p2 pl bmm_hE bmm_hE bmm_hon
+bhojpuri	hE_spl_h	3	hE	hE	2	-	-	True	v 2 hE hE hon	bmm_v p2 bmm_hE bmm_hE bmm_hon
+bhojpuri	kara	1	kara	kara	-	-	-	False	v kara kara	bmm_v bmm_kara bmm_kara
+bhojpuri	kara_e	1	kara	kara	-	-	-	False	v kara kara emph	bmm_v bmm_kara bmm_kara bmm_emph
+bhojpuri	kara_e1	1	kara	kara	-	-	-	False	v kara kara emph1	bmm_v bmm_kara bmm_kara bmm_emph1
+bhojpuri	optative_ilA	1	ilA	wA_hE	1	sg	m	False	v m sg 1 ilA wA_hE	bmm_v p1 m sg bmm_ilA bmm_wA_hE
+bhojpuri	optative_ilA	10	ilA	wA_hE	2	pl	f	False	v f pl 2 ilA wA_hE	bmm_v p2 f pl bmm_ilA bmm_wA_hE
+bhojpuri	optative_ilA	11	ilA	wA_hE	3	sg	f	False	v f sg 3 ilA wA_hE	bmm_v p3 f sg bmm_ilA bmm_wA_hE
+bhojpuri	optative_ilA	12	ilA	wA_hE	3	pl	f	False	v f pl 3 ilA wA_hE	bmm_v p3 f pl bmm_ilA bmm_wA_hE
+bhojpuri	optative_ilA	2	ilA	wA_hE	1	pl	m	False	v m pl 1 ilA wA_hE	bmm_v p1 m pl bmm_ilA bmm_wA_hE
+bhojpuri	optative_ilA	3	ilA	wA_hE	2	sg	m	False	v m sg 2 ilA wA_hE	bmm_v p2 m sg bmm_ilA bmm_wA_hE
+bhojpuri	optative_ilA	4	ilA	wA_hE	2	pl	m	False	v m pl 2 ilA wA_hE	bmm_v p2 m pl bmm_ilA bmm_wA_hE
+bhojpuri	optative_ilA	5	ilA	wA_hE	3	sg	m	False	v m sg 3 ilA wA_hE	bmm_v p3 m sg bmm_ilA bmm_wA_hE
+bhojpuri	optative_ilA	6	ilA	wA_hE	3	pl	m	False	v m pl 3 ilA wA_hE	bmm_v p3 m pl bmm_ilA bmm_wA_hE
+bhojpuri	optative_ilA	7	ilA	wA_hE	1	sg	f	False	v f sg 1 ilA wA_hE	bmm_v p1 f sg bmm_ilA bmm_wA_hE
+bhojpuri	optative_ilA	8	ilA	wA_hE	1	pl	f	False	v f pl 1 ilA wA_hE	bmm_v p1 f pl bmm_ilA bmm_wA_hE
+bhojpuri	optative_ilA	9	ilA	wA_hE	2	sg	f	False	v f sg 2 ilA wA_hE	bmm_v p2 f sg bmm_ilA bmm_wA_hE
+bhojpuri	rahala	1	WA	WA	1	sg	m	False	v m sg 1 WA WA	bmm_v p1 m sg bmm_WA bmm_WA
+bhojpuri	rahala	10	WA	WA	1	pl	f	False	v f pl 1 WA WA	bmm_v p1 f pl bmm_WA bmm_WA
+bhojpuri	rahala	11	WA	WA	2	pl	f	False	v f pl 2 WA WA	bmm_v p2 f pl bmm_WA bmm_WA
+bhojpuri	rahala	12	WA	WA	3	pl	f	False	v f pl 3 WA WA	bmm_v p3 f pl bmm_WA bmm_WA
+bhojpuri	rahala	2	WA	WA	1	pl	m	False	v m pl 1 WA WA	bmm_v p1 m pl bmm_WA bmm_WA
+bhojpuri	rahala	3	WA	WA	2	sg	m	False	v m sg 2 WA WA	bmm_v p2 m sg bmm_WA bmm_WA
+bhojpuri	rahala	4	WA	WA	2	pl	m	False	v m pl 2 WA WA	bmm_v p2 m pl bmm_WA bmm_WA
+bhojpuri	rahala	5	WA	WA	3	sg	m	False	v m sg 3 WA WA	bmm_v p3 m sg bmm_WA bmm_WA
+bhojpuri	rahala	6	WA	WA	3	pl	m	False	v m pl 3 WA WA	bmm_v p3 m pl bmm_WA bmm_WA
+bhojpuri	rahala	7	WA	WA	1	sg	f	False	v f sg 1 WA WA	bmm_v p1 f sg bmm_WA bmm_WA
+bhojpuri	rahala	8	WA	WA	2	sg	f	False	v f sg 2 WA WA	bmm_v p2 f sg bmm_WA bmm_WA
+bhojpuri	rahala	9	WA	WA	3	sg	f	False	v f sg 3 WA WA	bmm_v p3 f sg bmm_WA bmm_WA
+bhojpuri	rahala_e	1	WA	WA	-	-	-	False	v WA WA emph	bmm_v bmm_WA bmm_WA bmm_emph
+bhojpuri	rahala_e1	1	WA	WA	-	-	-	False	v WA WA emph1	bmm_v bmm_WA bmm_WA bmm_emph1
+bhojpuri	subj	1	e	e	1	sg	-	False	v sg 1 e e	bmm_v p1 sg bmm_e bmm_e
+bhojpuri	subj	11	e	e	2	-	-	True	v 2 e e hon	bmm_v p2 bmm_e bmm_e bmm_hon
+bhojpuri	subj	2	e	e	2	sg	-	False	v sg 2 e e	bmm_v p2 sg bmm_e bmm_e
+bhojpuri	subj	3	e	e	2	sg	-	True	v sg 2 e e hon	bmm_v p2 sg bmm_e bmm_e bmm_hon
+bhojpuri	subj	4	e	e	3	sg	-	False	v sg 3 e e	bmm_v p3 sg bmm_e bmm_e
+bhojpuri	subj	5	e	e	1	pl	-	False	v pl 1 e e	bmm_v p1 pl bmm_e bmm_e
+bhojpuri	subj	6	e	e	2	pl	-	False	v pl 2 e e	bmm_v p2 pl bmm_e bmm_e
+bhojpuri	subj	7	e	e	2	pl	-	True	v pl 2 e e hon	bmm_v p2 pl bmm_e bmm_e bmm_hon
+bhojpuri	subj	8	e	e	3	pl	-	False	v pl 3 e e	bmm_v p3 pl bmm_e bmm_e
+magahi	Adv_Time_e_wai	1	wai	we_hI	-	-	-	False	v wai we_hI emph	bmm_v bmm_wai bmm_we_hI bmm_emph
+magahi	Asp_Habitual_ala	1	ala	yA_asp	-	-	-	False	v ala yA_asp	bmm_v bmm_ala bmm_yA_asp
+magahi	Future	1	gA	gA	1	sg	m	False	v m sg 1 gA gA	bmm_v fut p1 m sg bmm_gA bmm_gA
+magahi	Future	10	gA	gA	2	sg	f	False	v f sg 2 gA gA	bmm_v fut p2 f sg bmm_gA bmm_gA
+magahi	Future	11	gA	gA	2	sg	f	True	v f sg 2 gA gA hon	bmm_v fut p2 f sg bmm_gA bmm_gA bmm_hon
+magahi	Future	12	gA	gA	3	sg	f	False	v f sg 3 gA gA	bmm_v fut p3 f sg bmm_gA bmm_gA
+magahi	Future	13	gA	gA	1	pl	f	False	v f pl 1 gA gA	bmm_v fut p1 f pl bmm_gA bmm_gA
+magahi	Future	14	gA	gA	2	pl	f	False	v f pl 2 gA gA	bmm_v fut p2 f pl bmm_gA bmm_gA
+magahi	Future	15	gA	gA	2	pl	f	True	v f pl 2 gA gA hon	bmm_v fut p2 f pl bmm_gA bmm_gA bmm_hon
+magahi	Future	16	gA	gA	3	pl	f	False	v f pl 3 gA gA	bmm_v fut p3 f pl bmm_gA bmm_gA
+magahi	Future	19	gA	gA	2	sg	-	True	v sg 2 gA gA hon	bmm_v fut p2 sg bmm_gA bmm_gA bmm_hon
+magahi	Future	2	gA	gA	2	sg	m	False	v m sg 2 gA gA	bmm_v fut p2 m sg bmm_gA bmm_gA
+magahi	Future	23	gA	gA	2	pl	-	True	v pl 2 gA gA hon	bmm_v fut p2 pl bmm_gA bmm_gA bmm_hon
+magahi	Future	3	gA	gA	2	sg	m	True	v m sg 2 gA gA hon	bmm_v fut p2 m sg bmm_gA bmm_gA bmm_hon
+magahi	Future	4	gA	gA	3	sg	m	False	v m sg 3 gA gA	bmm_v fut p3 m sg bmm_gA bmm_gA
+magahi	Future	5	gA	gA	1	pl	m	False	v m pl 1 gA gA	bmm_v fut p1 m pl bmm_gA bmm_gA
+magahi	Future	6	gA	gA	2	pl	m	False	v m pl 2 gA gA	bmm_v fut p2 m pl bmm_gA bmm_gA
+magahi	Future	7	gA	gA	2	pl	m	True	v m pl 2 gA gA hon	bmm_v fut p2 m pl bmm_gA bmm_gA bmm_hon
+magahi	Future	8	gA	gA	3	pl	m	False	v m pl 3 gA gA	bmm_v fut p3 m pl bmm_gA bmm_gA
+magahi	Future	9	gA	gA	1	sg	f	False	v f sg 1 gA gA	bmm_v fut p1 f sg bmm_gA bmm_gA
+magahi	Future_e	1	gA	gA	-	-	-	False	v gA gA emph	bmm_v fut bmm_gA bmm_gA bmm_emph
+magahi	Future_e1	1	gA	gA	-	-	-	False	v gA gA emph1	bmm_v fut bmm_gA bmm_gA bmm_emph1
+magahi	Gerund_ba	1	ba	nA	-	-	-	False	v ba nA	bmm_v bmm_ba bmm_nA
+magahi	Gerund_ba_e	1	ba	nA	-	-	-	False	v ba nA emph	bmm_v bmm_ba bmm_nA bmm_emph
+magahi	Gerund_ba_e1	1	ba	nA	-	-	-	False	v ba nA emph1	bmm_v bmm_ba bmm_nA bmm_emph1
+magahi	Infinitive_yeke	1	yeke	nA	-	sg	m	False	v m sg yeke nA	bmm_v inf m sg bmm_yeke bmm_nA
+magahi	Infinitive_yeke	2	yeke	nA	-	pl	m	False	v m pl yeke nA	bmm_v inf m pl bmm_yeke bmm_nA
+magahi	Infinitive_yeke	3	yeke	nA	-	sg	f	False	v f sg yeke nA	bmm_v inf f sg bmm_yeke bmm_nA
+magahi	Infinitive_yeke	4	yeke	nA	-	pl	f	False	v f pl yeke nA	bmm_v inf f pl bmm_yeke bmm_nA
+magahi	Infinitive_yeke_e	1	yeke	nA	-	sg	m	False	v m sg yeke nA emph	bmm_v inf m sg bmm_yeke bmm_nA bmm_emph
+magahi	Infinitive_yeke_e1	1	yeke	nA	-	-	-	False	v yeke nA emph1	bmm_v inf bmm_yeke bmm_nA bmm_emph1
+magahi	Optative1_Aux_ha	1	hE	hE	1	sg	-	False	v sg 1 hE hE mood1	bmm_v p1 sg bmm_hE bmm_hE bmm_mood1
+magahi	Optative_Aux_ha	1	hE	hE	1	sg	-	False	v sg 1 hE hE mood	bmm_v p1 sg bmm_hE bmm_hE bmm_mood
+magahi	Pres_Prog_Asp_Aux_A	1	A	hE	1	sg	m	False	v m sg 1 A hE	bmm_v p1 m sg bmm_A bmm_hE
+magahi	Pres_Prog_Asp_Aux_A	10	A	hE	2	pl	f	False	v f pl 2 A hE	bmm_v p2 f pl bmm_A bmm_hE
+magahi	Pres_Prog_Asp_Aux_A	11	A	hE	3	sg	f	False	v f sg 3 A hE	bmm_v p3 f sg bmm_A bmm_hE
+magahi	Pres_Prog_Asp_Aux_A	12	A	hE	3	pl	f	False	v f pl 3 A hE	bmm_v p3 f pl bmm_A bmm_hE
+magahi	Pres_Prog_Asp_Aux_A	2	A	hE	1	pl	m	False	v m pl 1 A hE	bmm_v p1 m pl bmm_A bmm_hE
+magahi	Pres_Prog_Asp_Aux_A	3	A	hE	2	sg	m	False	v m sg 2 A hE	bmm_v p2 m sg bmm_A bmm_hE
+magahi	Pres_Prog_Asp_Aux_A	4	A	hE	2	pl	m	False	v m pl 2 A hE	bmm_v p2 m pl bmm_A bmm_hE
+magahi	Pres_Prog_Asp_Aux_A	5	A	hE	3	sg	m	False	v m sg 3 A hE	bmm_v p3 m sg bmm_A bmm_hE
+magahi	Pres_Prog_Asp_Aux_A	6	A	hE	3	pl	m	False	v m pl 3 A hE	bmm_v p3 m pl bmm_A bmm_hE
+magahi	Pres_Prog_Asp_Aux_A	7	A	hE	1	sg	f	False	v f sg 1 A hE	bmm_v p1 f sg bmm_A bmm_hE
+magahi	Pres_Prog_Asp_Aux_A	8	A	hE	1	pl	f	False	v f pl 1 A hE	bmm_v p1 f pl bmm_A bmm_hE
+magahi	Pres_Prog_Asp_Aux_A	9	A	hE	2	sg	f	False	v f sg 2 A hE	bmm_v p2 f sg bmm_A bmm_hE
+magahi	Pres_Prog_Asp_e1_wa	1	wa	rahA	-	-	-	False	v wa rahA emph1	bmm_v bmm_wa bmm_rahA bmm_emph1
+magahi	Pres_Prog_Asp_e_wa	1	wa	rahA	-	-	-	False	v wa rahA emph	bmm_v bmm_wa bmm_rahA bmm_emph
+magahi	Pres_Prog_Asp_wa	1	wa	rahA	-	-	-	False	v wa rahA	bmm_v bmm_wa bmm_rahA
+magahi	Pres_Prtcpl_e1_wa1	1	wa1	wA_huA	-	-	-	False	v wa1 wA_huA emph1	bmm_v bmm_wa1 bmm_wA_huA bmm_emph1
+magahi	Pres_Prtcpl_e_wa1	1	wa1	wA_huA	-	-	-	False	v wa1 wA_huA emph	bmm_v bmm_wa1 bmm_wA_huA bmm_emph
+magahi	Pres_Prtcpl_rdp_wai1	1	wai1	wA_huA	-	-	-	False	v wai1 wA_huA rdp	bmm_v bmm_wai1 bmm_wA_huA bmm_rdp
+magahi	Pres_Prtcpl_wa1	1	wa1	wA_huA	-	-	-	False	v wa1 wA_huA	bmm_v bmm_wa1 bmm_wA_huA
+magahi	PstPerf_Minus_Aux_ila	1	ila	yA	1	sg	m	False	v m sg 1 ila yA	bmm_v p1 m sg bmm_ila bmm_yA
+magahi	PstPerf_Minus_Aux_ila	10	ila	yA	2	pl	f	False	v f pl 2 ila yA	bmm_v p2 f pl bmm_ila bmm_yA
+magahi	PstPerf_Minus_Aux_ila	11	ila	yA	3	sg	f	False	v f sg 3 ila yA	bmm_v p3 f sg bmm_ila bmm_yA
+magahi	PstPerf_Minus_Aux_ila	12	ila	yA	3	pl	f	False	v f pl 3 ila yA	bmm_v p3 f pl bmm_ila bmm_yA
+magahi	PstPerf_Minus_Aux_ila	2	ila	yA	1	pl	m	False	v m pl 1 ila yA	bmm_v p1 m pl bmm_ila bmm_yA
+magahi	PstPerf_Minus_Aux_ila	3	ila	yA	2	sg	m	False	v m sg 2 ila yA	bmm_v p2 m sg bmm_ila bmm_yA
+magahi	PstPerf_Minus_Aux_ila	4	ila	yA	2	pl	m	False	v m pl 2 ila yA	bmm_v p2 m pl bmm_ila bmm_yA
+magahi	PstPerf_Minus_Aux_ila	5	ila	yA	3	sg	m	False	v m sg 3 ila yA	bmm_v p3 m sg bmm_ila bmm_yA
+magahi	PstPerf_Minus_Aux_ila	6	ila	yA	3	pl	m	False	v m pl 3 ila yA	bmm_v p3 m pl bmm_ila bmm_yA
+magahi	PstPerf_Minus_Aux_ila	7	ila	yA	1	sg	f	False	v f sg 1 ila yA	bmm_v p1 f sg bmm_ila bmm_yA
+magahi	PstPerf_Minus_Aux_ila	8	ila	yA	1	pl	f	False	v f pl 1 ila yA	bmm_v p1 f pl bmm_ila bmm_yA
+magahi	PstPerf_Minus_Aux_ila	9	ila	yA	2	sg	f	False	v f sg 2 ila yA	bmm_v p2 f sg bmm_ila bmm_yA
+magahi	PstPerf_Minus_Aux_ila1	1	ila1	yA1	1	sg	m	False	v m sg 1 ila1 yA1	bmm_v p1 m sg bmm_ila1 bmm_yA1
+magahi	PstPerf_Minus_Aux_ila1	10	ila1	yA1	2	pl	f	False	v f pl 2 ila1 yA1	bmm_v p2 f pl bmm_ila1 bmm_yA1
+magahi	PstPerf_Minus_Aux_ila1	11	ila1	yA1	3	sg	f	False	v f sg 3 ila1 yA1	bmm_v p3 f sg bmm_ila1 bmm_yA1
+magahi	PstPerf_Minus_Aux_ila1	12	ila1	yA1	3	pl	f	False	v f pl 3 ila1 yA1	bmm_v p3 f pl bmm_ila1 bmm_yA1
+magahi	PstPerf_Minus_Aux_ila1	2	ila1	yA1	1	pl	m	False	v m pl 1 ila1 yA1	bmm_v p1 m pl bmm_ila1 bmm_yA1
+magahi	PstPerf_Minus_Aux_ila1	3	ila1	yA1	2	sg	m	False	v m sg 2 ila1 yA1	bmm_v p2 m sg bmm_ila1 bmm_yA1
+magahi	PstPerf_Minus_Aux_ila1	4	ila1	yA1	2	pl	m	False	v m pl 2 ila1 yA1	bmm_v p2 m pl bmm_ila1 bmm_yA1
+magahi	PstPerf_Minus_Aux_ila1	5	ila1	yA1	3	sg	m	False	v m sg 3 ila1 yA1	bmm_v p3 m sg bmm_ila1 bmm_yA1
+magahi	PstPerf_Minus_Aux_ila1	6	ila1	yA1	3	pl	m	False	v m pl 3 ila1 yA1	bmm_v p3 m pl bmm_ila1 bmm_yA1
+magahi	PstPerf_Minus_Aux_ila1	7	ila1	yA1	1	sg	f	False	v f sg 1 ila1 yA1	bmm_v p1 f sg bmm_ila1 bmm_yA1
+magahi	PstPerf_Minus_Aux_ila1	8	ila1	yA1	1	pl	f	False	v f pl 1 ila1 yA1	bmm_v p1 f pl bmm_ila1 bmm_yA1
+magahi	PstPerf_Minus_Aux_ila1	9	ila1	yA1	2	sg	f	False	v f sg 2 ila1 yA1	bmm_v p2 f sg bmm_ila1 bmm_yA1
+magahi	PstPerf_Plus_Aux_e1_yale	1	yale	yA	-	-	-	False	v yale yA emph1	bmm_v bmm_yale bmm_yA bmm_emph1
+magahi	PstPerf_Plus_Aux_e_yale	1	yale	yA	-	-	-	False	v yale yA emph	bmm_v bmm_yale bmm_yA bmm_emph
+magahi	PstPerf_Plus_Aux_yale	1	yale	yA	-	-	-	False	v yale yA	bmm_v bmm_yale bmm_yA
+magahi	PstPerf_Plus_Aux_yale1	1	yale1	yA1	-	-	-	False	v yale1 yA1	bmm_v bmm_yale1 bmm_yA1
+magahi	Pst_Perf_Prtcpl_yala	1	yala	yA_huA	-	-	-	False	v yala yA_huA	bmm_v bmm_yala bmm_yA_huA
+magahi	Pst_Perf_Prtcpl_yala1	1	yala1	yA1_huA	-	-	-	False	v yala1 yA1_huA	bmm_v bmm_yala1 bmm_yA1_huA
+magahi	Root	1	-	-	-	-	-	False	v	bmm_v
+magahi	hE	1	hE	hE	1	sg	-	False	v sg 1 hE hE	bmm_v p1 sg bmm_hE bmm_hE
+magahi	hE	2	hE	hE	2	sg	-	False	v sg 2 hE hE	bmm_v p2 sg bmm_hE bmm_hE
+magahi	hE	3	hE	hE	3	sg	-	False	v sg 3 hE hE	bmm_v p3 sg bmm_hE bmm_hE
+magahi	hE	4	hE	hE	1	pl	-	False	v pl 1 hE hE	bmm_v p1 pl bmm_hE bmm_hE
+magahi	hE	5	hE	hE	2	pl	-	False	v pl 2 hE hE	bmm_v p2 pl bmm_hE bmm_hE
+magahi	hE	6	hE	hE	3	pl	-	False	v pl 3 hE hE	bmm_v p3 pl bmm_hE bmm_hE
+magahi	hE_e	1	hE	hE	3	sg	-	False	v sg 3 hE hE emph	bmm_v p3 sg bmm_hE bmm_hE bmm_emph
+magahi	hE_e1	1	hE	hE	3	sg	-	False	v sg 3 hE hE emph1	bmm_v p3 sg bmm_hE bmm_hE bmm_emph1
+magahi	hE_spl	1	hE	hE	-	pl	-	False	v pl hE hE	bmm_v pl bmm_hE bmm_hE
+magahi	hE_spl_h	1	hE	hE	2	sg	-	True	v sg 2 hE hE hon	bmm_v p2 sg bmm_hE bmm_hE bmm_hon
+magahi	hE_spl_h	2	hE	hE	2	pl	-	True	v pl 2 hE hE hon	bmm_v p2 pl bmm_hE bmm_hE bmm_hon
+magahi	hE_spl_h	3	hE	hE	2	-	-	True	v 2 hE hE hon	bmm_v p2 bmm_hE bmm_hE bmm_hon
+magahi	kara	1	kara	kara	-	-	-	False	v kara kara	bmm_v bmm_kara bmm_kara
+magahi	kara_e	1	kara	kara	-	-	-	False	v kara kara emph	bmm_v bmm_kara bmm_kara bmm_emph
+magahi	kara_e1	1	kara	kara	-	-	-	False	v kara kara emph1	bmm_v bmm_kara bmm_kara bmm_emph1
+magahi	optative_ilA	1	ilA	wA_hE	1	sg	m	False	v m sg 1 ilA wA_hE	bmm_v p1 m sg bmm_ilA bmm_wA_hE
+magahi	optative_ilA	10	ilA	wA_hE	2	pl	f	False	v f pl 2 ilA wA_hE	bmm_v p2 f pl bmm_ilA bmm_wA_hE
+magahi	optative_ilA	11	ilA	wA_hE	3	sg	f	False	v f sg 3 ilA wA_hE	bmm_v p3 f sg bmm_ilA bmm_wA_hE
+magahi	optative_ilA	12	ilA	wA_hE	3	pl	f	False	v f pl 3 ilA wA_hE	bmm_v p3 f pl bmm_ilA bmm_wA_hE
+magahi	optative_ilA	2	ilA	wA_hE	1	pl	m	False	v m pl 1 ilA wA_hE	bmm_v p1 m pl bmm_ilA bmm_wA_hE
+magahi	optative_ilA	3	ilA	wA_hE	2	sg	m	False	v m sg 2 ilA wA_hE	bmm_v p2 m sg bmm_ilA bmm_wA_hE
+magahi	optative_ilA	4	ilA	wA_hE	2	pl	m	False	v m pl 2 ilA wA_hE	bmm_v p2 m pl bmm_ilA bmm_wA_hE
+magahi	optative_ilA	5	ilA	wA_hE	3	sg	m	False	v m sg 3 ilA wA_hE	bmm_v p3 m sg bmm_ilA bmm_wA_hE
+magahi	optative_ilA	6	ilA	wA_hE	3	pl	m	False	v m pl 3 ilA wA_hE	bmm_v p3 m pl bmm_ilA bmm_wA_hE
+magahi	optative_ilA	7	ilA	wA_hE	1	sg	f	False	v f sg 1 ilA wA_hE	bmm_v p1 f sg bmm_ilA bmm_wA_hE
+magahi	optative_ilA	8	ilA	wA_hE	1	pl	f	False	v f pl 1 ilA wA_hE	bmm_v p1 f pl bmm_ilA bmm_wA_hE
+magahi	optative_ilA	9	ilA	wA_hE	2	sg	f	False	v f sg 2 ilA wA_hE	bmm_v p2 f sg bmm_ilA bmm_wA_hE
+magahi	rahala	1	WA	WA	1	sg	m	False	v m sg 1 WA WA	bmm_v p1 m sg bmm_WA bmm_WA
+magahi	rahala	10	WA	WA	1	pl	f	False	v f pl 1 WA WA	bmm_v p1 f pl bmm_WA bmm_WA
+magahi	rahala	11	WA	WA	2	pl	f	False	v f pl 2 WA WA	bmm_v p2 f pl bmm_WA bmm_WA
+magahi	rahala	12	WA	WA	3	pl	f	False	v f pl 3 WA WA	bmm_v p3 f pl bmm_WA bmm_WA
+magahi	rahala	2	WA	WA	1	pl	m	False	v m pl 1 WA WA	bmm_v p1 m pl bmm_WA bmm_WA
+magahi	rahala	3	WA	WA	2	sg	m	False	v m sg 2 WA WA	bmm_v p2 m sg bmm_WA bmm_WA
+magahi	rahala	4	WA	WA	2	pl	m	False	v m pl 2 WA WA	bmm_v p2 m pl bmm_WA bmm_WA
+magahi	rahala	5	WA	WA	3	sg	m	False	v m sg 3 WA WA	bmm_v p3 m sg bmm_WA bmm_WA
+magahi	rahala	6	WA	WA	3	pl	m	False	v m pl 3 WA WA	bmm_v p3 m pl bmm_WA bmm_WA
+magahi	rahala	7	WA	WA	1	sg	f	False	v f sg 1 WA WA	bmm_v p1 f sg bmm_WA bmm_WA
+magahi	rahala	8	WA	WA	2	sg	f	False	v f sg 2 WA WA	bmm_v p2 f sg bmm_WA bmm_WA
+magahi	rahala	9	WA	WA	3	sg	f	False	v f sg 3 WA WA	bmm_v p3 f sg bmm_WA bmm_WA
+magahi	rahala_e	1	WA	WA	-	-	-	False	v WA WA emph	bmm_v bmm_WA bmm_WA bmm_emph
+magahi	rahala_e1	1	WA	WA	-	-	-	False	v WA WA emph1	bmm_v bmm_WA bmm_WA bmm_emph1
+magahi	subj	1	e	e	1	sg	-	False	v sg 1 e e	bmm_v p1 sg bmm_e bmm_e
+magahi	subj	11	e	e	2	-	-	True	v 2 e e hon	bmm_v p2 bmm_e bmm_e bmm_hon
+magahi	subj	2	e	e	2	sg	-	False	v sg 2 e e	bmm_v p2 sg bmm_e bmm_e
+magahi	subj	3	e	e	2	sg	-	True	v sg 2 e e hon	bmm_v p2 sg bmm_e bmm_e bmm_hon
+magahi	subj	4	e	e	3	sg	-	False	v sg 3 e e	bmm_v p3 sg bmm_e bmm_e
+magahi	subj	5	e	e	1	pl	-	False	v pl 1 e e	bmm_v p1 pl bmm_e bmm_e
+magahi	subj	6	e	e	2	pl	-	False	v pl 2 e e	bmm_v p2 pl bmm_e bmm_e
+magahi	subj	7	e	e	2	pl	-	True	v pl 2 e e hon	bmm_v p2 pl bmm_e bmm_e bmm_hon
+magahi	subj	8	e	e	3	pl	-	False	v pl 3 e e	bmm_v p3 pl bmm_e bmm_e
+maithili	Adv_Time_e_wai	1	wai	we_hI	-	-	-	False	v wai we_hI emph	bmm_v bmm_wai bmm_we_hI bmm_emph
+maithili	Asp_Habitual_ala	1	ala	yA_asp	-	-	-	False	v ala yA_asp	bmm_v bmm_ala bmm_yA_asp
+maithili	Future	1	gA	gA	1	sg	m	False	v m sg 1 gA gA	bmm_v fut p1 m sg bmm_gA bmm_gA
+maithili	Future	10	gA	gA	2	sg	f	False	v f sg 2 gA gA	bmm_v fut p2 f sg bmm_gA bmm_gA
+maithili	Future	11	gA	gA	2	sg	f	True	v f sg 2 gA gA hon	bmm_v fut p2 f sg bmm_gA bmm_gA bmm_hon
+maithili	Future	12	gA	gA	3	sg	f	False	v f sg 3 gA gA	bmm_v fut p3 f sg bmm_gA bmm_gA
+maithili	Future	13	gA	gA	1	pl	f	False	v f pl 1 gA gA	bmm_v fut p1 f pl bmm_gA bmm_gA
+maithili	Future	14	gA	gA	2	pl	f	False	v f pl 2 gA gA	bmm_v fut p2 f pl bmm_gA bmm_gA
+maithili	Future	15	gA	gA	2	pl	f	True	v f pl 2 gA gA hon	bmm_v fut p2 f pl bmm_gA bmm_gA bmm_hon
+maithili	Future	16	gA	gA	3	pl	f	False	v f pl 3 gA gA	bmm_v fut p3 f pl bmm_gA bmm_gA
+maithili	Future	19	gA	gA	2	sg	-	True	v sg 2 gA gA hon	bmm_v fut p2 sg bmm_gA bmm_gA bmm_hon
+maithili	Future	2	gA	gA	2	sg	m	False	v m sg 2 gA gA	bmm_v fut p2 m sg bmm_gA bmm_gA
+maithili	Future	23	gA	gA	2	pl	-	True	v pl 2 gA gA hon	bmm_v fut p2 pl bmm_gA bmm_gA bmm_hon
+maithili	Future	3	gA	gA	2	sg	m	True	v m sg 2 gA gA hon	bmm_v fut p2 m sg bmm_gA bmm_gA bmm_hon
+maithili	Future	4	gA	gA	3	sg	m	False	v m sg 3 gA gA	bmm_v fut p3 m sg bmm_gA bmm_gA
+maithili	Future	5	gA	gA	1	pl	m	False	v m pl 1 gA gA	bmm_v fut p1 m pl bmm_gA bmm_gA
+maithili	Future	6	gA	gA	2	pl	m	False	v m pl 2 gA gA	bmm_v fut p2 m pl bmm_gA bmm_gA
+maithili	Future	7	gA	gA	2	pl	m	True	v m pl 2 gA gA hon	bmm_v fut p2 m pl bmm_gA bmm_gA bmm_hon
+maithili	Future	8	gA	gA	3	pl	m	False	v m pl 3 gA gA	bmm_v fut p3 m pl bmm_gA bmm_gA
+maithili	Future	9	gA	gA	1	sg	f	False	v f sg 1 gA gA	bmm_v fut p1 f sg bmm_gA bmm_gA
+maithili	Future_e	1	gA	gA	-	-	-	False	v gA gA emph	bmm_v fut bmm_gA bmm_gA bmm_emph
+maithili	Future_e1	1	gA	gA	-	-	-	False	v gA gA emph1	bmm_v fut bmm_gA bmm_gA bmm_emph1
+maithili	Gerund_ba	1	ba	nA	-	-	-	False	v ba nA	bmm_v bmm_ba bmm_nA
+maithili	Gerund_ba_e	1	ba	nA	-	-	-	False	v ba nA emph	bmm_v bmm_ba bmm_nA bmm_emph
+maithili	Gerund_ba_e1	1	ba	nA	-	-	-	False	v ba nA emph1	bmm_v bmm_ba bmm_nA bmm_emph1
+maithili	Infinitive_yeke	1	yeke	nA	-	sg	m	False	v m sg yeke nA	bmm_v inf m sg bmm_yeke bmm_nA
+maithili	Infinitive_yeke	2	yeke	nA	-	pl	m	False	v m pl yeke nA	bmm_v inf m pl bmm_yeke bmm_nA
+maithili	Infinitive_yeke	3	yeke	nA	-	sg	f	False	v f sg yeke nA	bmm_v inf f sg bmm_yeke bmm_nA
+maithili	Infinitive_yeke	4	yeke	nA	-	pl	f	False	v f pl yeke nA	bmm_v inf f pl bmm_yeke bmm_nA
+maithili	Infinitive_yeke_e	1	yeke	nA	-	sg	m	False	v m sg yeke nA emph	bmm_v inf m sg bmm_yeke bmm_nA bmm_emph
+maithili	Infinitive_yeke_e1	1	yeke	nA	-	-	-	False	v yeke nA emph1	bmm_v inf bmm_yeke bmm_nA bmm_emph1
+maithili	Optative1_Aux_ha	1	hE	hE	1	sg	-	False	v sg 1 hE hE mood1	bmm_v p1 sg bmm_hE bmm_hE bmm_mood1
+maithili	Optative_Aux_ha	1	hE	hE	1	sg	-	False	v sg 1 hE hE mood	bmm_v p1 sg bmm_hE bmm_hE bmm_mood
+maithili	Pres_Prog_Asp_Aux_A	1	A	hE	1	sg	m	False	v m sg 1 A hE	bmm_v p1 m sg bmm_A bmm_hE
+maithili	Pres_Prog_Asp_Aux_A	10	A	hE	2	pl	f	False	v f pl 2 A hE	bmm_v p2 f pl bmm_A bmm_hE
+maithili	Pres_Prog_Asp_Aux_A	11	A	hE	3	sg	f	False	v f sg 3 A hE	bmm_v p3 f sg bmm_A bmm_hE
+maithili	Pres_Prog_Asp_Aux_A	12	A	hE	3	pl	f	False	v f pl 3 A hE	bmm_v p3 f pl bmm_A bmm_hE
+maithili	Pres_Prog_Asp_Aux_A	2	A	hE	1	pl	m	False	v m pl 1 A hE	bmm_v p1 m pl bmm_A bmm_hE
+maithili	Pres_Prog_Asp_Aux_A	3	A	hE	2	sg	m	False	v m sg 2 A hE	bmm_v p2 m sg bmm_A bmm_hE
+maithili	Pres_Prog_Asp_Aux_A	4	A	hE	2	pl	m	False	v m pl 2 A hE	bmm_v p2 m pl bmm_A bmm_hE
+maithili	Pres_Prog_Asp_Aux_A	5	A	hE	3	sg	m	False	v m sg 3 A hE	bmm_v p3 m sg bmm_A bmm_hE
+maithili	Pres_Prog_Asp_Aux_A	6	A	hE	3	pl	m	False	v m pl 3 A hE	bmm_v p3 m pl bmm_A bmm_hE
+maithili	Pres_Prog_Asp_Aux_A	7	A	hE	1	sg	f	False	v f sg 1 A hE	bmm_v p1 f sg bmm_A bmm_hE
+maithili	Pres_Prog_Asp_Aux_A	8	A	hE	1	pl	f	False	v f pl 1 A hE	bmm_v p1 f pl bmm_A bmm_hE
+maithili	Pres_Prog_Asp_Aux_A	9	A	hE	2	sg	f	False	v f sg 2 A hE	bmm_v p2 f sg bmm_A bmm_hE
+maithili	Pres_Prog_Asp_e1_wa	1	wa	rahA	-	-	-	False	v wa rahA emph1	bmm_v bmm_wa bmm_rahA bmm_emph1
+maithili	Pres_Prog_Asp_e_wa	1	wa	rahA	-	-	-	False	v wa rahA emph	bmm_v bmm_wa bmm_rahA bmm_emph
+maithili	Pres_Prog_Asp_wa	1	wa	rahA	-	-	-	False	v wa rahA	bmm_v bmm_wa bmm_rahA
+maithili	Pres_Prtcpl_e1_wa1	1	wa1	wA_huA	-	-	-	False	v wa1 wA_huA emph1	bmm_v bmm_wa1 bmm_wA_huA bmm_emph1
+maithili	Pres_Prtcpl_e_wa1	1	wa1	wA_huA	-	-	-	False	v wa1 wA_huA emph	bmm_v bmm_wa1 bmm_wA_huA bmm_emph
+maithili	Pres_Prtcpl_rdp_wai1	1	wai1	wA_huA	-	-	-	False	v wai1 wA_huA rdp	bmm_v bmm_wai1 bmm_wA_huA bmm_rdp
+maithili	Pres_Prtcpl_wa1	1	wa1	wA_huA	-	-	-	False	v wa1 wA_huA	bmm_v bmm_wa1 bmm_wA_huA
+maithili	PstPerf_Minus_Aux_ila	1	ila	yA	1	sg	m	False	v m sg 1 ila yA	bmm_v p1 m sg bmm_ila bmm_yA
+maithili	PstPerf_Minus_Aux_ila	10	ila	yA	2	pl	f	False	v f pl 2 ila yA	bmm_v p2 f pl bmm_ila bmm_yA
+maithili	PstPerf_Minus_Aux_ila	11	ila	yA	3	sg	f	False	v f sg 3 ila yA	bmm_v p3 f sg bmm_ila bmm_yA
+maithili	PstPerf_Minus_Aux_ila	12	ila	yA	3	pl	f	False	v f pl 3 ila yA	bmm_v p3 f pl bmm_ila bmm_yA
+maithili	PstPerf_Minus_Aux_ila	2	ila	yA	1	pl	m	False	v m pl 1 ila yA	bmm_v p1 m pl bmm_ila bmm_yA
+maithili	PstPerf_Minus_Aux_ila	3	ila	yA	2	sg	m	False	v m sg 2 ila yA	bmm_v p2 m sg bmm_ila bmm_yA
+maithili	PstPerf_Minus_Aux_ila	4	ila	yA	2	pl	m	False	v m pl 2 ila yA	bmm_v p2 m pl bmm_ila bmm_yA
+maithili	PstPerf_Minus_Aux_ila	5	ila	yA	3	sg	m	False	v m sg 3 ila yA	bmm_v p3 m sg bmm_ila bmm_yA
+maithili	PstPerf_Minus_Aux_ila	6	ila	yA	3	pl	m	False	v m pl 3 ila yA	bmm_v p3 m pl bmm_ila bmm_yA
+maithili	PstPerf_Minus_Aux_ila	7	ila	yA	1	sg	f	False	v f sg 1 ila yA	bmm_v p1 f sg bmm_ila bmm_yA
+maithili	PstPerf_Minus_Aux_ila	8	ila	yA	1	pl	f	False	v f pl 1 ila yA	bmm_v p1 f pl bmm_ila bmm_yA
+maithili	PstPerf_Minus_Aux_ila	9	ila	yA	2	sg	f	False	v f sg 2 ila yA	bmm_v p2 f sg bmm_ila bmm_yA
+maithili	PstPerf_Minus_Aux_ila1	1	ila1	yA1	1	sg	m	False	v m sg 1 ila1 yA1	bmm_v p1 m sg bmm_ila1 bmm_yA1
+maithili	PstPerf_Minus_Aux_ila1	10	ila1	yA1	2	pl	f	False	v f pl 2 ila1 yA1	bmm_v p2 f pl bmm_ila1 bmm_yA1
+maithili	PstPerf_Minus_Aux_ila1	11	ila1	yA1	3	sg	f	False	v f sg 3 ila1 yA1	bmm_v p3 f sg bmm_ila1 bmm_yA1
+maithili	PstPerf_Minus_Aux_ila1	12	ila1	yA1	3	pl	f	False	v f pl 3 ila1 yA1	bmm_v p3 f pl bmm_ila1 bmm_yA1
+maithili	PstPerf_Minus_Aux_ila1	2	ila1	yA1	1	pl	m	False	v m pl 1 ila1 yA1	bmm_v p1 m pl bmm_ila1 bmm_yA1
+maithili	PstPerf_Minus_Aux_ila1	3	ila1	yA1	2	sg	m	False	v m sg 2 ila1 yA1	bmm_v p2 m sg bmm_ila1 bmm_yA1
+maithili	PstPerf_Minus_Aux_ila1	4	ila1	yA1	2	pl	m	False	v m pl 2 ila1 yA1	bmm_v p2 m pl bmm_ila1 bmm_yA1
+maithili	PstPerf_Minus_Aux_ila1	5	ila1	yA1	3	sg	m	False	v m sg 3 ila1 yA1	bmm_v p3 m sg bmm_ila1 bmm_yA1
+maithili	PstPerf_Minus_Aux_ila1	6	ila1	yA1	3	pl	m	False	v m pl 3 ila1 yA1	bmm_v p3 m pl bmm_ila1 bmm_yA1
+maithili	PstPerf_Minus_Aux_ila1	7	ila1	yA1	1	sg	f	False	v f sg 1 ila1 yA1	bmm_v p1 f sg bmm_ila1 bmm_yA1
+maithili	PstPerf_Minus_Aux_ila1	8	ila1	yA1	1	pl	f	False	v f pl 1 ila1 yA1	bmm_v p1 f pl bmm_ila1 bmm_yA1
+maithili	PstPerf_Minus_Aux_ila1	9	ila1	yA1	2	sg	f	False	v f sg 2 ila1 yA1	bmm_v p2 f sg bmm_ila1 bmm_yA1
+maithili	PstPerf_Plus_Aux_e_yale	1	yale	yA	-	-	-	False	v yale yA emph	bmm_v bmm_yale bmm_yA bmm_emph
+maithili	PstPerf_Plus_Aux_yale	1	yale	yA	-	-	-	False	v yale yA	bmm_v bmm_yale bmm_yA
+maithili	PstPerf_Plus_Aux_yale1	1	yale1	yA1	-	-	-	False	v yale1 yA1	bmm_v bmm_yale1 bmm_yA1
+maithili	Pst_Perf_Prtcpl_yala	1	yala	yA_huA	-	-	-	False	v yala yA_huA	bmm_v bmm_yala bmm_yA_huA
+maithili	Pst_Perf_Prtcpl_yala1	1	yala1	yA1_huA	-	-	-	False	v yala1 yA1_huA	bmm_v bmm_yala1 bmm_yA1_huA
+maithili	Root	1	-	-	-	-	-	False	v	bmm_v
+maithili	hE	1	hE	hE	1	sg	-	False	v sg 1 hE hE	bmm_v p1 sg bmm_hE bmm_hE
+maithili	hE	2	hE	hE	2	sg	-	False	v sg 2 hE hE	bmm_v p2 sg bmm_hE bmm_hE
+maithili	hE	3	hE	hE	3	sg	-	False	v sg 3 hE hE	bmm_v p3 sg bmm_hE bmm_hE
+maithili	hE	4	hE	hE	1	pl	-	False	v pl 1 hE hE	bmm_v p1 pl bmm_hE bmm_hE
+maithili	hE	5	hE	hE	2	pl	-	False	v pl 2 hE hE	bmm_v p2 pl bmm_hE bmm_hE
+maithili	hE	6	hE	hE	3	pl	-	False	v pl 3 hE hE	bmm_v p3 pl bmm_hE bmm_hE
+maithili	hE_e	1	hE	hE	3	sg	-	False	v sg 3 hE hE emph	bmm_v p3 sg bmm_hE bmm_hE bmm_emph
+maithili	hE_e1	1	hE	hE	3	sg	-	False	v sg 3 hE hE emph1	bmm_v p3 sg bmm_hE bmm_hE bmm_emph1
+maithili	hE_neg	1	hE	hE	1	sg	-	False	v sg 1 hE hE neg	bmm_v p1 sg bmm_hE bmm_hE bmm_neg
+maithili	hE_neg	2	hE	hE	2	sg	-	False	v sg 2 hE hE neg	bmm_v p2 sg bmm_hE bmm_hE bmm_neg
+maithili	hE_neg	3	hE	hE	3	sg	-	False	v sg 3 hE hE neg	bmm_v p3 sg bmm_hE bmm_hE bmm_neg
+maithili	hE_neg	4	hE	hE	1	pl	-	False	v pl 1 hE hE neg	bmm_v p1 pl bmm_hE bmm_hE bmm_neg
+maithili	hE_neg	5	hE	hE	2	pl	-	False	v pl 2 hE hE neg	bmm_v p2 pl bmm_hE bmm_hE bmm_neg
+maithili	hE_neg	6	hE	hE	3	pl	-	False	v pl 3 hE hE neg	bmm_v p3 pl bmm_hE bmm_hE bmm_neg
+maithili	hE_spl	1	hE	hE	-	pl	-	False	v pl hE hE	bmm_v pl bmm_hE bmm_hE
+maithili	hE_spl_h	1	hE	hE	2	sg	-	True	v sg 2 hE hE hon	bmm_v p2 sg bmm_hE bmm_hE bmm_hon
+maithili	hE_spl_h	2	hE	hE	2	pl	-	True	v pl 2 hE hE hon	bmm_v p2 pl bmm_hE bmm_hE bmm_hon
+maithili	hE_spl_h	3	hE	hE	2	-	-	True	v 2 hE hE hon	bmm_v p2 bmm_hE bmm_hE bmm_hon
+maithili	kara	1	kara	kara	-	-	-	False	v kara kara	bmm_v bmm_kara bmm_kara
+maithili	kara_e	1	kara	kara	-	-	-	False	v kara kara emph	bmm_v bmm_kara bmm_kara bmm_emph
+maithili	kara_e1	1	kara	kara	-	-	-	False	v kara kara emph1	bmm_v bmm_kara bmm_kara bmm_emph1
+maithili	optative_ilA	1	ilA	wA_hE	1	sg	m	False	v m sg 1 ilA wA_hE	bmm_v p1 m sg bmm_ilA bmm_wA_hE
+maithili	optative_ilA	10	ilA	wA_hE	2	pl	f	False	v f pl 2 ilA wA_hE	bmm_v p2 f pl bmm_ilA bmm_wA_hE
+maithili	optative_ilA	11	ilA	wA_hE	3	sg	f	False	v f sg 3 ilA wA_hE	bmm_v p3 f sg bmm_ilA bmm_wA_hE
+maithili	optative_ilA	12	ilA	wA_hE	3	pl	f	False	v f pl 3 ilA wA_hE	bmm_v p3 f pl bmm_ilA bmm_wA_hE
+maithili	optative_ilA	2	ilA	wA_hE	1	pl	m	False	v m pl 1 ilA wA_hE	bmm_v p1 m pl bmm_ilA bmm_wA_hE
+maithili	optative_ilA	3	ilA	wA_hE	2	sg	m	False	v m sg 2 ilA wA_hE	bmm_v p2 m sg bmm_ilA bmm_wA_hE
+maithili	optative_ilA	4	ilA	wA_hE	2	pl	m	False	v m pl 2 ilA wA_hE	bmm_v p2 m pl bmm_ilA bmm_wA_hE
+maithili	optative_ilA	5	ilA	wA_hE	3	sg	m	False	v m sg 3 ilA wA_hE	bmm_v p3 m sg bmm_ilA bmm_wA_hE
+maithili	optative_ilA	6	ilA	wA_hE	3	pl	m	False	v m pl 3 ilA wA_hE	bmm_v p3 m pl bmm_ilA bmm_wA_hE
+maithili	optative_ilA	7	ilA	wA_hE	1	sg	f	False	v f sg 1 ilA wA_hE	bmm_v p1 f sg bmm_ilA bmm_wA_hE
+maithili	optative_ilA	8	ilA	wA_hE	1	pl	f	False	v f pl 1 ilA wA_hE	bmm_v p1 f pl bmm_ilA bmm_wA_hE
+maithili	optative_ilA	9	ilA	wA_hE	2	sg	f	False	v f sg 2 ilA wA_hE	bmm_v p2 f sg bmm_ilA bmm_wA_hE
+maithili	rahala	1	WA	WA	1	sg	m	False	v m sg 1 WA WA	bmm_v p1 m sg bmm_WA bmm_WA
+maithili	rahala	10	WA	WA	1	pl	f	False	v f pl 1 WA WA	bmm_v p1 f pl bmm_WA bmm_WA
+maithili	rahala	11	WA	WA	2	pl	f	False	v f pl 2 WA WA	bmm_v p2 f pl bmm_WA bmm_WA
+maithili	rahala	12	WA	WA	3	pl	f	False	v f pl 3 WA WA	bmm_v p3 f pl bmm_WA bmm_WA
+maithili	rahala	2	WA	WA	1	pl	m	False	v m pl 1 WA WA	bmm_v p1 m pl bmm_WA bmm_WA
+maithili	rahala	3	WA	WA	2	sg	m	False	v m sg 2 WA WA	bmm_v p2 m sg bmm_WA bmm_WA
+maithili	rahala	4	WA	WA	2	pl	m	False	v m pl 2 WA WA	bmm_v p2 m pl bmm_WA bmm_WA
+maithili	rahala	5	WA	WA	3	sg	m	False	v m sg 3 WA WA	bmm_v p3 m sg bmm_WA bmm_WA
+maithili	rahala	6	WA	WA	3	pl	m	False	v m pl 3 WA WA	bmm_v p3 m pl bmm_WA bmm_WA
+maithili	rahala	7	WA	WA	1	sg	f	False	v f sg 1 WA WA	bmm_v p1 f sg bmm_WA bmm_WA
+maithili	rahala	8	WA	WA	2	sg	f	False	v f sg 2 WA WA	bmm_v p2 f sg bmm_WA bmm_WA
+maithili	rahala	9	WA	WA	3	sg	f	False	v f sg 3 WA WA	bmm_v p3 f sg bmm_WA bmm_WA
+maithili	rahala_e	1	WA	WA	-	-	-	False	v WA WA emph	bmm_v bmm_WA bmm_WA bmm_emph
+maithili	rahala_e1	1	WA	WA	-	-	-	False	v WA WA emph1	bmm_v bmm_WA bmm_WA bmm_emph1
+maithili	subj	1	e	e	1	sg	-	False	v sg 1 e e	bmm_v p1 sg bmm_e bmm_e
+maithili	subj	11	e	e	2	-	-	True	v 2 e e hon	bmm_v p2 bmm_e bmm_e bmm_hon
+maithili	subj	2	e	e	2	sg	-	False	v sg 2 e e	bmm_v p2 sg bmm_e bmm_e
+maithili	subj	3	e	e	2	sg	-	True	v sg 2 e e hon	bmm_v p2 sg bmm_e bmm_e bmm_hon
+maithili	subj	4	e	e	3	sg	-	False	v sg 3 e e	bmm_v p3 sg bmm_e bmm_e
+maithili	subj	5	e	e	1	pl	-	False	v pl 1 e e	bmm_v p1 pl bmm_e bmm_e
+maithili	subj	6	e	e	2	pl	-	False	v pl 2 e e	bmm_v p2 pl bmm_e bmm_e
+maithili	subj	7	e	e	2	pl	-	True	v pl 2 e e hon	bmm_v p2 pl bmm_e bmm_e bmm_hon
+maithili	subj	8	e	e	3	pl	-	False	v pl 3 e e	bmm_v p3 pl bmm_e bmm_e

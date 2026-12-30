@@ -1,0 +1,11 @@
+{
+  "bundles": 133,
+  "categories": 43,
+  "lr_also_nonverb": 5225,
+  "lr_inputs": 896358,
+  "lr_multiple_verb_outputs": 470338,
+  "pairs": 2624338,
+  "rl_inputs": 682026,
+  "rl_multiple_verb_outputs": 613162,
+  "xml_paths": 2658588
+}

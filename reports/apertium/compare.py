@@ -7,23 +7,7 @@ from morph_candidates import lookup
 
 local,bho,mag,build=map(Path,sys.argv[1:])
 out=Path(__file__).parent
-consonants=dict(zip('कखगघङचछजझञटठडढणतथदधनपफबभमयरलवशषसह','kKgGfcCjJFtTdDNwWxXnpPbBmyrlvSRsh'))
-other=dict(zip('अआइईउऊऋएऐओऔंःँ','aAiIuUqeEoOMHz'))
-marks=dict(zip('ािीुूृेैोौ्','AiIuUqeEoO '))
-def wx(s):
-    s=unicodedata.normalize('NFD',s.replace('\u200b',''))
-    result=''
-    while s:
-        c,s=s[0],s[1:]
-        if c in consonants:
-            result+=consonants[c]
-            if s.startswith('़'):
-                result+='Z';s=s[1:]
-            if s and s[0] in marks:
-                result+=marks[s[0]].strip();s=s[1:]
-            else: result+='a'
-        else: result+=other.get(c,c)
-    return result
+from comparison_wx import wx, dev
 
 def hfst(f,keys):
     res=defaultdict(set)
@@ -121,24 +105,6 @@ for lang in ['bhojpuri','magahi']:
 
 # Reverse probe. Select local headwords that are also accepted surface forms.
 import hashlib
-vowels=dict(zip('aAiIuUqeEoO','अआइईउऊऋएऐओऔ'))
-signs={v:k for k,v in marks.items()}
-letters={v:k for k,v in consonants.items()}
-def dev(word):
-    result=''
-    pending=False
-    for c in word:
-        if pending and c in vowels:
-            result+=signs.get(c,'')
-            pending=False
-        elif pending and c=='Z':
-            result+='़'
-        else:
-            if pending: result+='्'
-            pending=c in letters
-            result+=letters.get(c,vowels.get(c,{'M':'ं','z':'ँ','H':'ः'}.get(c,c)))
-    return result+('्' if pending else '')
-
 for lang in ('bhojpuri','magahi'):
     words=set(re.findall('lm="([a-zA-Z]+)"',(local/(lang+'.dix')).read_text()))
     words=sorted((w for w in words if wx(dev(w))==w and not re.search('[a-zA-Z]',dev(w))),key=lambda x:hashlib.sha256(x.encode()).digest())[:4000]

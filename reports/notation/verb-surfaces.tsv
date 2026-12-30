@@ -1,0 +1,1007 @@
+language	surface	WX	UD_POS	tokens	sentence/token	UD_features	status	local	upstream
+bhojpuri	अंतर्दृष्टि	aMwarxqRti	VERB	2	f2-8/6 f3-6/6	Case=Acc|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	अइले	aile	VERB	1	f2-129/24	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|VerbForm=Part	BMM only	A<bmm_v><bmm_yale><bmm_yA>	-
+bhojpuri	अझूराला	aJUrAlA	VERB	1	f1-59/6	Aspect=Perf|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	neither	-	-
+bhojpuri	अतने	awane	VERB	2	f2-72/1 f3-70/1	Case=Acc|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	अद्भुत	axBuwa	VERB	2	f2-22/11 f3-20/11	Case=Acc	neither	-	-
+bhojpuri	अनगिनत	anaginawa	VERB	1	f1-15/3	Case=Acc	neither	-	-
+bhojpuri	अनेसा	anesA	VERB	1	f2-121/14	Case=Nom|Gender=Fem|Number=Sing|Person=3	neither	-	-
+bhojpuri	अबीरे	abIre	VERB	2	f2-68/18 f3-66/18	Case=Acc|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	अल	ala	VERB	1	f1-73/17	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	आ	A	AUX,VERB	2	f1-83/7 f2-35/15	_	both	A<bmm_v> | A<bmm_v><p2><pl><bmm_e><bmm_e>	आ<vblex><iv><imp><p2><sg>
+bhojpuri	आइए	Aie	VERB	1	f2-123/9	Aspect=Perf|Gender=Masc|Number=Plur|VerbForm=Part	neither	-	-
+bhojpuri	आइल	Aila	AUX,VERB	17	f1-14/46 f1-30/27 f1-50/7 f1-71/20 f2-26/8 f2-35/14 f2-43/19 f2-60/17 f2-61/22 f2-95/24 f2-147/24 f3-24/8 f3-33/14 f3-41/19 f3-59/17 f3-60/22 f3-93/24	Aspect=Perf|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act ; Aspect=Perf|Gender=Masc|Number=Sing|VerbForm=Part ; Aspect=Perf|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act ; Case=Nom|Gender=Fem|Number=Sing|Person=3 ; Case=Nom|Gender=Masc|Number=Sing|Person=3 ; _	BMM only	A<bmm_v><bmm_ala><bmm_yA_asp> | A<bmm_v><bmm_yala><bmm_yA_huA>	-
+bhojpuri	आइलें	AileM	VERB	1	f1-80/6	Mood=Sub|Number=Sing|Person=2|Polite=Form|VerbForm=Fin|Voice=Act	neither	-	-
+bhojpuri	आई	AI	VERB	1	f1-40/21	Aspect=Perf|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	neither	-	-
+bhojpuri	आईं	AIM	VERB	4	f1-4/1 f1-10/1 f1-10/4 f1-86/1	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act	neither	-	-
+bhojpuri	आग्रह	Agraha	VERB	1	f2-52/5	_	neither	-	-
+bhojpuri	आयोजित	Ayojiwa	VERB	1	f2-85/12	_	neither	-	-
+bhojpuri	आवत	Avawa	VERB	1	f1-53/22	_	upstream only	-	आ<vblex><iv><impf><f><sg>
+bhojpuri	आवता	AvawA	VERB	2	f2-14/6 f3-12/6	Case=Nom|Gender=Masc|Number=Plur|Person=3	neither	-	-
+bhojpuri	आवश्यक	AvaSyaka	VERB	2	f2-7/20 f3-5/20	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	आवे	Ave	VERB	3	f1-17/21 f2-74/19 f3-72/19	Case=Nom|Number=Plur|Person=3|PronType=Prs	neither	-	-
+bhojpuri	ईहो	Iho	VERB	2	f2-55/3 f3-54/3	_	neither	-	-
+bhojpuri	उखाड़	uKAdZa	VERB	1	f1-97/12	Number=Sing|Person=3|Polite=Form	neither	-	-
+bhojpuri	उघरत	uGarawa	VERB	2	f2-23/13 f3-21/13	Case=Acc ; _	BMM only	uGara<bmm_v><bmm_wa1><bmm_wA_huA> | uGara<bmm_v><bmm_wa><bmm_rahA>	-
+bhojpuri	उठा	uTA	VERB	1	f2-117/14	Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	uTA<bmm_v> | uTA<bmm_v><p2><pl><bmm_e><bmm_e> | uTa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	उठाके	uTAke	VERB	1	f3-85/6	_	BMM only	uTA<bmm_v><bmm_kara><bmm_kara>	-
+bhojpuri	उठावल	uTAvala	VERB	1	f2-113/9	_	neither	-	-
+bhojpuri	उठावे	uTAve	VERB	2	f2-119/12 f2-138/23	Case=Acc|Gender=Masc|Number=Sing|Person=3 ; Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	उतरत	uwarawa	VERB	1	f3-53/12	Gender=Fem|Number=Sing|Person=3|Voice=Act	BMM only	uwara<bmm_v><bmm_wa1><bmm_wA_huA> | uwara<bmm_v><bmm_wa><bmm_rahA>	-
+bhojpuri	उतरल	uwarala	VERB	2	f2-5/30 f3-3/30	Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	uwara<bmm_v><bmm_ala><bmm_yA_asp> | uwara<bmm_v><bmm_yala><bmm_yA_huA> | uwara<bmm_v><bmm_yale><bmm_yA> | uwara<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | uwara<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | uwara<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | uwara<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	उतरि	uwari	VERB	2	f2-49/19 f3-47/19	_	BMM only	uwara<bmm_v> | uwara<bmm_v><fut><p3><f><sg><bmm_gA><bmm_gA> | uwara<bmm_v><fut><p3><m><sg><bmm_gA><bmm_gA>	-
+bhojpuri	एहू	ehU	VERB	1	f1-33/30	Case=Nom	neither	-	-
+bhojpuri	ऑन	-	VERB	1	f2-59/12	_	script review	-	-
+bhojpuri	क	ka	VERB	11	f1-8/20 f1-24/2 f1-73/4 f1-100/7 f2-23/11 f2-33/14 f2-60/37 f2-133/10 f3-21/11 f3-31/14 f3-103/4	Case=Acc|Gender=Masc|Number=Sing|Person=3 ; Case=Nom|Gender=Masc|Number=Sing|Person=3 ; Gender=Masc|Number=Sing|Voice=Pass ; _	neither	-	-
+bhojpuri	कंट्रोल	kaMtrola	VERB	2	f2-99/11 f3-100/11	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	कइल	kaila	AUX,VERB	8	f1-13/91 f1-29/37 f1-71/31 f1-86/14 f2-107/21 f2-118/6 f2-135/17 f2-144/9	Case=Nom|Gender=Fem|Number=Sing|Person=3 ; Case=Nom|Gender=Masc|Number=Sing|Person=3 ; _	BMM only	kara<bmm_v><bmm_ala><bmm_yA_asp> | kara<bmm_v><bmm_yala><bmm_yA_huA> | kara<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | kara<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	कइलन	kailana	VERB	3	f1-28/20 f2-17/13 f3-15/13	Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	kara<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | kara<bmm_v><p3><m><pl><bmm_ila><bmm_yA>	-
+bhojpuri	कइलस	kailasa	VERB	2	f2-35/23 f3-33/23	Gender=Masc|Number=Plur|Voice=Act	BMM only	kara<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | kara<bmm_v><p3><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	कइला	kailA	AUX,VERB	3	f1-5/6 f1-13/88 f1-16/32	Case=Acc|Gender=Fem|Number=Sing|Person=3 ; Case=Acc|Gender=Masc|Number=Sing|Person=3	BMM only	kara<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | kara<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	कइलीं	kailIM	AUX,VERB	4	f2-44/9 f2-85/13 f3-42/9 f3-83/13	Aspect=Perf|Gender=Fem|Number=Plur|VerbForm=Part|Voice=Act ; Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act ; _	BMM only	kara<bmm_v><p2><f><pl><bmm_ila><bmm_yA> | kara<bmm_v><p2><m><pl><bmm_ila><bmm_yA>	-
+bhojpuri	कइले	kaile	AUX,VERB	7	f1-15/15 f1-101/6 f2-5/11 f2-52/6 f2-144/23 f3-3/11 f3-50/6	Aspect=Perf|Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act ; Aspect=Perf|Gender=Masc|Number=Sing|Person=3|VerbForm=Part ; Aspect=Perf|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act ; _	BMM only	kara<bmm_v><bmm_yale><bmm_yA>	-
+bhojpuri	कईल	kaIla	VERB	1	f1-42/11	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	कटाहीं	katAhIM	VERB	1	f2-116/6	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act	neither	-	-
+bhojpuri	कतहीं	kawahIM	VERB	5	f2-13/1 f2-14/1 f2-128/7 f3-11/1 f3-12/1	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act	neither	-	-
+bhojpuri	कबूल	kabUla	VERB	2	f2-21/9 f3-19/9	_	BMM only	kabUla<bmm_v> | kabUla<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	कमाए	kamAe	VERB	1	f2-130/8	Aspect=Perf|Gender=Masc|Number=Plur|VerbForm=Part	neither	-	-
+bhojpuri	कर	kara	VERB	8	f1-34/24 f1-35/29 f1-43/17 f1-78/12 f2-61/8 f2-76/21 f3-60/8 f3-74/21	Number=Sing|Person=3|Polite=Form|Voice=Act ; _	both	kara<bmm_v>	कर<vblex><tv><imp><p2><frm><pl> | कर<vblex><tv><stem>
+bhojpuri	करके	karake	VERB	1	f3-51/2	VerbForm=Conv	BMM only	kara<bmm_v><bmm_kara><bmm_kara>	-
+bhojpuri	करत	karawa	VERB	5	f1-14/23 f1-19/7 f1-22/18 f2-32/7 f3-30/7	Case=Acc ; Case=Nom|Gender=Masc|Number=Sing|Person=3 ; _	BMM only	kara<bmm_v><bmm_wa1><bmm_wA_huA> | kara<bmm_v><bmm_wa><bmm_rahA>	-
+bhojpuri	करबि	karabi	VERB	2	f2-67/20 f3-65/20	_	neither	-	-
+bhojpuri	करा	karA	VERB	1	f1-53/13	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act	BMM only	karA<bmm_v> | karA<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	करावल	karAvala	VERB	1	f1-13/27	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	करी	karI	AUX,VERB	3	f2-60/44 f2-113/10 f3-103/11	Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin|Voice=Act ; _	BMM only	kara<bmm_v><fut><p3><m><sg><bmm_gA><bmm_gA>	-
+bhojpuri	करीं	karIM	VERB	2	f1-40/12 f1-41/47	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act ; Case=Nom|PronType=Prs	BMM only	kara<bmm_v><p1><pl><bmm_e><bmm_e> | kara<bmm_v><p1><sg><bmm_e><bmm_e> | kara<bmm_v><p2><bmm_e><bmm_e><bmm_hon> | kara<bmm_v><p2><pl><bmm_e><bmm_e><bmm_hon> | kara<bmm_v><p2><sg><bmm_e><bmm_e><bmm_hon>	-
+bhojpuri	करे	kare	VERB	11	f1-13/80 f1-40/9 f1-47/26 f1-48/17 f1-60/8 f2-41/9 f2-77/20 f2-105/6 f2-105/14 f2-137/9 f3-39/9	Case=Acc|Gender=Masc|Number=Sing|Person=3 ; Mood=Sub|Number=Sing|Person=3|VerbForm=Fin|Voice=Act	BMM only	kara<bmm_v><p3><sg><bmm_e><bmm_e>	-
+bhojpuri	करेके	kareke	VERB	2	f2-73/22 f3-71/22	Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	kara<bmm_v><inf><f><pl><bmm_yeke><bmm_nA> | kara<bmm_v><inf><f><sg><bmm_yeke><bmm_nA> | kara<bmm_v><inf><m><pl><bmm_yeke><bmm_nA> | kara<bmm_v><inf><m><sg><bmm_yeke><bmm_nA>	-
+bhojpuri	करेला	karelA	VERB	2	f2-80/16 f3-78/16	Aspect=Perf|Gender=Masc|VerbForm=Part	BMM only	kara<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | kara<bmm_v><p3><m><sg><bmm_ilA><bmm_wA_hE>	-
+bhojpuri	करेले	karele	VERB	1	f1-95/19	Mood=Sub|Number=Sing|Person=3|VerbForm=Fin|Voice=Act	BMM only	kara<bmm_v><p3><f><sg><bmm_ilA><bmm_wA_hE>	-
+bhojpuri	करो	karo	VERB	2	f2-30/16 f3-28/16	Case=Acc|Gender=Masc|Number=Plur|Person=3	neither	-	-
+bhojpuri	कहना	kahanA	VERB	3	f1-16/5 f1-19/12 f2-143/3	Case=Nom|VerbForm=Inf	neither	-	-
+bhojpuri	कहनाम	kahanAma	VERB	1	f2-9/6	_	neither	-	-
+bhojpuri	कहल	kahala	VERB	10	f1-45/11 f1-99/19 f2-1/2 f2-2/44 f2-6/18 f2-9/21 f2-41/14 f3-4/18 f3-7/21 f3-39/14	Case=Nom|Gender=Fem|Number=Plur|Person=3 ; Case=Nom|Gender=Masc|Number=Sing|Person=3	both	kaha<bmm_v><bmm_ala><bmm_yA_asp> | kaha<bmm_v><bmm_yala><bmm_yA_huA> | kaha<bmm_v><bmm_yale><bmm_yA> | kaha<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | kaha<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | kaha<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | kaha<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	कहल<vblex><tv><imp><p2><pl> | कहल<vblex><tv><pres><p2><pl> | कहल<vblex><tv><stem>
+bhojpuri	कहला	kahalA	VERB	2	f2-20/10 f3-18/10	Case=Acc|Gender=Masc|Number=Sing|Person=3	BMM only	kaha<bmm_v><p3><m><sg><bmm_ilA><bmm_wA_hE> | kahalA<bmm_v> | kahalA<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	कहलीं	kahalIM	VERB	2	f2-94/2 f3-92/2	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act	BMM only	kaha<bmm_v><p2><f><pl><bmm_ila><bmm_yA> | kaha<bmm_v><p2><m><pl><bmm_ila><bmm_yA>	-
+bhojpuri	कहले	kahale	VERB	6	f2-6/13 f2-9/46 f2-122/1 f2-147/2 f2-150/2 f3-4/13	Mood=Sub|Number=Sing|Person=3|VerbForm=Fin|Voice=Act ; Mood=Sub|VerbForm=Fin|Voice=Act	BMM only	kaha<bmm_v><bmm_yale><bmm_yA>	-
+bhojpuri	कहाई	kahAI	VERB	3	f2-74/10 f3-40/5 f3-72/10	Aspect=Perf|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act ; Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	कहि	kahi	VERB	1	f1-56/3	Case=Acc|Gender=Fem|Number=Sing|Person=3	BMM only	kaha<bmm_v> | kaha<bmm_v><fut><p3><f><sg><bmm_gA><bmm_gA> | kaha<bmm_v><fut><p3><m><sg><bmm_gA><bmm_gA>	-
+bhojpuri	कहिके	kahike	VERB	1	f2-9/36	_	BMM only	kaha<bmm_v><bmm_kara><bmm_kara>	-
+bhojpuri	कहिया	kahiyA	VERB	1	f2-115/5	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	कहीं	kahIM	VERB	4	f1-98/4 f2-92/1 f2-145/9 f3-90/1	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act ; _	BMM only	kaha<bmm_v><p1><pl><bmm_e><bmm_e> | kaha<bmm_v><p1><sg><bmm_e><bmm_e> | kaha<bmm_v><p2><sg><bmm_e><bmm_e><bmm_hon>	-
+bhojpuri	कहे	kahe	VERB	2	f1-89/6 f1-94/1	Case=Acc|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	कहेलें	kaheleM	VERB	1	f1-94/5	Mood=Sub|Number=Sing|Person=2|Polite=Form|VerbForm=Fin	neither	-	-
+bhojpuri	कहो	kaho	VERB	1	f1-91/4	Voice=Act	neither	-	-
+bhojpuri	कायदा	kAyaxA	VERB	1	f1-95/16	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	काहे	kAhe	VERB	1	f1-46/2	_	neither	-	-
+bhojpuri	काहें	kAheM	VERB	1	f2-98/15	_	neither	-	-
+bhojpuri	किडनी	kidanI	VERB	2	f2-36/13 f3-34/13	Gender=Fem|Number=Sing|VerbForm=Inf|Voice=Act	neither	-	-
+bhojpuri	किया	kiyA	VERB	1	f1-26/72	Aspect=Perf|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	neither	-	-
+bhojpuri	कीन	kIna	VERB	1	f2-68/12	_	neither	-	-
+bhojpuri	कुल्हि	kulhi	VERB	2	f2-12/19 f3-10/19	Case=Acc|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	कृति	kqwi	VERB	2	f2-6/6 f3-4/6	Case=Acc|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	कृतित्वे	kqwiwve	VERB	2	f2-18/9 f3-16/9	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	कौशल	kOSala	VERB	2	f2-11/4 f3-9/4	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	खइले	Kaile	VERB	2	f2-60/28 f3-102/8	Aspect=Perf|Number=Sing|VerbForm=Part ; _	BMM only	KA<bmm_v><bmm_yale><bmm_yA>	-
+bhojpuri	खड़ा	KadZA	VERB	2	f1-16/31 f2-118/5	Gender=Masc|Number=Sing	neither	-	-
+bhojpuri	खड़े	KadZe	VERB	2	f2-25/6 f3-23/6	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act	neither	-	-
+bhojpuri	खपावत	KapAvawa	VERB	1	f1-71/9	Case=Nom|Gender=Fem|Number=Sing|Person=3	neither	-	-
+bhojpuri	खरीदिहें	KarIxiheM	VERB	1	f1-83/24	Mood=Sub|Number=Plur|Person=3|VerbForm=Fin|Voice=Act	neither	-	-
+bhojpuri	खुजली	KujalI	VERB	2	f2-73/4 f3-71/4	Case=Nom	neither	-	-
+bhojpuri	खोजत	Kojawa	VERB	1	f2-131/3	Case=Nom|Gender=Masc|Number=Sing|Person=3	both	Koja<bmm_v><bmm_wa1><bmm_wA_huA> | Koja<bmm_v><bmm_wa><bmm_rahA>	खोज<vblex><tv><impf><f><pl> | खोज<vblex><tv><impf><f><sg> | खोज<vblex><tv><impf><m><pl> | खोज<vblex><tv><impf><m><sg>
+bhojpuri	खोजे	Koje	VERB	1	f1-77/10	_	neither	-	-
+bhojpuri	गइल	gaila	AUX,VERB	40	f1-2/49 f1-12/38 f1-13/28 f1-13/92 f1-22/28 f1-29/38 f1-42/12 f1-56/13 f1-91/17 f1-92/14 f2-24/12 f2-24/18 f2-27/19 f2-31/12 f2-45/3 f2-47/9 f2-49/13 f2-49/20 f2-50/13 f2-56/25 f2-60/6 f2-83/11 f2-91/21 f2-97/12 f2-130/10 f2-144/10 f3-22/12 f3-22/18 f3-25/19 f3-29/12 f3-43/3 f3-45/9 f3-47/13 f3-47/20 f3-48/13 f3-55/25 f3-59/6 f3-81/11 f3-89/10 f3-95/12	Aspect=Perf|Gender=Fem|Number=Sing|VerbForm=Part ; Aspect=Perf|Gender=Masc|Number=Plur|VerbForm=Part ; Aspect=Perf|Gender=Masc|Number=Sing|VerbForm=Part ; Aspect=Perf|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act ; Case=Nom|Gender=Fem|Number=Sing|Person=3 ; Case=Nom|Gender=Masc|Number=Sing|Person=3 ; Foreign=Yes ; _	BMM only	gA<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | gA<bmm_v><p2><m><sg><bmm_ila><bmm_yA> | jA<bmm_v><bmm_yala1><bmm_yA1_huA> | jA<bmm_v><bmm_yale1><bmm_yA1> | jA<bmm_v><p2><m><pl><bmm_ila1><bmm_yA1> | jA<bmm_v><p2><m><sg><bmm_ila1><bmm_yA1> | jA<bmm_v><p3><f><sg><bmm_ila1><bmm_yA1> | jA<bmm_v><p3><m><sg><bmm_ila1><bmm_yA1>	-
+bhojpuri	ग्लोबल	globala	VERB	1	f1-73/21	Case=Acc	neither	-	-
+bhojpuri	चउए	caue	VERB	1	f2-1/26	Aspect=Perf|Gender=Masc|Number=Plur|VerbForm=Part	neither	-	-
+bhojpuri	चखवले	caKavale	VERB	1	f1-27/34	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act	neither	-	-
+bhojpuri	चल	cala	VERB	6	f2-75/27 f2-87/7 f2-94/12 f3-73/27 f3-85/7 f3-92/12	Case=Nom|Gender=Masc|Number=Sing|Person=3 ; Gender=Masc|Number=Plur|Person=3|Voice=Act ; _	BMM only	cala<bmm_v> | cala<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	चलत	calawa	VERB	2	f1-57/5 f2-120/8	AdpType=Post ; Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	cala<bmm_v><bmm_wa1><bmm_wA_huA> | cala<bmm_v><bmm_wa><bmm_rahA>	-
+bhojpuri	चलल	calala	VERB	1	f1-28/12	Case=Nom|Gender=Fem|Number=Sing|Person=3	BMM only	cala<bmm_v><bmm_ala><bmm_yA_asp> | cala<bmm_v><bmm_yala><bmm_yA_huA> | cala<bmm_v><bmm_yale><bmm_yA> | cala<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | cala<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | cala<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | cala<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	चलवला	calavalA	VERB	1	f1-11/6	Case=Acc|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	चला	calA	VERB	2	f2-68/21 f3-66/21	Aspect=Perf|Gender=Masc|VerbForm=Part	BMM only	calA<bmm_v> | calA<bmm_v><p2><pl><bmm_e><bmm_e> | cala<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	चलावेला	calAvelA	VERB	1	f2-112/11	Case=Acc|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	चलि	cali	VERB	4	f2-5/18 f2-47/8 f3-3/18 f3-45/8	_	BMM only	cala<bmm_v> | cala<bmm_v><fut><p3><f><sg><bmm_gA><bmm_gA> | cala<bmm_v><fut><p3><m><sg><bmm_gA><bmm_gA>	-
+bhojpuri	चलीं	calIM	VERB	1	f1-78/8	_	BMM only	cala<bmm_v><p1><pl><bmm_e><bmm_e> | cala<bmm_v><p1><sg><bmm_e><bmm_e> | cala<bmm_v><p2><sg><bmm_e><bmm_e><bmm_hon>	-
+bhojpuri	चाहत	cAhawa	VERB	1	f2-135/18	Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	cAha<bmm_v><bmm_wa1><bmm_wA_huA> | cAha<bmm_v><bmm_wa><bmm_rahA>	-
+bhojpuri	चाहते	cAhawe	VERB	2	f2-85/5 f3-83/5	AdpType=Post ; _	neither	-	-
+bhojpuri	चाहसु	cAhasu	VERB	1	f2-139/10	_	neither	-	-
+bhojpuri	चाहीं	cAhIM	AUX,VERB	15	f1-18/13 f2-72/17 f2-79/7 f2-81/14 f2-95/12 f2-101/20 f2-103/5 f2-103/48 f2-105/16 f2-143/17 f2-148/7 f3-70/17 f3-77/7 f3-79/14 f3-93/12	Aspect=Perf|Gender=Fem|Number=Plur|VerbForm=Part|Voice=Act ; Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act ; _	BMM only	cAha<bmm_v><p1><pl><bmm_e><bmm_e> | cAha<bmm_v><p1><sg><bmm_e><bmm_e> | cAha<bmm_v><p2><sg><bmm_e><bmm_e><bmm_hon>	-
+bhojpuri	चौकन्ना	cOkannA	VERB	1	f2-132/6	_	neither	-	-
+bhojpuri	छी	CI	AUX	1	f2-68/24	_	neither	-	-
+bhojpuri	छुआइल	CuAila	VERB	2	f2-36/4 f3-34/4	Case=Nom|Gender=Fem|Number=Sing|Person=3	neither	-	-
+bhojpuri	छूटल	CUtala	VERB	1	f1-99/9	Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	CUta<bmm_v><bmm_ala><bmm_yA_asp> | CUta<bmm_v><bmm_yala><bmm_yA_huA> | CUta<bmm_v><bmm_yale><bmm_yA> | CUta<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | CUta<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | CUta<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | CUta<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	छूटि	CUti	VERB	2	f2-59/37 f3-58/37	Number=Sing|Person=3|Voice=Act ; _	BMM only	CUta<bmm_v> | CUta<bmm_v><fut><p3><f><sg><bmm_gA><bmm_gA> | CUta<bmm_v><fut><p3><m><sg><bmm_gA><bmm_gA>	-
+bhojpuri	छोड़त	CodZawa	VERB	2	f2-76/34 f3-74/34	Case=Acc	BMM only	CodZa<bmm_v><bmm_wa1><bmm_wA_huA> | CodZa<bmm_v><bmm_wa><bmm_rahA>	-
+bhojpuri	छोड़ले	CodZale	VERB	1	f1-93/8	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act	BMM only	CodZa<bmm_v><bmm_yale><bmm_yA>	-
+bhojpuri	छोड़े	CodZe	VERB	2	f2-9/59 f3-7/59	Aspect=Perf|Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	neither	-	-
+bhojpuri	जतावत	jawAvawa	VERB	1	f2-9/9	_	neither	-	-
+bhojpuri	जनमल	janamala	VERB	1	f1-90/15	_	BMM only	janama<bmm_v><bmm_ala><bmm_yA_asp> | janama<bmm_v><bmm_yala><bmm_yA_huA> | janama<bmm_v><bmm_yale><bmm_yA> | janama<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | janama<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | janama<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | janama<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	जनले	janale	VERB	1	f3-85/12	Case=Acc|VerbForm=Inf	BMM only	jana<bmm_v><bmm_yale><bmm_yA>	-
+bhojpuri	जमवले	jamavale	VERB	1	f1-16/18	Aspect=Perf|Gender=Masc|Number=Sing|VerbForm=Part	neither	-	-
+bhojpuri	जा	jA	AUX,VERB	21	f1-3/10 f1-43/19 f1-45/12 f1-61/17 f1-74/20 f1-75/6 f1-92/16 f1-99/21 f2-1/29 f2-9/22 f2-60/18 f2-60/31 f2-67/16 f2-67/21 f2-92/13 f3-7/22 f3-59/18 f3-65/16 f3-65/21 f3-90/13 f3-102/11	Case=Acc|Gender=Fem|Number=Sing|Person=3 ; Case=Nom|Gender=Masc|Number=Sing|Person=3 ; Number=Sing|Person=3|Voice=Act ; _	BMM only	jA<bmm_v> | jA<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	जाइत	jAiwa	VERB	2	f2-49/6 f3-47/6	Case=Nom|Gender=Fem|Number=Sing|Person=3 ; _	neither	-	-
+bhojpuri	जाइब	jAiba	AUX	1	f2-125/12	_	BMM only	jA<bmm_v><bmm_ba><bmm_nA> | jA<bmm_v><fut><p1><f><pl><bmm_gA><bmm_gA> | jA<bmm_v><fut><p1><f><sg><bmm_gA><bmm_gA> | jA<bmm_v><fut><p1><m><pl><bmm_gA><bmm_gA> | jA<bmm_v><fut><p1><m><sg><bmm_gA><bmm_gA> | jA<bmm_v><fut><p2><f><pl><bmm_gA><bmm_gA><bmm_hon> | jA<bmm_v><fut><p2><f><sg><bmm_gA><bmm_gA><bmm_hon> | jA<bmm_v><fut><p2><m><pl><bmm_gA><bmm_gA><bmm_hon> | jA<bmm_v><fut><p2><m><sg><bmm_gA><bmm_gA><bmm_hon> | jA<bmm_v><fut><p2><pl><bmm_gA><bmm_gA><bmm_hon> | jA<bmm_v><fut><p2><sg><bmm_gA><bmm_gA><bmm_hon>	-
+bhojpuri	जाई	jAI	AUX	13	f1-37/8 f1-99/18 f2-5/19 f2-59/38 f2-66/7 f2-86/13 f2-110/13 f2-111/22 f2-123/10 f3-3/19 f3-58/38 f3-64/7 f3-84/13	Aspect=Perf|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act ; Case=Nom|Gender=Fem|Number=Sing|Person=3 ; Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	neither	-	-
+bhojpuri	जाईं	jAIM	VERB	2	f2-141/8 f2-146/9	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act	neither	-	-
+bhojpuri	जाउ	jAu	AUX	2	f2-41/15 f3-39/15	Case=Nom|Gender=Masc|Number=Sing|Person=3 ; _	neither	-	-
+bhojpuri	जाए	jAe	AUX,VERB	5	f2-59/25 f2-111/6 f2-132/18 f2-133/28 f3-58/25	Aspect=Perf|Gender=Masc|Number=Plur|VerbForm=Part ; Case=Acc|Number=Sing|VerbForm=Inf	neither	-	-
+bhojpuri	जात	jAwa	AUX	8	f1-16/19 f1-47/27 f1-48/18 f1-49/11 f1-82/8 f2-130/18 f2-133/36 f2-135/7	Case=Acc ; Case=Nom ; Case=Nom|Gender=Masc|Number=Plur|Person=3 ; Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	jA<bmm_v><bmm_wa1><bmm_wA_huA> | jA<bmm_v><bmm_wa><bmm_rahA>	-
+bhojpuri	जाता	jAwA	AUX,VERB	5	f1-21/13 f2-63/6 f2-63/11 f3-62/6 f3-62/11	Case=Nom|Gender=Masc|Number=Plur|Person=3 ; Gender=Masc|Number=Sing|Person=3|Voice=Act ; _	neither	-	-
+bhojpuri	जानतानी	jAnawAnI	VERB	2	f2-61/13 f3-60/13	Aspect=Imp|Gender=Masc|Number=Sing|Person=1|VerbForm=Part|Voice=Act ; Case=Nom|Number=Sing|Person=3	neither	-	-
+bhojpuri	जानल	jAnala	VERB	1	f1-38/10	Case=Acc	both	jAna<bmm_v><bmm_ala><bmm_yA_asp> | jAna<bmm_v><bmm_yala><bmm_yA_huA> | jAna<bmm_v><bmm_yale><bmm_yA> | jAna<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | jAna<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | jAna<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | jAna<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	जान<vblex><tv><pres><p2><sg>
+bhojpuri	जाला	jAlA	AUX,VERB	7	f2-54/13 f2-71/20 f2-107/13 f2-107/22 f2-119/14 f3-53/13 f3-69/20	Aspect=Imp|Gender=Fem|Number=Sing|VerbForm=Part ; Aspect=Imp|Gender=Masc|Number=Sing|VerbForm=Part ; Aspect=Perf|Gender=Masc|VerbForm=Part ; Case=Nom|Gender=Fem|Number=Sing|Person=3 ; Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	jA<bmm_v><p3><m><sg><bmm_ilA><bmm_wA_hE>	-
+bhojpuri	जाले	jAle	VERB	4	f2-16/15 f2-68/31 f3-14/15 f3-66/31	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act	neither	-	-
+bhojpuri	जाव	jAva	AUX	12	f1-5/17 f1-6/8 f1-17/8 f1-61/8 f1-71/32 f1-86/15 f1-101/10 f2-60/39 f2-98/27 f2-139/17 f3-98/10 f3-103/6	Aspect=Perf|Gender=Masc|Number=Sing|VerbForm=Part ; Case=Acc|Gender=Masc|Number=Sing|Person=3 ; Case=Nom|Number=Sing|Person=3 ; Gender=Masc|Mood=Sub|Number=Sing|VerbForm=Fin ; _	BMM only	jA<bmm_v><p2><sg><bmm_e><bmm_e>	-
+bhojpuri	जिए	jie	VERB	1	f1-98/20	Aspect=Perf|Gender=Masc|Number=Plur|VerbForm=Part	neither	-	-
+bhojpuri	जुडल	judala	VERB	1	f1-41/12	Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	juda<bmm_v><bmm_ala><bmm_yA_asp> | juda<bmm_v><bmm_yala><bmm_yA_huA> | juda<bmm_v><bmm_yale><bmm_yA> | juda<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | juda<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | juda<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | juda<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	जेके	jeke	VERB	2	f2-7/1 f3-5/1	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	झँउसि	Jazusi	VERB	1	f2-125/11	_	neither	-	-
+bhojpuri	टूटल	tUtala	VERB	2	f2-46/16 f3-44/16	Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	tUta<bmm_v><bmm_ala><bmm_yA_asp> | tUta<bmm_v><bmm_yala><bmm_yA_huA> | tUta<bmm_v><bmm_yale><bmm_yA> | tUta<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | tUta<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | tUta<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | tUta<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	ठनकल	Tanakala	VERB	2	f2-96/3 f3-94/3	_	BMM only	Tanaka<bmm_v><bmm_ala><bmm_yA_asp> | Tanaka<bmm_v><bmm_yala><bmm_yA_huA> | Tanaka<bmm_v><bmm_yale><bmm_yA> | Tanaka<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | Tanaka<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | Tanaka<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | Tanaka<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	ठहरे	Tahare	VERB	1	f1-42/6	Mood=Sub|VerbForm=Fin|Voice=Act	neither	-	-
+bhojpuri	ठीकठाक	TIkaTAka	VERB	2	f2-75/9 f3-73/9	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	डपटनी	dapatanI	VERB	1	f1-77/5	_	neither	-	-
+bhojpuri	डालल	dAlala	VERB	1	f1-74/19	Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	dAla<bmm_v><bmm_ala><bmm_yA_asp> | dAla<bmm_v><bmm_yala><bmm_yA_huA> | dAla<bmm_v><bmm_yale><bmm_yA> | dAla<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | dAla<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | dAla<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | dAla<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	तहिया	wahiyA	VERB	1	f2-125/4	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	दहाइल	xahAila	VERB	1	f2-122/6	Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	xahA<bmm_v><bmm_ala><bmm_yA_asp> | xahA<bmm_v><bmm_yala><bmm_yA_huA>	-
+bhojpuri	दिआवे	xiAve	VERB	2	f1-16/26 f1-100/13	Case=Acc|Gender=Masc|Number=Sing|Person=3 ; Case=Nom|Number=Sing|Person=3|PronType=Prs	neither	-	-
+bhojpuri	दिहनी	xihanI	AUX	1	f1-78/13	Aspect=Perf|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	neither	-	-
+bhojpuri	दिहल	xihala	AUX,VERB	7	f1-12/37 f1-22/27 f1-37/7 f2-4/31 f2-60/38 f3-2/31 f3-103/5	Aspect=Perf|Gender=Masc|Number=Sing|VerbForm=Part ; Case=Nom|Gender=Fem|Number=Plur|Person=3 ; Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	xe<bmm_v><bmm_ala><bmm_yA_asp> | xe<bmm_v><bmm_yala><bmm_yA_huA> | xe<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | xe<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	दिहलसि	xihalasi	AUX,VERB	4	f1-47/13 f1-53/14 f2-48/23 f3-46/23	_	neither	-	-
+bhojpuri	दिहला	xihalA	VERB	2	f2-4/19 f3-2/19	Aspect=Perf|Gender=Masc|VerbForm=Part	neither	-	-
+bhojpuri	दिहलीं	xihalIM	VERB	2	f2-20/24 f3-18/24	Aspect=Perf|Gender=Fem|Number=Plur|VerbForm=Part|Voice=Act	BMM only	xe<bmm_v><p2><f><pl><bmm_ila><bmm_yA> | xe<bmm_v><p2><m><pl><bmm_ila><bmm_yA>	-
+bhojpuri	दिहले	xihale	AUX,VERB	5	f2-33/15 f2-34/7 f2-133/11 f3-31/15 f3-32/7	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act ; _	BMM only	xe<bmm_v><bmm_yale><bmm_yA>	-
+bhojpuri	दी	xI	VERB	1	f1-73/25	Aspect=Perf|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	neither	-	-
+bhojpuri	दीं	xIM	VERB	2	f1-4/12 f2-141/4	Aspect=Perf|Gender=Fem|Number=Plur|VerbForm=Part|Voice=Act	neither	-	-
+bhojpuri	दीहल	xIhala	VERB	4	f1-3/9 f2-98/26 f2-142/6 f3-98/9	Aspect=Perf|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act ; Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	दीहें	xIheM	AUX	1	f1-8/21	Case=Nom|Gender=Fem|Number=Plur|Person=3	neither	-	-
+bhojpuri	दे	xe	VERB	2	f1-41/42 f2-138/26	Case=Acc|Gender=Masc|Number=Sing|Person=3	BMM only	xe<bmm_v>	-
+bhojpuri	देके	xeke	VERB	1	f1-53/11	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	देखत	xeKawa	VERB	2	f2-48/8 f3-46/8	Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	xeKa<bmm_v><bmm_wa1><bmm_wA_huA> | xeKa<bmm_v><bmm_wa><bmm_rahA>	-
+bhojpuri	देखतानी	xeKawAnI	VERB	1	f1-83/1	Case=Nom|Number=Sing|Person=3	neither	-	-
+bhojpuri	देखलसि	xeKalasi	VERB	2	f2-48/3 f3-46/3	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	देखी	xeKI	VERB	2	f2-9/44 f3-7/44	Aspect=Perf|Gender=Fem|Number=Sing|VerbForm=Part	BMM only	xeKa<bmm_v><fut><p3><f><sg><bmm_gA><bmm_gA> | xeKa<bmm_v><fut><p3><m><sg><bmm_gA><bmm_gA>	-
+bhojpuri	देखे	xeKe	VERB	1	f1-36/28	Case=Acc|Gender=Masc|Number=Sing|Person=3	upstream only	-	देखे<vblex><tv><imp><p2><pl> | देखे<vblex><tv><pres><p2><pl> | देखे<vblex><tv><stem>
+bhojpuri	देत	xewa	AUX,VERB	4	f1-32/5 f1-98/22 f2-138/27 f2-147/23	Case=Nom|Gender=Masc|Number=Sing|Person=3 ; _	BMM only	xe<bmm_v><bmm_wa1><bmm_wA_huA> | xe<bmm_v><bmm_wa><bmm_rahA>	-
+bhojpuri	देता	xewA	VERB	2	f2-84/11 f3-82/11	Case=Nom|Gender=Masc|Number=Plur|Person=3	neither	-	-
+bhojpuri	देबे	xebe	VERB	4	f1-2/4 f2-67/11 f2-124/11 f3-65/11	Aspect=Perf|Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act ; Case=Acc|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	देला	xelA	AUX	1	f1-80/13	Gender=Masc|Number=Sing	BMM only	xe<bmm_v><p3><m><sg><bmm_ilA><bmm_wA_hE>	-
+bhojpuri	देले	xele	AUX	2	f2-87/8 f3-85/8	Aspect=Perf|Gender=Masc|Number=Plur|VerbForm=Part ; Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act	BMM only	xe<bmm_v><bmm_yale><bmm_yA>	-
+bhojpuri	देवे	xeve	VERB	1	f1-35/17	Case=Acc|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	धीरे	XIre	VERB	4	f2-31/1 f2-31/3 f3-29/1 f3-29/3	Mood=Sub|VerbForm=Fin|Voice=Act	neither	-	-
+bhojpuri	नइखे	naiKe	VERB	1	f2-98/11	_	BMM only	ha<bmm_v><p1><pl><bmm_hE><bmm_hE><bmm_neg> | ha<bmm_v><p1><sg><bmm_hE><bmm_hE><bmm_neg> | ha<bmm_v><p2><pl><bmm_hE><bmm_hE><bmm_neg> | ha<bmm_v><p2><sg><bmm_hE><bmm_hE><bmm_neg> | ha<bmm_v><p3><pl><bmm_hE><bmm_hE><bmm_neg> | ha<bmm_v><p3><sg><bmm_hE><bmm_hE><bmm_neg>	-
+bhojpuri	नया	nayA	VERB	2	f2-5/3 f3-3/3	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	ना	nA	AUX,VERB	7	f1-19/21 f2-4/23 f2-18/13 f2-60/43 f2-145/15 f3-2/23 f3-16/13	_	BMM only	na<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	नाहिंए	nAhiMe	VERB	1	f2-42/4	Aspect=Perf|Gender=Masc|Number=Plur|VerbForm=Part	neither	-	-
+bhojpuri	निकलल	nikalala	VERB	2	f2-56/12 f3-55/12	Aspect=Perf|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act ; _	BMM only	nikala<bmm_v><bmm_ala><bmm_yA_asp> | nikala<bmm_v><bmm_yala><bmm_yA_huA> | nikala<bmm_v><bmm_yale><bmm_yA> | nikala<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | nikala<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | nikala<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | nikala<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	निकललसि	nikalalasi	VERB	1	f2-48/16	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	निकालहीं	nikAlahIM	VERB	2	f2-73/14 f3-71/14	Case=Nom|PronType=Prs	neither	-	-
+bhojpuri	नेता	newA	VERB	1	f2-150/13	Case=Nom|Gender=Masc|Number=Plur|Person=3	neither	-	-
+bhojpuri	पचल	pacala	VERB	1	f2-145/14	_	BMM only	paca<bmm_v><bmm_ala><bmm_yA_asp> | paca<bmm_v><bmm_yala><bmm_yA_huA> | paca<bmm_v><bmm_yale><bmm_yA> | paca<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | paca<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | paca<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | paca<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	पड़	padZa	AUX,VERB	2	f2-119/13 f3-75/14	Case=Nom|Gender=Masc|Number=Sing|Person=3 ; Gender=Masc|Number=Sing|Person=3|Voice=Act	BMM only	padZa<bmm_v> | padZa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	पड़त	padZawa	VERB	2	f1-82/17 f2-132/9	Case=Nom|Gender=Fem|Number=Sing|Person=3	BMM only	padZa<bmm_v><bmm_wa1><bmm_wA_huA> | padZa<bmm_v><bmm_wa><bmm_rahA>	-
+bhojpuri	पड़ल	padZala	VERB	4	f1-52/5 f2-3/19 f2-129/17 f3-1/19	Case=Nom ; _	BMM only	padZa<bmm_v><bmm_ala><bmm_yA_asp> | padZa<bmm_v><bmm_yala><bmm_yA_huA> | padZa<bmm_v><bmm_yale><bmm_yA> | padZa<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | padZa<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | padZa<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | padZa<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	पड़ी	padZI	VERB	1	f2-137/11	Case=Acc|Gender=Fem|Number=Sing|Person=3	BMM only	padZa<bmm_v><fut><p3><f><sg><bmm_gA><bmm_gA> | padZa<bmm_v><fut><p3><m><sg><bmm_gA><bmm_gA>	-
+bhojpuri	पड़े	padZe	VERB	1	f1-95/11	Case=Acc|Gender=Masc|Number=Sing	neither	-	-
+bhojpuri	पड़ेला	padZelA	AUX	1	f1-89/8	Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	padZa<bmm_v><p3><m><sg><bmm_ilA><bmm_wA_hE>	-
+bhojpuri	पढ़	paDZa	VERB	1	f1-60/1	Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	paDZa<bmm_v> | paDZa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	पढ़नी	paDZanI	VERB	1	f2-145/6	Gender=Fem|Number=Sing|VerbForm=Inf|Voice=Act	neither	-	-
+bhojpuri	पढ़ल	paDZala	VERB	3	f2-7/18 f2-109/9 f3-5/18	Case=Nom ; Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	paDZa<bmm_v><bmm_ala><bmm_yA_asp> | paDZa<bmm_v><bmm_yala><bmm_yA_huA> | paDZa<bmm_v><bmm_yale><bmm_yA> | paDZa<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | paDZa<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | paDZa<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | paDZa<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	पढ़सु	paDZasu	VERB	1	f3-101/18	Mood=Sub|Number=Sing|Person=2|Polite=Form|VerbForm=Fin|Voice=Act	neither	-	-
+bhojpuri	पढ़िके	paDZike	VERB	1	f2-9/19	_	BMM only	paDZa<bmm_v><bmm_kara><bmm_kara>	-
+bhojpuri	पढ़ींले	paDZIMle	VERB	2	f2-53/12 f3-52/12	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act	neither	-	-
+bhojpuri	पढ़े	paDZe	VERB	1	f2-52/12	_	neither	-	-
+bhojpuri	परदेसे	paraxese	VERB	1	f2-130/9	AdpType=Post	neither	-	-
+bhojpuri	परोस	parosa	VERB	1	f1-47/12	Gender=Masc|Number=Plur|Voice=Act	BMM only	parosa<bmm_v> | parosa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	परोसले	parosale	VERB	1	f1-23/9	Aspect=Perf|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	BMM only	parosa<bmm_v><bmm_yale><bmm_yA>	-
+bhojpuri	परोसे	parose	VERB	1	f1-20/8	AdpType=Post	neither	-	-
+bhojpuri	पवलीं	pavalIM	VERB	2	f2-21/12 f3-19/12	_	neither	-	-
+bhojpuri	पवलें	pavaleM	AUX	1	f1-97/13	Number=Sing|Person=2|Polite=Form	neither	-	-
+bhojpuri	पहिले	pahile	VERB	6	f2-19/6 f2-20/3 f2-55/11 f2-127/5 f3-18/3 f3-54/11	Aspect=Perf|Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act ; Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act ; Case=Acc|Gender=Masc|Number=Sing	neither	-	-
+bhojpuri	पाई	pAI	AUX	2	f2-61/9 f3-60/9	Aspect=Perf|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act ; Gender=Masc|Mood=Ind|Number=Sing|Person=3|Polite=Form|Tense=Fut|VerbForm=Fin	neither	-	-
+bhojpuri	पानी	pAnI	VERB	1	f2-133/20	Case=Nom|Number=Sing|Person=3	neither	-	-
+bhojpuri	पावत	pAvawa	AUX	1	f1-62/31	Case=Nom	neither	-	-
+bhojpuri	पावल	pAvala	VERB	2	f2-60/30 f3-102/10	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|VerbForm=Part|Voice=Act ; Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	पिया	piyA	VERB	1	f2-129/22	Aspect=Perf|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	BMM only	piyA<bmm_v> | piyA<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	पूछत	pUCawa	VERB	1	f1-74/8	Case=Nom	BMM only	pUCa<bmm_v><bmm_wa1><bmm_wA_huA> | pUCa<bmm_v><bmm_wa><bmm_rahA>	-
+bhojpuri	पूछनी	pUCanI	VERB	1	f1-48/5	Gender=Fem|Number=Sing|VerbForm=Inf|Voice=Act	neither	-	-
+bhojpuri	पूछल	pUCala	VERB	2	f2-95/10 f3-93/10	_	BMM only	pUCa<bmm_v><bmm_ala><bmm_yA_asp> | pUCa<bmm_v><bmm_yala><bmm_yA_huA> | pUCa<bmm_v><bmm_yale><bmm_yA> | pUCa<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | pUCa<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | pUCa<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | pUCa<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	पूरा	pUrA	VERB	1	f1-82/5	_	BMM only	pUra<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	पेश	peSa	VERB	1	f2-144/22	_	neither	-	-
+bhojpuri	फगुआ	PaguA	VERB	3	f2-117/7 f2-127/2 f2-128/4	_	BMM only	PaguA<bmm_v> | PaguA<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	फगुए	Pague	VERB	1	f2-126/6	Aspect=Perf|Gender=Masc|Number=Plur|VerbForm=Part	neither	-	-
+bhojpuri	फरमानो	ParamAno	VERB	1	f2-91/7	_	neither	-	-
+bhojpuri	फायदा	PAyaxA	VERB	1	f2-136/16	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	फूलल	PUlala	VERB	1	f3-62/10	Aspect=Imp|Gender=Fem|Number=Sing|Person=3|VerbForm=Part|Voice=Act	BMM only	PUla<bmm_v><bmm_ala><bmm_yA_asp> | PUla<bmm_v><bmm_yala><bmm_yA_huA> | PUla<bmm_v><bmm_yale><bmm_yA> | PUla<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | PUla<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | PUla<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | PUla<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	फेल	Pela	VERB	2	f2-27/17 f3-25/17	_	neither	-	-
+bhojpuri	बंद	baMxa	VERB	1	f2-86/11	_	BMM only	baMxa<bmm_v> | baMxa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	बंदा	baMxA	VERB	1	f1-59/1	Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	baMxA<bmm_v> | baMxA<bmm_v><p2><pl><bmm_e><bmm_e> | baMxa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	बइठल	baiTala	VERB	3	f1-73/6 f2-46/8 f3-44/8	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	बचल	bacala	VERB	1	f2-136/11	Case=Nom|Gender=Fem|Number=Sing|Person=3	BMM only	baca<bmm_v><bmm_ala><bmm_yA_asp> | baca<bmm_v><bmm_yala><bmm_yA_huA> | baca<bmm_v><bmm_yale><bmm_yA> | baca<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | baca<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | baca<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | baca<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	बचाइबि	bacAibi	VERB	1	f2-100/60	Case=Acc|Gender=Fem|Number=Sing|Person=3	neither	-	-
+bhojpuri	बचावत	bacAvawa	VERB	1	f2-48/20	_	neither	-	-
+bhojpuri	बढ़ावल	baDZAvala	VERB	2	f1-5/16 f1-6/7	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	बढ़ावा	baDZAvA	VERB	1	f1-2/3	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	बढ़ावे	baDZAve	VERB	1	f1-4/8	Case=Acc|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	बढ़ि	baDZi	VERB	1	f3-55/24	Gender=Fem|Number=Sing|Voice=Act	BMM only	baDZa<bmm_v> | baDZa<bmm_v><fut><p3><f><sg><bmm_gA><bmm_gA> | baDZa<bmm_v><fut><p3><m><sg><bmm_gA><bmm_gA>	-
+bhojpuri	बतवले	bawavale	VERB	5	f1-32/13 f2-33/6 f2-49/17 f3-31/6 f3-47/17	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act	neither	-	-
+bhojpuri	बता	bawA	VERB	1	f1-80/12	Number=Sing|Person=3|Voice=Act	BMM only	bawA<bmm_v> | bawA<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	बताईं	bawAIM	VERB	3	f2-78/1 f2-146/5 f3-76/1	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act ; _	neither	-	-
+bhojpuri	बताएब	bawAeba	VERB	1	f1-83/14	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	बतावल	bawAvala	VERB	1	f1-75/5	_	neither	-	-
+bhojpuri	बतावे	bawAve	VERB	1	f2-111/14	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	बदली	baxalI	VERB	2	f2-73/9 f3-71/9	Aspect=Perf|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	BMM only	baxa<bmm_v><p1><f><pl><bmm_ila><bmm_yA> | baxa<bmm_v><p1><f><sg><bmm_ila><bmm_yA> | baxa<bmm_v><p1><m><pl><bmm_ila><bmm_yA> | baxa<bmm_v><p1><m><sg><bmm_ila><bmm_yA> | baxala<bmm_v><fut><p3><f><sg><bmm_gA><bmm_gA> | baxala<bmm_v><fut><p3><m><sg><bmm_gA><bmm_gA>	-
+bhojpuri	बनल	banala	VERB	1	f1-91/15	Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	bana<bmm_v><bmm_ala><bmm_yA_asp> | bana<bmm_v><bmm_yala><bmm_yA_huA> | bana<bmm_v><bmm_yale><bmm_yA> | bana<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | bana<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | bana<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | bana<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	बनवावे	banavAve	VERB	2	f2-91/17 f3-89/6	Case=Acc|Gender=Masc|Number=Sing|Person=3 ; Case=Acc|VerbForm=Inf	neither	-	-
+bhojpuri	बनाव	banAva	VERB	1	f1-51/10	Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	banA<bmm_v><p2><sg><bmm_e><bmm_e>	-
+bhojpuri	बनावे	banAve	VERB	2	f2-107/19 f2-109/22	Case=Nom|Gender=Masc|Number=Sing|Person=3 ; _	neither	-	-
+bhojpuri	बनि	bani	VERB	2	f1-87/2 f1-102/3	Case=Acc|Gender=Masc|Number=Sing|Person=3	BMM only	bana<bmm_v> | bana<bmm_v><fut><p3><f><sg><bmm_gA><bmm_gA> | bana<bmm_v><fut><p3><m><sg><bmm_gA><bmm_gA>	-
+bhojpuri	बनेले	banele	VERB	2	f2-70/14 f3-68/14	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act	neither	-	-
+bhojpuri	बरकरार	barakarAra	VERB	1	f2-148/4	Case=Acc|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	बा	bA	AUX,VERB	103	f1-2/50 f1-3/12 f1-7/27 f1-8/26 f1-9/6 f1-14/47 f1-16/35 f1-17/12 f1-20/16 f1-29/39 f1-29/54 f1-34/26 f1-39/5 f1-41/35 f1-42/13 f1-44/3 f1-45/19 f1-46/7 f1-57/6 f1-60/10 f1-73/7 f1-74/9 f1-76/12 f1-78/18 f1-81/8 f1-83/9 f1-96/12 f1-98/13 f1-99/10 f1-100/3 f1-100/22 f2-4/24 f2-5/4 f2-5/31 f2-7/12 f2-7/21 f2-12/12 f2-15/3 f2-39/19 f2-50/14 f2-56/3 f2-68/7 f2-72/2 f2-75/10 f2-75/29 f2-76/23 f2-77/16 f2-83/12 f2-91/11 f2-94/14 f2-94/19 f2-94/26 f2-97/13 f2-102/3 f2-102/9 f2-108/10 f2-109/25 f2-110/5 f2-116/8 f2-117/8 f2-120/9 f2-122/2 f2-123/5 f2-124/13 f2-128/5 f2-128/23 f2-130/19 f2-133/12 f2-133/37 f2-135/8 f2-135/19 f2-136/17 f2-138/28 f2-142/11 f2-143/4 f2-144/24 f2-147/11 f2-147/25 f2-150/15 f3-2/24 f3-3/4 f3-3/31 f3-5/12 f3-5/21 f3-10/12 f3-13/3 f3-37/19 f3-48/14 f3-55/3 f3-66/7 f3-70/2 f3-73/10 f3-73/29 f3-74/23 f3-75/16 f3-81/12 f3-88/11 f3-92/14 f3-92/19 f3-92/26 f3-95/13 f3-101/3 f3-101/9	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|VerbForm=Part|Voice=Act ; Case=Nom|Gender=Fem|Number=Sing|Person=3 ; Case=Nom|Gender=Masc|Number=Sing|Person=3 ; Case=Nom|Number=Sing|Person=3 ; Gender=Masc|Number=Plur|Person=3|Voice=Act ; Gender=Masc|Number=Sing|Person=3|VerbForm=Part|Voice=Act ; Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin ; Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act ; _	BMM only	ha<bmm_v><p3><sg><bmm_hE><bmm_hE>	-
+bhojpuri	बाजे	bAje	VERB	1	f3-64/4	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	बाटे	bAte	AUX,VERB	3	f2-54/22 f3-41/10 f3-53/22	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act ; Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	BMM only	ha<bmm_v><p2><pl><bmm_hE><bmm_hE> | ha<bmm_v><p2><sg><bmm_hE><bmm_hE> | ha<bmm_v><p3><sg><bmm_hE><bmm_hE>	-
+bhojpuri	बाड़	bAdZa	AUX	2	f1-52/6 f1-77/13	Case=Nom|Gender=Masc|Number=Sing|Person=3 ; Number=Sing|Person=3|Polite=Form	BMM only	ha<bmm_v><p2><pl><bmm_hE><bmm_hE> | ha<bmm_v><p2><sg><bmm_hE><bmm_hE>	-
+bhojpuri	बाड़न	bAdZana	AUX	8	f2-9/13 f2-9/47 f2-9/63 f2-87/9 f2-91/22 f3-7/13 f3-85/9 f3-89/11	Case=Nom|Gender=Masc|Number=Sing|Person=3 ; Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin ; _	BMM only	ha<bmm_v><p3><pl><bmm_hE><bmm_hE>	-
+bhojpuri	बाड़ी	bAdZI	AUX,VERB	3	f1-47/28 f1-48/19 f1-63/6	Aspect=Perf|Gender=Fem|Number=Sing|VerbForm=Part ; Case=Acc|Gender=Fem|Number=Sing|Person=3 ; Case=Nom|Gender=Fem|Number=Sing|Person=3	neither	-	-
+bhojpuri	बाड़े	bAdZe	AUX	1	f1-15/16	Aspect=Perf|Gender=Masc|Number=Plur|VerbForm=Part	BMM only	ha<bmm_v><p2><pl><bmm_hE><bmm_hE> | ha<bmm_v><p2><sg><bmm_hE><bmm_hE> | ha<bmm_v><p3><sg><bmm_hE><bmm_hE>	-
+bhojpuri	बाड़ें	bAdZeM	AUX	1	f1-71/10	Mood=Sub|Number=Sing|Person=3|VerbForm=Fin|Voice=Act	BMM only	ha<bmm_v><p3><pl><bmm_hE><bmm_hE>	-
+bhojpuri	बाढ़े	bADZe	VERB	1	f1-51/2	Case=Acc|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	बानी	bAnI	AUX,VERB	11	f1-35/31 f2-67/15 f2-99/7 f2-131/4 f2-138/14 f2-147/3 f2-150/3 f2-151/9 f2-152/9 f3-65/15 f3-100/7	Case=Nom|Number=Sing|Person=3	both	ha<bmm_v><p1><pl><bmm_hE><bmm_hE> | ha<bmm_v><p1><sg><bmm_hE><bmm_hE>	बानी<vbser><pres><p1><mf><pl> | बानी<vbser><pres><p1><mf><sg>
+bhojpuri	बाबा	bAbA	VERB	2	f2-21/14 f3-19/14	Gender=Masc|Number=Plur|Person=3|Voice=Act	neither	-	-
+bhojpuri	बावे	bAve	VERB	2	f1-5/10 f1-55/10	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	बिया	biyA	VERB	3	f1-16/20 f2-114/5 f2-129/20	Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	biyA<bmm_v> | biyA<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	बिलाई	bilAI	VERB	1	f1-96/2	Case=Acc|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	बिसरल	bisarala	VERB	1	f2-135/6	Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	bisara<bmm_v><bmm_ala><bmm_yA_asp> | bisara<bmm_v><bmm_yala><bmm_yA_huA> | bisara<bmm_v><bmm_yale><bmm_yA> | bisara<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | bisara<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | bisara<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | bisara<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	बीते	bIwe	VERB	1	f2-130/17	Aspect=Perf|Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	neither	-	-
+bhojpuri	बुझाइल	buJAila	VERB	2	f2-67/5 f3-65/5	_	BMM only	buJA<bmm_v><bmm_ala><bmm_yA_asp> | buJA<bmm_v><bmm_yala><bmm_yA_huA>	-
+bhojpuri	बुझाता	buJAwA	VERB	1	f2-101/2	_	neither	-	-
+bhojpuri	बोतल	bowala	VERB	2	f2-34/5 f3-32/5	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	बोलल	bolala	VERB	1	f1-78/6	_	both	bola<bmm_v><bmm_ala><bmm_yA_asp> | bola<bmm_v><bmm_yala><bmm_yA_huA> | bola<bmm_v><bmm_yale><bmm_yA> | bola<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | bola<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | bola<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | bola<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	बोल<vblex><tv><pres><p2><sg>
+bhojpuri	बोले	bole	VERB	1	f2-149/1	Mood=Sub|VerbForm=Fin|Voice=Act	neither	-	-
+bhojpuri	ब्लड	blada	VERB	2	f2-32/4 f3-30/4	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	भइल	Baila	VERB	21	f1-11/37 f1-25/19 f1-28/6 f1-57/10 f1-57/14 f1-62/10 f2-9/62 f2-18/33 f2-25/9 f2-27/1 f2-28/13 f2-67/14 f2-75/3 f2-126/4 f3-7/62 f3-16/33 f3-23/9 f3-25/1 f3-26/13 f3-65/14 f3-73/3	Case=Acc|Gender=Masc|Number=Sing|Person=3 ; Case=Nom|Gender=Fem|Number=Sing|Person=3 ; Case=Nom|Gender=Masc|Number=Sing|Person=3 ; Foreign=Yes	BMM only	BA<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | BA<bmm_v><p2><m><sg><bmm_ila><bmm_yA> | ho<bmm_v><bmm_yale><bmm_yA> | ho<bmm_v><p2><m><sg><bmm_ila><bmm_yA> | ho<bmm_v><p3><f><sg><bmm_ila><bmm_yA>	-
+bhojpuri	भइला	BailA	VERB	6	f1-13/13 f1-29/22 f2-75/20 f2-86/6 f3-73/20 f3-84/6	Aspect=Perf|Gender=Masc|VerbForm=Part ; Case=Acc|Gender=Fem|Number=Sing|Person=3 ; Case=Acc|Number=Sing|Person=3	BMM only	BA<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | BA<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	भइलीं	BailIM	VERB	2	f2-19/13 f3-17/13	Aspect=Perf|Gender=Fem|Number=Plur|VerbForm=Part|Voice=Act	BMM only	BA<bmm_v><p2><m><pl><bmm_ila><bmm_yA>	-
+bhojpuri	भरल	Barala	VERB	2	f2-50/12 f3-48/12	Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	Bara<bmm_v><bmm_ala><bmm_yA_asp> | Bara<bmm_v><bmm_yala><bmm_yA_huA> | Bara<bmm_v><bmm_yale><bmm_yA> | Bara<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | Bara<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | Bara<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | Bara<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	भरोसे	Barose	VERB	1	f1-63/5	Case=Acc|Gender=Masc|Number=Plur|Person=3|PronType=Dem	neither	-	-
+bhojpuri	भला	BalA	VERB	2	f2-50/19 f3-48/19	Case=Nom|Gender=Fem|Number=Sing|Person=3	neither	-	-
+bhojpuri	भा	BA	AUX	1	f2-68/23	_	BMM only	BA<bmm_v> | BA<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	भाँजे	BAzje	VERB	1	f2-124/19	_	neither	-	-
+bhojpuri	भावल	BAvala	VERB	2	f2-59/5 f3-58/5	Aspect=Perf|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act ; _	neither	-	-
+bhojpuri	भुला	BulA	VERB	1	f1-32/27	Case=Nom|Gender=Fem|Number=Sing|Person=3	BMM only	BulA<bmm_v> | BulA<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	भुलाइल	BulAila	VERB	1	f2-133/35	Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	BulA<bmm_v><bmm_ala><bmm_yA_asp> | BulA<bmm_v><bmm_yala><bmm_yA_huA>	-
+bhojpuri	भेजल	Bejala	VERB	2	f2-51/11 f3-49/11	Case=Nom|Gender=Masc|Number=Sing|Person=3 ; _	BMM only	Beja<bmm_v><bmm_ala><bmm_yA_asp> | Beja<bmm_v><bmm_yala><bmm_yA_huA> | Beja<bmm_v><bmm_yale><bmm_yA> | Beja<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | Beja<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | Beja<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | Beja<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	मए	mae	VERB	3	f2-39/5 f2-56/6 f3-37/5	Aspect=Perf|Gender=Masc|Number=Plur|VerbForm=Part	neither	-	-
+bhojpuri	मत	mawa	VERB	1	f2-133/26	_	neither	-	-
+bhojpuri	मनावे	manAve	VERB	2	f2-38/3 f3-36/3	Case=Acc|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	मारबि	mArabi	VERB	1	f2-100/8	_	BMM only	mAra<bmm_v><fut><p2><f><pl><bmm_gA><bmm_gA>	-
+bhojpuri	मारीं	mArIM	AUX	1	f2-126/9	Aspect=Perf|Gender=Fem|Number=Plur|VerbForm=Part|Voice=Act	BMM only	mAra<bmm_v><p1><pl><bmm_e><bmm_e> | mAra<bmm_v><p1><sg><bmm_e><bmm_e> | mAra<bmm_v><p2><sg><bmm_e><bmm_e><bmm_hon>	-
+bhojpuri	मालिके	mAlike	VERB	1	f1-72/10	Case=Acc|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	मिटवला	mitavalA	VERB	2	f2-73/5 f3-71/5	Case=Acc|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	मिल	mila	VERB	1	f2-139/16	Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	mila<bmm_v> | mila<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	मिलल	milala	VERB	2	f2-51/22 f3-49/22	_	BMM only	mila<bmm_v><bmm_ala><bmm_yA_asp> | mila<bmm_v><bmm_yala><bmm_yA_huA> | mila<bmm_v><bmm_yale><bmm_yA> | mila<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | mila<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | mila<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | mila<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	मिली	milI	VERB	1	f1-36/30	Aspect=Perf|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	BMM only	mila<bmm_v><fut><p3><f><sg><bmm_gA><bmm_gA> | mila<bmm_v><fut><p3><m><sg><bmm_gA><bmm_gA>	-
+bhojpuri	मिले	mile	VERB	2	f2-43/17 f3-41/17	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|VerbForm=Part|Voice=Act ; Case=Acc|VerbForm=Inf	neither	-	-
+bhojpuri	रँगाइल	razgAila	VERB	2	f2-12/31 f3-10/31	Case=Nom|Gender=Fem|Number=Sing|Person=3	BMM only	razgA<bmm_v><bmm_ala><bmm_yA_asp> | razgA<bmm_v><bmm_yala><bmm_yA_huA>	-
+bhojpuri	रउए	raue	VERB	1	f2-141/2	Aspect=Perf|Gender=Masc|Number=Plur|VerbForm=Part	neither	-	-
+bhojpuri	रउऱा	raurZA	VERB	1	f1-9/2	Case=Nom|Gender=Fem|Number=Sing|Person=3	neither	-	-
+bhojpuri	रखला	raKalA	VERB	1	f1-95/6	Case=Acc|Gender=Masc|Number=Sing|Person=3	BMM only	raKa<bmm_v><p3><m><sg><bmm_ilA><bmm_wA_hE>	-
+bhojpuri	रखीहें	raKIheM	VERB	1	f1-30/31	Mood=Sub|Number=Plur|Person=3|VerbForm=Fin|Voice=Act	neither	-	-
+bhojpuri	रङा	rafA	VERB	1	f3-69/19	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|VerbForm=Part|Voice=Pass	neither	-	-
+bhojpuri	रजि	raji	VERB	1	f1-39/20	_	BMM only	raja<bmm_v> | raja<bmm_v><fut><p3><f><sg><bmm_gA><bmm_gA> | raja<bmm_v><fut><p3><m><sg><bmm_gA><bmm_gA>	-
+bhojpuri	रसगुल्ला	rasagullA	VERB	1	f1-71/16	Case=Nom|Gender=Fem|Number=Sing|Person=3	neither	-	-
+bhojpuri	रह	raha	AUX	1	f1-91/16	Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	raha<bmm_v> | raha<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	रहत	rahawa	AUX,VERB	2	f2-59/14 f3-58/14	Aspect=Imp|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act ; _	BMM only	raha<bmm_v><bmm_wa1><bmm_wA_huA> | raha<bmm_v><bmm_wa><bmm_rahA>	-
+bhojpuri	रहन	rahana	AUX	2	f2-45/4 f3-43/4	Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin ; _	BMM only	rahala<bmm_v><p3><m><pl><bmm_WA><bmm_WA>	-
+bhojpuri	रहल	rahala	AUX,VERB	25	f1-3/11 f1-16/6 f1-19/13 f1-20/15 f1-34/25 f1-35/30 f1-76/11 f1-83/8 f2-20/13 f2-39/18 f2-75/28 f2-76/22 f2-77/15 f2-94/13 f2-102/8 f2-108/9 f2-147/10 f2-150/14 f3-18/13 f3-37/18 f3-73/28 f3-74/22 f3-75/15 f3-92/13 f3-101/8	Aspect=Perf|Gender=Masc|Number=Sing|VerbForm=Part ; Case=Nom|Gender=Masc|Number=Sing|Person=3 ; Number=Sing|Voice=Act ; _	both	raha<bmm_v><bmm_ala><bmm_yA_asp> | raha<bmm_v><bmm_yala><bmm_yA_huA> | raha<bmm_v><bmm_yale><bmm_yA> | raha<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | raha<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | raha<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | raha<bmm_v><p2><m><sg><bmm_ila><bmm_yA> | rahala<bmm_v><p2><m><pl><bmm_WA><bmm_WA> | rahala<bmm_v><p2><m><sg><bmm_WA><bmm_WA> | rahala<bmm_v><p3><m><sg><bmm_WA><bmm_WA>	रहल<vaux><imp><p2><sg>
+bhojpuri	रहलीं	rahalIM	AUX	2	f2-6/14 f3-4/14	Aspect=Perf|Gender=Fem|Number=Plur|VerbForm=Part|Voice=Act	BMM only	raha<bmm_v><p2><f><pl><bmm_ila><bmm_yA> | raha<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | rahala<bmm_v><p1><m><pl><bmm_WA><bmm_WA> | rahala<bmm_v><p1><m><sg><bmm_WA><bmm_WA>	-
+bhojpuri	रहित	rahiwa	AUX	1	f3-55/26	Aspect=Imp|Gender=Fem|Number=Sing|VerbForm=Part	neither	-	-
+bhojpuri	रही	rahI	AUX,VERB	5	f1-82/18 f1-91/18 f2-28/5 f2-121/15 f2-136/12	Aspect=Perf|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act ; _	BMM only	raha<bmm_v><fut><p3><f><sg><bmm_gA><bmm_gA> | raha<bmm_v><fut><p3><m><sg><bmm_gA><bmm_gA>	-
+bhojpuri	रहीं	rahIM	AUX,VERB	11	f1-101/7 f2-24/13 f2-24/19 f2-40/6 f2-52/7 f2-55/19 f3-22/13 f3-22/19 f3-38/6 f3-50/7 f3-54/19	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Polite=Form|VerbForm=Part ; Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act ; Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin	BMM only	raha<bmm_v><p1><pl><bmm_e><bmm_e> | raha<bmm_v><p1><sg><bmm_e><bmm_e> | raha<bmm_v><p2><sg><bmm_e><bmm_e><bmm_hon>	-
+bhojpuri	रहुवे	rahuve	AUX	3	f1-62/11 f1-71/21 f2-132/10	Case=Nom|Gender=Masc|Number=Sing|Person=3 ; Case=Nom|Number=Sing|Person=3|Polite=Form|PronType=Prs	neither	-	-
+bhojpuri	रहे	rahe	AUX,VERB	36	f1-18/11 f2-18/14 f2-18/26 f2-23/14 f2-25/21 f2-27/3 f2-28/14 f2-29/11 f2-32/8 f2-43/20 f2-46/17 f2-47/10 f2-56/13 f2-59/15 f2-59/34 f2-60/7 f2-93/14 f2-100/39 f2-132/7 f2-148/5 f3-16/14 f3-16/26 f3-21/14 f3-23/21 f3-25/3 f3-26/14 f3-27/11 f3-30/8 f3-41/20 f3-44/17 f3-45/10 f3-55/13 f3-58/15 f3-58/34 f3-59/7 f3-91/14	Aspect=Imp|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act ; Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Polite=Form|VerbForm=Part ; Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin ; _	neither	-	-
+bhojpuri	रहेके	raheke	VERB	1	f2-81/13	_	BMM only	raha<bmm_v><inf><f><pl><bmm_yeke><bmm_nA> | raha<bmm_v><inf><f><sg><bmm_yeke><bmm_nA> | raha<bmm_v><inf><m><pl><bmm_yeke><bmm_nA> | raha<bmm_v><inf><m><sg><bmm_yeke><bmm_nA>	-
+bhojpuri	रहेली	rahelI	VERB	1	f1-62/17	Case=Nom	neither	-	-
+bhojpuri	रहेले	rahele	AUX	2	f1-32/39 f1-53/23	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act ; _	neither	-	-
+bhojpuri	राखल	rAKala	VERB	1	f1-2/48	Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	राखे	rAKe	VERB	1	f1-88/6	Aspect=Perf|Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	neither	-	-
+bhojpuri	रोकिए	rokie	VERB	1	f1-79/11	Aspect=Perf|Number=Plur|VerbForm=Part	neither	-	-
+bhojpuri	ल	la	VERB	3	f2-2/49 f2-6/21 f3-4/21	Case=Nom|Gender=Masc|Number=Sing|Person=3 ; _	neither	-	-
+bhojpuri	लउकत	laukawa	VERB	2	f1-50/12 f2-128/22	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	लगवला	lagavalA	VERB	2	f2-68/3 f3-66/3	Case=Acc|Gender=Masc|Number=Sing|Person=3 ; _	neither	-	-
+bhojpuri	लगाईं	lagAIM	VERB	1	f2-121/7	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act	neither	-	-
+bhojpuri	लगावल	lagAvala	VERB	1	f2-107/12	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	लगीहें	lagIheM	AUX	2	f2-111/7 f2-124/20	Mood=Sub|Number=Sing|Person=3|VerbForm=Fin|Voice=Act ; Number=Sing|Person=2|Polite=Form	neither	-	-
+bhojpuri	लटकावे	latakAve	VERB	1	f1-96/7	Case=Acc|Gender=Fem|Number=Sing|Person=3	neither	-	-
+bhojpuri	लवटल	lavatala	VERB	1	f1-101/9	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	लाँघल	lAzGala	VERB	1	f1-49/10	Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	lAzGa<bmm_v><bmm_ala><bmm_yA_asp> | lAzGa<bmm_v><bmm_yala><bmm_yA_huA> | lAzGa<bmm_v><bmm_yale><bmm_yA> | lAzGa<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | lAzGa<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | lAzGa<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | lAzGa<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	लागल	lAgala	AUX,VERB	11	f1-6/3 f1-77/12 f1-98/12 f2-38/7 f2-91/10 f2-98/12 f2-109/24 f2-144/14 f3-36/7 f3-88/10 f3-97/5	Case=Nom|Gender=Masc|Number=Sing|Person=3 ; Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin ; Voice=Act ; _	neither	-	-
+bhojpuri	लागी	lAgI	AUX,VERB	3	f1-29/4 f2-98/16 f3-97/9	Case=Acc|Gender=Fem|Number=Sing ; Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin|Voice=Act ; _	neither	-	-
+bhojpuri	लागे	lAge	VERB	5	f2-4/17 f2-77/26 f2-98/6 f3-2/17 f3-96/6	Aspect=Perf|Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act ; Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin|Voice=Act ; _	neither	-	-
+bhojpuri	लिख	liKa	VERB	2	f1-60/3 f2-126/8	Voice=Act	BMM only	liKa<bmm_v> | liKa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	लिखल	liKala	VERB	1	f2-109/11	Gender=Masc|Number=Sing|Person=3	BMM only	liKa<bmm_v><bmm_ala><bmm_yA_asp> | liKa<bmm_v><bmm_yala><bmm_yA_huA> | liKa<bmm_v><bmm_yale><bmm_yA> | liKa<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | liKa<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | liKa<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | liKa<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	लिखलीं	liKalIM	VERB	2	f2-85/9 f3-83/9	Aspect=Perf|Gender=Fem|Number=Plur|VerbForm=Part|Voice=Act ; _	BMM only	liKa<bmm_v><p2><f><pl><bmm_ila><bmm_yA> | liKa<bmm_v><p2><m><pl><bmm_ila><bmm_yA>	-
+bhojpuri	लिखले	liKale	VERB	2	f2-9/12 f3-7/12	_	BMM only	liKa<bmm_v><bmm_yale><bmm_yA>	-
+bhojpuri	लिखे	liKe	VERB	4	f2-3/17 f2-20/19 f3-1/17 f3-18/19	Case=Acc|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	लिहल	lihala	VERB	2	f1-17/7 f1-23/14	Case=Nom|Gender=Masc|Number=Sing|Person=3 ; Number=Sing|Voice=Act	BMM only	le<bmm_v><bmm_ala><bmm_yA_asp> | le<bmm_v><bmm_yala><bmm_yA_huA> | le<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | le<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	लिहलसि	lihalasi	AUX	1	f2-117/15	_	neither	-	-
+bhojpuri	लिहली	lihalI	AUX	1	f1-92/21	Aspect=Perf|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	BMM only	le<bmm_v><p1><f><pl><bmm_ila><bmm_yA> | le<bmm_v><p1><f><sg><bmm_ila><bmm_yA> | le<bmm_v><p1><m><pl><bmm_ila><bmm_yA> | le<bmm_v><p1><m><sg><bmm_ila><bmm_yA> | le<bmm_v><p2><f><sg><bmm_ila><bmm_yA>	-
+bhojpuri	लिहलीं	lihalIM	VERB	2	f2-21/29 f3-19/29	Aspect=Perf|Gender=Fem|Number=Plur|VerbForm=Part|Voice=Act	BMM only	le<bmm_v><p2><f><pl><bmm_ila><bmm_yA> | le<bmm_v><p2><m><pl><bmm_ila><bmm_yA>	-
+bhojpuri	लिहले	lihale	VERB	1	f2-151/8	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act	BMM only	le<bmm_v><bmm_yale><bmm_yA>	-
+bhojpuri	लीं	lIM	AUX	1	f1-45/8	_	neither	-	-
+bhojpuri	ले	le	VERB	3	f1-45/7 f2-60/16 f3-59/16	Number=Sing ; _	BMM only	le<bmm_v>	-
+bhojpuri	लेइ	lei	VERB	2	f2-59/31 f3-58/31	Aspect=Imp|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act ; Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	le<bmm_v> | le<bmm_v><fut><p3><f><sg><bmm_gA><bmm_gA> | le<bmm_v><fut><p3><m><sg><bmm_gA><bmm_gA> | le<bmm_v><p3><sg><bmm_e><bmm_e>	-
+bhojpuri	लेला	lelA	AUX	2	f2-68/22 f3-66/22	Case=Nom|Gender=Masc|Number=Sing|Person=3 ; _	BMM only	le<bmm_v><p3><m><sg><bmm_ilA><bmm_wA_hE>	-
+bhojpuri	लेले	lele	VERB	2	f2-55/18 f3-54/18	Aspect=Perf|Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	BMM only	le<bmm_v><bmm_yale><bmm_yA>	-
+bhojpuri	लैस	lEsa	VERB	2	f2-18/25 f3-16/25	Gender=Masc|Number=Plur|Voice=Act	neither	-	-
+bhojpuri	शामिल	SAmila	VERB	2	f2-94/18 f3-92/18	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	स	sa	AUX	1	f2-9/64	_	neither	-	-
+bhojpuri	सकता	sakawA	AUX	5	f2-60/19 f2-60/32 f2-68/13 f3-59/19 f3-102/12	Aspect=Imp|Gender=Masc|Number=Sing|VerbForm=Part ; Case=Acc|Gender=Masc|Number=Sing|Person=3 ; _	neither	-	-
+bhojpuri	सके	sake	AUX	3	f1-79/13 f1-89/16 f1-99/22	Mood=Sub|Number=Sing|Person=3|VerbForm=Fin	neither	-	-
+bhojpuri	सकेनी	sakenI	AUX	1	f1-43/18	Gender=Fem|Number=Sing|VerbForm=Inf	neither	-	-
+bhojpuri	सकेला	sakelA	AUX	9	f1-45/13 f1-74/21 f1-75/7 f2-5/15 f2-9/23 f2-55/7 f3-3/15 f3-7/23 f3-54/7	Aspect=Perf|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act ; Case=Nom|Gender=Masc|Number=Sing|Person=3 ; _	BMM only	saka<bmm_v><p3><m><sg><bmm_ilA><bmm_wA_hE> | sakelA<bmm_v> | sakelA<bmm_v><p2><pl><bmm_e><bmm_e> | sakela<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	सन	sana	AUX	1	f2-28/6	_	BMM only	sana<bmm_v> | sana<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	सहमत	sahamawa	VERB	1	f2-152/8	Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	sahama<bmm_v><bmm_wa1><bmm_wA_huA> | sahama<bmm_v><bmm_wa><bmm_rahA>	-
+bhojpuri	सुनतानी	sunawAnI	VERB	2	f2-91/1 f3-88/1	Aspect=Perf|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act ; Gender=Masc|Number=Plur|Person=3|Voice=Pass	neither	-	-
+bhojpuri	सुनतारे	sunawAre	VERB	2	f2-98/37 f3-99/9	Gender=Masc|Number=Plur|Person=3|Voice=Pass ; _	neither	-	-
+bhojpuri	सुना	sunA	VERB	1	f1-27/24	Case=Acc|Gender=Masc|Number=Sing|Person=3	BMM only	sunA<bmm_v> | sunA<bmm_v><p2><pl><bmm_e><bmm_e> | suna<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	सुनी	sunI	VERB	1	f2-113/17	Gender=Fem|Number=Sing|VerbForm=Inf|Voice=Act	BMM only	suna<bmm_v><fut><p3><f><sg><bmm_gA><bmm_gA> | suna<bmm_v><fut><p3><m><sg><bmm_gA><bmm_gA>	-
+bhojpuri	सोचलीं	socalIM	VERB	2	f2-86/1 f3-84/1	Aspect=Perf|Gender=Fem|Number=Plur|VerbForm=Part|Voice=Act ; _	BMM only	soca<bmm_v><p2><f><pl><bmm_ila><bmm_yA> | soca<bmm_v><p2><m><pl><bmm_ila><bmm_yA>	-
+bhojpuri	सोचे	soce	VERB	1	f1-89/4	Case=Acc|Gender=Masc|Number=Sing	neither	-	-
+bhojpuri	ह	ha	VERB	12	f1-32/19 f1-52/11 f1-75/20 f1-94/13 f2-6/27 f2-8/9 f2-10/19 f2-90/17 f2-152/15 f3-4/27 f3-6/9 f3-8/19	Case=Nom|Gender=Fem|Number=Sing|Person=3 ; Case=Nom|Gender=Masc|Number=Sing|Person=3 ; NumType=Card ; _	BMM only	ha<bmm_v><p3><sg><bmm_hE><bmm_hE>	-
+bhojpuri	हँसुआ	hazsuA	VERB	1	f2-119/9	_	upstream only	-	हँसुआ<vblex><iv><stem>
+bhojpuri	हउवे	hauve	VERB	1	f1-56/24	Case=Nom|Number=Plur|Person=3|PronType=Prs	BMM only	ha<bmm_v><p3><sg><bmm_hE><bmm_hE>	-
+bhojpuri	हटल	hatala	VERB	2	f2-82/10 f3-80/10	_	BMM only	hata<bmm_v><bmm_ala><bmm_yA_asp> | hata<bmm_v><bmm_yala><bmm_yA_huA> | hata<bmm_v><bmm_yale><bmm_yA> | hata<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | hata<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | hata<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | hata<bmm_v><p2><m><sg><bmm_ila><bmm_yA>	-
+bhojpuri	हटे	hate	AUX,VERB	8	f2-70/5 f2-78/6 f2-88/8 f2-90/10 f3-68/5 f3-76/6 f3-86/8 f3-87/12	Aspect=Perf|Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act ; Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Polite=Form|VerbForm=Part|Voice=Act ; Case=Acc|Gender=Masc|Number=Sing|Person=3 ; Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act ; _	neither	-	-
+bhojpuri	हमेशा	hameSA	VERB	1	f2-150/6	Case=Acc|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	हवे	have	VERB	1	f2-149/10	_	BMM only	ha<bmm_v><p3><sg><bmm_hE><bmm_hE>	-
+bhojpuri	हऽ	-	AUX	2	f1-58/6 f3-87/19	Gender=Masc|Number=Plur|Person=3|Voice=Act ; Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	script review	-	-
+bhojpuri	हार्ड	hArda	VERB	1	f1-85/1	Case=Nom|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	हिल	hila	VERB	1	f2-110/12	Case=Nom|Gender=Masc|Number=Sing|Person=3	BMM only	hila<bmm_v> | hila<bmm_v><p2><pl><bmm_e><bmm_e>	-
+bhojpuri	हुए	hue	AUX	2	f2-85/6 f3-83/6	Aspect=Perf|Gender=Masc|Number=Plur|VerbForm=Part ; _	upstream only	-	बानी<vbser><imp><p2><frm><pl>
+bhojpuri	हो	ho	AUX,VERB	35	f1-56/12 f1-61/7 f1-61/16 f1-62/30 f1-76/10 f1-82/7 f1-92/13 f1-99/17 f2-5/14 f2-24/17 f2-27/18 f2-31/11 f2-55/6 f2-60/5 f2-66/6 f2-83/10 f2-86/12 f2-91/20 f2-97/11 f2-102/7 f2-108/8 f2-111/21 f2-133/27 f3-3/14 f3-22/17 f3-25/18 f3-29/11 f3-54/6 f3-59/5 f3-64/6 f3-81/10 f3-84/12 f3-89/9 f3-95/11 f3-101/7	Gender=Masc|Number=Plur|Person=3|Voice=Act ; Gender=Masc|Number=Sing|Person=3|Voice=Act ; Gender=Masc|Number=Sing|Voice=Act ; Number=Sing|Person=3|Voice=Act ; Voice=Act ; _	BMM only	ho<bmm_v>	-
+bhojpuri	होई	hoI	VERB	9	f1-33/24 f1-38/32 f2-16/8 f2-62/4 f2-64/4 f2-87/18 f3-14/8 f3-61/4 f3-85/18	Aspect=Perf|Gender=Fem|Number=Plur|VerbForm=Part ; Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin|Voice=Act	both	ho<bmm_v><fut><p3><m><sg><bmm_gA><bmm_gA>	बानी<vbser><fut><p1><f><sg> | बानी<vbser><fut><p1><m><sg> | बानी<vbser><fut><p2><f><sg> | बानी<vbser><fut><p2><m><sg> | बानी<vbser><fut><p3><f><sg> | बानी<vbser><fut><p3><m><sg>
+bhojpuri	होखत	hoKawa	VERB	2	f1-18/10 f2-140/11	Case=Nom|Gender=Fem|Number=Sing|Person=3 ; _	neither	-	-
+bhojpuri	होखते	hoKawe	VERB	1	f2-110/8	Case=Acc|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	होखला	hoKalA	VERB	1	f1-79/8	Case=Acc|Gender=Masc|Number=Sing|Person=3	neither	-	-
+bhojpuri	होखिहें	hoKiheM	VERB	1	f1-31/21	Mood=Sub|Number=Plur|Person=3|VerbForm=Fin|Voice=Act	neither	-	-
+bhojpuri	होखी	hoKI	AUX,VERB	4	f1-30/7 f1-30/21 f1-31/7 f1-54/8	Aspect=Perf|Gender=Fem|Number=Sing|VerbForm=Part ; Aspect=Perf|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act ; Case=Acc|Gender=Fem|Number=Sing	neither	-	-
+bhojpuri	होखे	hoKe	AUX,VERB	17	f1-29/51 f1-86/11 f1-87/7 f1-102/8 f2-57/6 f2-91/9 f2-92/4 f2-103/24 f2-103/38 f2-105/8 f2-118/9 f2-121/11 f2-123/3 f2-143/15 f3-56/6 f3-88/9 f3-90/4	Aspect=Perf|Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act ; Case=Acc|Gender=Masc|Number=Sing|Person=3 ; Gender=Masc|Number=Sing|Person=3|VerbForm=Inf|Voice=Act	upstream only	-	बानी<vbser><inf><nom><f> | बानी<vbser><inf><nom><m> | बानी<vbser><inf><obl>
+bhojpuri	होखेला	hoKelA	VERB	1	f2-112/18	Aspect=Perf|Gender=Masc|VerbForm=Part	neither	-	-
+bhojpuri	होखेवाला	hoKevAlA	VERB	1	f1-56/18	AdpType=Post|Case=Nom|Gender=Masc|Number=Sing	upstream only	-	बानी<vbser><agnt><f><sg> | बानी<vbser><agnt><m><sg>
+bhojpuri	होखो	hoKo	VERB	1	f1-69/5	Case=Acc|Gender=Masc|Number=Plur|Person=3	neither	-	-
+bhojpuri	होत	howa	VERB	2	f2-93/13 f3-91/13	_	both	ho<bmm_v><bmm_wa1><bmm_wA_huA> | ho<bmm_v><bmm_wa><bmm_rahA>	बानी<vbser><impf><f><pl> | बानी<vbser><impf><f><sg> | बानी<vbser><impf><m><pl> | बानी<vbser><impf><m><sg>
+bhojpuri	होला	holA	VERB	7	f1-67/11 f1-88/8 f2-4/33 f2-104/8 f2-104/20 f2-106/17 f3-2/33	Aspect=Perf|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act ; Aspect=Perf|Gender=Masc|VerbForm=Part	BMM only	ho<bmm_v><p3><m><sg><bmm_ilA><bmm_wA_hE>	-
+bhojpuri	होली	holI	VERB	4	f2-68/29 f2-70/4 f3-66/29 f3-68/4	Aspect=Perf|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act ; Case=Nom	neither	-	-
+bhojpuri	होले	hole	VERB	2	f2-65/5 f3-63/5	Mood=Sub|Number=Sing|Person=3|VerbForm=Fin|Voice=Act	neither	-	-
+magahi	अइहऽ	-	VERB	1	s1775/16	_	script review	-	-
+magahi	अयतथुन	ayawaWuna	VERB	1	s2087/8	Aspect=Imp|Tense=Fut	neither	-	-
+magahi	अयलई	ayalaI	VERB	1	s1801/3	Aspect=Perf	neither	-	-
+magahi	अयलक	ayalaka	VERB	1	s1658/9	Aspect=Perf|Tense=Past	neither	-	-
+magahi	अयलन	ayalana	AUX,VERB	15	s1594/19 s1606/10 s1776/24 s1789/2 s1809/10 s1810/4 s1854/22 s1857/4 s1871/8 s1922/12 s1979/4 s2005/5 s2016/4 s2026/4 s2028/11	Aspect=Imp|Tense=Past ; Aspect=Perf ; Aspect=Perf|Tense=Past	neither	-	-
+magahi	अयलनऽ	-	AUX	1	s1822/4	Aspect=Perf	script review	-	-
+magahi	अयलऽ	-	VERB	1	s1815/7	Aspect=Perf	script review	-	-
+magahi	अयवे	ayave	VERB	1	s1697/3	Aspect=Perf	neither	-	-
+magahi	अवतन	avawana	VERB	1	s1846/31	Aspect=Imp|Tense=Fut	neither	-	-
+magahi	आ	A	VERB	12	s1631/15 s1639/21 s1669/11 s1679/13 s1750/7 s1781/12 s1938/5 s1978/4 s1990/8 s2013/9 s2015/24 s2104/8	Aspect=Imp ; Aspect=Perf ; Aspect=Perf|Tense=Past ; Aspect=Perf|Tense=Pres ; _	both	A<bmm_v> | A<bmm_v><p2><pl><bmm_e><bmm_e>	ā<v><pres><inf>
+magahi	आउँ	Auz	VERB	1	s2063/8	Aspect=Imp	neither	-	-
+magahi	आके	Ake	VERB	3	s1687/12 s1798/6 s2133/17	_	both	A<bmm_v><bmm_kara><bmm_kara>	ā<v><tv><hab><obl>
+magahi	आन	Ana	VERB	14	s1600/12 s1604/14 s1610/3 s1640/19 s1657/8 s1706/9 s1712/4 s1734/3 s1805/5 s1812/7 s1832/3 s2001/2 s2012/5 s2020/11	Aspect=Imp ; Aspect=Imp|Tense=Fut ; Aspect=Imp|Tense=Past ; Aspect=Perf ; _	neither	-	-
+magahi	आनके	Anake	VERB	1	s1607/18	Aspect=Imp|Tense=Past	neither	-	-
+magahi	आबइत	Abaiwa	VERB	1	s2069/18	Aspect=Prog	upstream only	-	āba<v><pres><s_p1><o_p3><hi>
+magahi	आयब	Ayaba	AUX,VERB	2	s1963/18 s2058/8	Aspect=Imp|Tense=Fut ; Tense=Fut	neither	-	-
+magahi	आयल	Ayala	AUX,VERB	18	s1665/7 s1684/2 s1684/23 s1695/5 s1751/12 s1829/18 s1854/9 s1925/12 s1947/13 s1960/6 s1976/10 s1979/14 s2009/5 s2014/4 s2033/3 s2059/2 s2077/9 s2088/3	Aspect=Perf ; Aspect=Perf|Tense=Past ; _	BMM only	A<bmm_v><bmm_ala><bmm_yA_asp> | A<bmm_v><bmm_yala><bmm_yA_huA>	-
+magahi	आयलतऽ	-	VERB	1	s2109/5	Aspect=Perf	script review	-	-
+magahi	आव	Ava	AUX,VERB	3	s1716/14 s1749/15 s2057/18	_	BMM only	A<bmm_v>	-
+magahi	आवइत	Avaiwa	AUX,VERB	3	s1681/10 s1794/2 s1934/16	Aspect=Prog ; Aspect=Prog|Tense=Pres	neither	-	-
+magahi	आवत	Avawa	VERB	1	s1838/7	_	neither	-	-
+magahi	आवऽ	-	AUX,VERB	4	s1836/6 s1841/13 s1932/10 s1974/5	Aspect=Hab ; Aspect=Imp|Tense=Fut ; _	script review	-	-
+magahi	आवे	Ave	VERB	2	s1690/3 s1728/5	_	neither	-	-
+magahi	उगिल	ugila	VERB	1	s1898/16	_	BMM only	ugila<bmm_v> | ugila<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	उठ	uTa	VERB	2	s1594/17 s1656/3	Aspect=Imp|Tense=Pres ; _	both	uTa<bmm_v> | uTa<bmm_v><p2><pl><bmm_e><bmm_e>	uṭh<v><pres><inf> | uṭh<v><pres><s_p2>
+magahi	उठइत	uTaiwa	VERB	1	s2030/2	_	upstream only	-	uṭh<v><impf>
+magahi	उठल	uTala	VERB	6	s1641/3 s1781/17 s2064/3 s2083/4 s2095/2 s2099/2	Aspect=Perf ; Aspect=Perf|Tense=Past ; Case=Nom	both	uTa<bmm_v><bmm_ala><bmm_yA_asp> | uTa<bmm_v><bmm_ba><bmm_nA> | uTa<bmm_v><bmm_yala><bmm_yA_huA> | uTa<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | uTa<bmm_v><p3><m><sg><bmm_ila><bmm_yA>	uṭh<v><past><inf> | uṭh<v><past><s_p2> | uṭh<v><perf>
+magahi	उठलन	uTalana	VERB	1	s1603/5	Aspect=Imp|Tense=Past	upstream only	-	uṭh<v><past><s_p3>
+magahi	उठवे	uTave	VERB	1	s2050/7	Aspect=Perf	neither	-	-
+magahi	उठऽ	-	VERB	3	s2054/1 s2094/1 s2098/9	Aspect=Imp ; _	script review	-	-
+magahi	उठा	uTA	VERB	1	s2004/4	_	both	uTA<bmm_v> | uTA<bmm_v><p2><pl><bmm_e><bmm_e> | uTa<bmm_v><p2><pl><bmm_e><bmm_e>	uṭh<v><hab> | uṭh<v><pres><s_p2> | uṭhā<v><pres><inf>
+magahi	उठाऊँ	uTAUz	VERB	1	s1792/5	_	neither	-	-
+magahi	उठाके	uTAke	VERB	2	s1666/13 s1737/13	_	both	uTA<bmm_v><bmm_kara><bmm_kara>	uṭhā<v><tv><hab><obl>
+magahi	उठावथ	uTAvaWa	VERB	2	s2050/5 s2091/5	Aspect=Perf	neither	-	-
+magahi	उठावे	uTAve	VERB	1	s2066/10	Aspect=Imp	upstream only	-	uṭhāwe<v><pres><inf>
+magahi	उठूँ	uTUz	VERB	1	s2063/2	Aspect=Imp	neither	-	-
+magahi	उठे	uTe	VERB	1	s2091/9	Aspect=Perf	upstream only	-	uṭh<v><hab><obl> | uṭh<v><pres><inf>
+magahi	उड़	udZa	VERB	1	s1919/2	_	BMM only	udZa<bmm_v> | udZa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	उड़इत	udZaiwa	VERB	5	s1920/1 s1920/3 s1922/5 s1922/7 s1944/10	_	neither	-	-
+magahi	उड़के	udZake	VERB	1	s1918/17	_	BMM only	udZa<bmm_v><bmm_kara><bmm_kara>	-
+magahi	उड़ल	udZala	VERB	3	s1624/9 s1668/9 s1990/2	Aspect=Perf ; Aspect=Perf|Tense=Past ; Aspect=Prog	BMM only	udZa<bmm_v><bmm_ala><bmm_yA_asp> | udZa<bmm_v><bmm_ba><bmm_nA> | udZa<bmm_v><bmm_yala><bmm_yA_huA> | udZa<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | udZa<bmm_v><p3><m><sg><bmm_ila><bmm_yA> | udZala<bmm_v> | udZala<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	उड़वौलक	udZavOlaka	VERB	1	s1834/9	Aspect=Perf	neither	-	-
+magahi	उड़ा	udZA	VERB	1	s1628/8	Aspect=Perf	BMM only	udZA<bmm_v> | udZA<bmm_v><p2><pl><bmm_e><bmm_e> | udZa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	उतर	uwara	VERB	3	s1985/15 s1993/17 s2082/8	Aspect=Imp ; _	BMM only	uwara<bmm_v> | uwara<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	उतारइत	uwAraiwa	VERB	1	s2136/8	Aspect=Prog	neither	-	-
+magahi	ऊड़	UdZa	VERB	1	s1604/32	Aspect=Perf|Tense=Past	neither	-	-
+magahi	ओढ़	oDZa	VERB	3	s2049/10 s2059/5 s2097/10	Aspect=Imp ; _	BMM only	oDZa<bmm_v> | oDZa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	ओरा	orA	VERB	1	s1672/4	_	neither	-	-
+magahi	कट	kata	VERB	1	s1833/11	_	BMM only	kata<bmm_v> | kata<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	कयलक	kayalaka	VERB	2	s1792/11 s2101/6	Aspect=Perf ; Aspect=Perf|Tense=Past	upstream only	-	kay<v><past><tv><inf> | kay<v><past><tv><s_p2> | kay<v><perf><tv>
+magahi	कयलन	kayalana	VERB	6	s1707/4 s1723/18 s1762/7 s1766/11 s2086/5 s2130/3	Aspect=Perf ; Aspect=Perf|Tense=Past	upstream only	-	kay<v><past><s_p3>
+magahi	कर	kara	VERB	13	s1592b/3 s1613/9 s1783/17 s1924/10 s1944/22 s1948/9 s1955/19 s1981/15 s1982/15 s2022/11 s2105/17 s2113/15 s2121/7	Aspect=Imp ; Aspect=Imp|Tense=Past ; Aspect=Perf ; _	both	kara<bmm_v>	kar<v><pres><inf> | kar<v><pres><s_p2>
+magahi	करइत	karaiwa	VERB	9	s1619/5 s1686/4 s1686/22 s1740/5 s1797/11 s1800/9 s1835/9 s1837/14 s1894/7	Aspect=Imp ; Aspect=Prog ; Aspect=Prog|Tense=Pres	upstream only	-	kar<v><impf>
+magahi	करके	karake	VERB	6	s1640/11 s1691/15 s1737/6 s1778/9 s2027/14 s2135/16	Aspect=Perf ; _	both	kara<bmm_v><bmm_kara><bmm_kara>	kar<v><tv><hab><obl> | karke<v><pres><inf>
+magahi	करथ	karaWa	VERB	2	s1825/6 s1830/6	Aspect=Hab ; Aspect=Hab|Tense=Past	upstream only	-	kar<v><pres><s_p3>
+magahi	करब	karaba	AUX,VERB	10	s1644/7 s1644/16 s1649/8 s1649/16 s1680/16 s1757/10 s1757/17 s1769/14 s1881/11 s2119/26	Aspect=Imp|Tense=Fut	both	kara<bmm_v><fut><p1><m><sg><bmm_gA><bmm_gA>	kar<v><fut><inf> | kar<v><fut><s_p2> | karba<v><pres><inf>
+magahi	करबउ	karabau	VERB	1	s1717/6	Aspect=Imp|Tense=Fut	both	kara<bmm_v><bmm_ba><bmm_nA><bmm_emph1> | kara<bmm_v><fut><bmm_gA><bmm_gA><bmm_emph1>	kar<v><fut><inf><o_p2><low>
+magahi	करवऽ	-	VERB	1	s1850/6	Aspect=Imp|Tense=Fut	script review	-	-
+magahi	करवा	karavA	VERB	1	s1906/17	_	BMM only	karavA<bmm_v> | karavA<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	करवें	karaveM	VERB	1	s1697/4	Aspect=Imp|Tense=Fut	neither	-	-
+magahi	करऽ	-	VERB	3	s1606/18 s1845/13 s2062/11	Aspect=Hab ; Aspect=Imp ; Aspect=Imp|Tense=Pres	script review	-	-
+magahi	करा	karA	VERB	7	s1722/6 s1892/6 s1951/21 s1957/28 s1958/8 s1963/21 s2119/17	Aspect=Imp ; _	both	karA<bmm_v> | karA<bmm_v><p2><pl><bmm_e><bmm_e>	kar<v><hab> | kar<v><pres><s_p2> | karā<v><pres><inf>
+magahi	कराके	karAke	VERB	2	s1658/3 s1871/3	Aspect=Imp|Tense=Pres ; _	both	karA<bmm_v><bmm_kara><bmm_kara>	karā<v><tv><hab><obl>
+magahi	करावे	karAve	VERB	1	s1701/8	Case=Dat	neither	-	-
+magahi	करिहँऽ	-	AUX,VERB	2	s1599/9 s2027/28	Aspect=Imp|Tense=Fut ; _	script review	-	-
+magahi	करूँ	karUz	VERB	1	s1666/29	_	neither	-	-
+magahi	करे	kare	AUX,VERB	7	s1684/7 s1766/6 s1886/16 s1968/13 s2032/22 s2050/9 s2122/11	Aspect=Perf ; Case=Dat ; _	upstream only	-	kar<v><hab><obl> | kar<v><pres><inf>
+magahi	करेला	karelA	VERB	1	s1793/5	Case=Dat	neither	-	-
+magahi	करौलक	karOlaka	VERB	1	s1958/20	Aspect=Perf	neither	-	-
+magahi	कह	kaha	VERB	6	s1819/5 s1851/3 s1852/11 s2021/20 s2061/5 s2133/18	Aspect=Perf ; _	both	kaha<bmm_v> | kaha<bmm_v><p2><pl><bmm_e><bmm_e>	kaH<v><pres><inf> | kaH<v><pres><s_p2>
+magahi	कहइत	kahaiwa	VERB	5	s1752/6 s1807/11 s2008/29 s2044/11 s2062/6	Aspect=Prog ; Aspect=Prog|Tense=Pres ; _	upstream only	-	kaH<v><impf>
+magahi	कहकई	kahakaI	VERB	3	s1879/2 s1934/2 s2078/9	Aspect=Perf ; Aspect=Perf|Tense=Past	neither	-	-
+magahi	कहके	kahake	VERB	7	s1642/11 s1646/22 s1702/2 s1753/19 s1755/19 s1795/2 s2005/18	Aspect=Imp ; Aspect=Imp|Tense=Past ; Aspect=Perf ; Aspect=Perf|Tense=Past ; _	both	kaha<bmm_v><bmm_kara><bmm_kara>	kaH<v><tv><hab><obl>
+magahi	कहतथुन	kahawaWuna	VERB	2	s1848/7 s1850/10	Aspect=Imp|Tense=Fut	upstream only	-	kaH<v><pis><s_p3><o_p2><low>
+magahi	कहथुन	kahaWuna	VERB	1	s1717/3	_	upstream only	-	kaH<v><pres><s_p3><o_p2><low>
+magahi	कहब	kahaba	VERB	1	s2058/10	Aspect=Imp|Tense=Fut	upstream only	-	kaH<v><fut><inf> | kaH<v><fut><s_p2> | kaHba<v><pres><inf>
+magahi	कहल	kahala	VERB	1	s1839/2	Aspect=Perf	both	kaha<bmm_v><bmm_ala><bmm_yA_asp> | kaha<bmm_v><bmm_ba><bmm_nA> | kaha<bmm_v><bmm_yala><bmm_yA_huA> | kaha<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | kaha<bmm_v><p3><m><sg><bmm_ila><bmm_yA>	kaH<v><past><inf> | kaH<v><past><s_p2> | kaH<v><perf>
+magahi	कहलक	kahalaka	VERB	52	s1623/2 s1637/9 s1644/2 s1665/14 s1681/15 s1686/11 s1688/4 s1691/2 s1696/4 s1713/3 s1714/4 s1716/7 s1719/6 s1721/9 s1731/21 s1752/3 s1757/3 s1798/11 s1805/9 s1806/6 s1807/3 s1835/4 s1845/5 s1874/2 s1876/4 s1888/8 s1889/15 s1900/2 s1915/4 s1922/15 s1927/6 s1972/12 s1983/4 s2010/2 s2013/3 s2014/10 s2015/14 s2027/22 s2045/2 s2047/4 s2051/3 s2058/2 s2060/2 s2062/2 s2087/4 s2092/4 s2097/2 s2107/2 s2114/4 s2115/5 s2119/10 s2135/19	Aspect=Perf ; Aspect=Perf|Tense=Past	upstream only	-	kaH<v><past><tv><inf> | kaH<v><past><tv><s_p2> | kaH<v><perf><tv>
+magahi	कहलकै	kahalakE	VERB	1	s2056/2	Aspect=Perf	both	kaha<bmm_v><p3><m><pl><bmm_ila><bmm_yA> | kaha<bmm_v><p3><m><sg><bmm_ila><bmm_yA>	kaH<v><past><tv><inf><o_p3><low>
+magahi	कहलन	kahalana	VERB	52	s1594/24 s1595/5 s1596/6 s1606/12 s1625/6 s1647/4 s1663/12 s1666/23 s1667/4 s1698/23 s1769/8 s1775/3 s1780/13 s1784/16 s1787/4 s1811/5 s1817/2 s1820/2 s1837/4 s1843/4 s1846/8 s1861/5 s1862/3 s1863/3 s1864/3 s1875/2 s1881/1 s1891/2 s1893/2 s1905/8 s1908/7 s1912/14 s1930/11 s1932/7 s1939/2 s1951/10 s1958/12 s1960/11 s1962/13 s1963/10 s1979/9 s2003/2 s2018/2 s2026/10 s2053/3 s2057/7 s2093/2 s2096/7 s2129/10 s2133/8 s2137/4 s2139/4	Aspect=Imp ; Aspect=Imp|Tense=Past ; Aspect=Perf ; Aspect=Perf|Tense=Past	upstream only	-	kaH<v><past><s_p3>
+magahi	कहला	kahalA	VERB	1	s1906/8	_	both	kahalA<bmm_v> | kahalA<bmm_v><p2><pl><bmm_e><bmm_e>	kaH<v><past><s_p2> | kaH<v><perf><obl>
+magahi	कहिहऽ	-	VERB	1	s1849/4	Aspect=Imp|Tense=Fut	script review	-	-
+magahi	कहे	kahe	VERB	4	s1755/26 s1789/13 s1859/4 s1987/5	Aspect=Prog ; _	upstream only	-	kaH<v><hab><obl> | kaH<v><pres><inf>
+magahi	काट	kAta	VERB	7	s1616/11 s1663/22 s1847/6 s1934/12 s1956/3 s2080/12 s2109/9	Aspect=Imp ; Aspect=Perf ; Aspect=Perf|Tense=Pres ; _	BMM only	kAta<bmm_v> | kAta<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	काटब	kAtaba	VERB	1	s1888/16	_	neither	-	-
+magahi	काटल	kAtala	VERB	1	s2072/15	Aspect=Perf	BMM only	kAta<bmm_v><bmm_ala><bmm_yA_asp> | kAta<bmm_v><bmm_ba><bmm_nA> | kAta<bmm_v><bmm_yala><bmm_yA_huA> | kAta<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | kAta<bmm_v><p3><m><sg><bmm_ila><bmm_yA>	-
+magahi	काटलक	kAtalaka	VERB	1	s1832/6	Aspect=Perf	neither	-	-
+magahi	काटे	kAte	VERB	3	s1664/5 s1666/17 s1860/1	Aspect=Imp ; _	neither	-	-
+magahi	कुलेल	kulela	VERB	1	s1680/15	_	neither	-	-
+magahi	के	ke	AUX,VERB	65	s1594/18 s1607/6 s1622/7 s1628/9 s1639/12 s1640/20 s1694/9 s1700/5 s1723/16 s1724/3 s1736/3 s1741/4 s1742/3 s1745/4 s1749/4 s1779/3 s1783/3 s1783/14 s1793/3 s1795/8 s1795/12 s1799/10 s1802/8 s1805/6 s1807/6 s1812/8 s1812/11 s1826/8 s1896/5 s1910/4 s1912/22 s1931/6 s1933/6 s1934/13 s1935/11 s1936/8 s1938/6 s1941/3 s1942/9 s1951/22 s1955/15 s1956/4 s1963/17 s1970/20 s1976/18 s1980/2 s1996/11 s1997/9 s2009/3 s2011/6 s2015/6 s2020/12 s2021/12 s2029/10 s2040/6 s2044/5 s2045/8 s2049/16 s2058/7 s2059/6 s2063/11 s2071/3 s2078/4 s2090/4 s2097/11	_	neither	-	-
+magahi	कैल	kEla	VERB	2	s1654/11 s1969/9	_	both	kara<bmm_v><bmm_ba><bmm_nA>	kai<v><past><inf> | kai<v><past><s_p2>
+magahi	कैलक	kElaka	VERB	1	s1980/8	Aspect=Perf	upstream only	-	kai<v><past><tv><inf> | kai<v><past><tv><s_p2>
+magahi	कैलन	kElana	VERB	7	s1592b/10 s1604/7 s1607/10 s1631/10 s1633/9 s1639/14 s1913/10	Aspect=Imp|Tense=Past ; Aspect=Perf ; Aspect=Perf|Tense=Past	upstream only	-	kai<v><past><s_p3>
+magahi	कैले	kEle	VERB	1	s2077/8	_	upstream only	-	kai<v><past><inf> | kaile<v><pres><inf>
+magahi	खइती	KaiwI	VERB	1	s1979/20	_	neither	-	-
+magahi	खटवास	KatavAsa	VERB	1	s2118/9	_	neither	-	-
+magahi	खड़ा	KadZA	VERB	1	s1904/7	_	upstream only	-	khaṛ<v><hab> | khaṛ<v><pres><s_p2> | khaṛā<v><pres><inf>
+magahi	खतवऽ	-	VERB	1	s1799/20	Aspect=Imp|Tense=Fut	script review	-	-
+magahi	खयलक	Kayalaka	VERB	1	s1715/4	Aspect=Perf	neither	-	-
+magahi	खयलन	Kayalana	VERB	1	s2020/14	Aspect=Perf	neither	-	-
+magahi	खयवो	Kayavo	VERB	1	s1980/4	_	neither	-	-
+magahi	खरीद	KarIxa	VERB	1	s1933/5	_	BMM only	KarIxa<bmm_v> | KarIxa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	खा	KA	AUX,VERB	17	s1673/9 s1674/11 s1675/13 s1677/7 s1678/5 s1680/9 s1681/27 s1687/14 s1709/11 s1709/13 s1714/12 s1724/6 s1785/8 s1826/7 s2015/10 s2054/3 s2099/9	Aspect=Imp ; Aspect=Imp|Tense=Pres ; Aspect=Perf ; Aspect=Perf|Tense=Past ; _	both	KA<bmm_v> | KA<bmm_v><p2><pl><bmm_e><bmm_e>	khā<v><pres><inf>
+magahi	खाइत	KAiwa	VERB	3	s1797/19 s1798/18 s1799/11	Aspect=Prog ; Aspect=Prog|Tense=Pres	both	KA<bmm_v><bmm_wa1><bmm_wA_huA> | KA<bmm_v><bmm_wai1><bmm_wA_huA><bmm_rdp>	khā<v><pres><s_p1><o_p3><hi>
+magahi	खाइये	KAiye	VERB	1	s1682/4	Aspect=Perf|Tense=Past	BMM only	KA<bmm_v><bmm_wa><bmm_rahA><bmm_emph> | KA<bmm_v><bmm_yale><bmm_yA><bmm_emph>	-
+magahi	खाके	KAke	VERB	1	s1684/22	_	both	KA<bmm_v><bmm_kara><bmm_kara>	khā<v><tv><hab><obl>
+magahi	खाड़ा	KAdZA	VERB	1	s1896/6	_	upstream only	-	khāṛā<v>
+magahi	खाय	KAya	VERB	16	s1670/13 s1678/14 s1684/17 s1684/26 s1687/8 s1705/9 s1721/16 s1782/8 s1783/2 s1795/13 s1818/5 s1821/4 s1824/6 s1855/3 s1912/6 s2100/10	Aspect=Imp ; Aspect=Imp|Tense=Pres ; Aspect=Perf ; Aspect=Prog ; Case=Dat ; _	upstream only	-	khā<v><imp><inf> | khā<v><imp><s_p2> | khā<v><pres><s_p1>
+magahi	खायब	KAyaba	VERB	2	s2051/18 s2092/19	Aspect=Imp|Tense=Fut	neither	-	-
+magahi	खिसिअथुन	KisiaWuna	VERB	1	s1752/11	Aspect=Imp|Tense=Fut	neither	-	-
+magahi	खिसिअयलन	Kisiayalana	VERB	2	s1592a/4 s1749/6	Aspect=Imp|Tense=Past ; Aspect=Perf|Tense=Past	neither	-	-
+magahi	खुल	Kula	VERB	1	s2027/37	_	both	Kula<bmm_v> | Kula<bmm_v><p2><pl><bmm_e><bmm_e>	khu<v><past><inf> | khu<v><past><s_p2>
+magahi	खुला	KulA	VERB	1	s1755/10	Aspect=Perf	both	Kula<bmm_v><p2><pl><bmm_e><bmm_e>	khu<v><past><s_p2> | khu<v><perf><obl>
+magahi	खेले	Kele	VERB	4	s1615/12 s2033/13 s2035/4 s2036/9	Aspect=Imp ; _	upstream only	-	khe<v><past><inf> | khele<v><pres><inf>
+magahi	खोज	Koja	VERB	1	s1880/6	Case=Dat	BMM only	Koja<bmm_v> | Koja<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	खोजइत	Kojaiwa	VERB	4	s1652/1 s1652/3 s1759/7 s1759/9	Aspect=Hab|Tense=Pres ; _	neither	-	-
+magahi	खोजलक	Kojalaka	VERB	1	s1695/13	_	neither	-	-
+magahi	खोजे	Koje	VERB	4	s1650/13 s1758/5 s1902/10 s1943/14	Case=Dat ; _	neither	-	-
+magahi	खोल	Kola	VERB	7	s1694/8 s1731/28 s1732/5 s1782/13 s1877/12 s1974/2 s1976/17	_	BMM only	Kola<bmm_v> | Kola<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	खोलब	Kolaba	VERB	2	s1592b/23 s1595/19	Aspect=Imp|Tense=Fut	neither	-	-
+magahi	खोललन	Kolalana	VERB	1	s1597/6	Aspect=Imp|Tense=Past	neither	-	-
+magahi	खोले	Kole	VERB	1	s1594/22	Aspect=Imp|Case=Dat|Tense=Past	neither	-	-
+magahi	गयलन	gayalana	VERB	1	s1886/12	Aspect=Perf	neither	-	-
+magahi	गाँथ	gAzWa	VERB	2	s2042/3 s2113/9	_	neither	-	-
+magahi	गिर	gira	VERB	1	s1869/6	_	BMM only	gira<bmm_v> | gira<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	गिरइत	giraiwa	VERB	1	s2073/5	Aspect=Prog	neither	-	-
+magahi	गिरल	girala	AUX	1	s1679/14	Aspect=Perf|Tense=Past	BMM only	gira<bmm_v><bmm_ala><bmm_yA_asp> | gira<bmm_v><bmm_ba><bmm_nA> | gira<bmm_v><bmm_yala><bmm_yA_huA> | gira<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | gira<bmm_v><p3><m><sg><bmm_ila><bmm_yA>	-
+magahi	गिरा	girA	VERB	1	s1620/6	Aspect=Perf	BMM only	girA<bmm_v> | girA<bmm_v><p2><pl><bmm_e><bmm_e> | gira<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	गीरल	gIrala	VERB	1	s1990/9	Aspect=Perf	neither	-	-
+magahi	गेल	gela	AUX,VERB	78	s1594/14 s1604/33 s1607/22 s1613/11 s1618/9 s1619/15 s1630/7 s1631/16 s1631/22 s1632/8 s1633/16 s1638/9 s1639/22 s1647/8 s1653/12 s1654/12 s1655/10 s1661/9 s1666/10 s1670/5 s1673/10 s1675/14 s1677/8 s1684/18 s1694/5 s1701/22 s1706/12 s1709/16 s1710/7 s1738/11 s1739/7 s1741/6 s1747/5 s1750/8 s1755/31 s1756/11 s1765/5 s1770/12 s1772/6 s1773/9 s1781/13 s1783/6 s1789/22 s1790/8 s1823/7 s1829/6 s1833/12 s1834/16 s1838/4 s1855/10 s1858/6 s1869/7 s1887/14 s1889/13 s1899/13 s1926/3 s1929/6 s1935/15 s1937/15 s1941/8 s1953/4 s1954/16 s1959/4 s1966/10 s1969/10 s1969/19 s1970/27 s1972/7 s1999/12 s2064/12 s2072/6 s2076/8 s2079/4 s2082/4 s2104/9 s2109/18 s2135/5 s2141/8	Aspect=Imp|Tense=Past ; Aspect=Perf ; Aspect=Perf|Tense=Past ; Aspect=Perf|Tense=Pres ; _	both	jA<bmm_v><p1><m><pl><bmm_ila1><bmm_yA1> | jA<bmm_v><p1><m><sg><bmm_ila1><bmm_yA1>	ge<v><past><inf> | ge<v><past><s_p2>
+magahi	गेलई	gelaI	AUX,VERB	7	s1656/4 s1656/20 s1690/7 s1723/9 s1878/13 s1901/6 s1912/10	Aspect=Perf ; Aspect=Perf|Tense=Past ; Aspect=Perf|Tense=Pres	neither	-	-
+magahi	गेलक	gelaka	AUX	1	s2125/19	Aspect=Perf	upstream only	-	ge<v><past><tv><inf> | ge<v><past><tv><s_p2>
+magahi	गेलथुन	gelaWuna	VERB	1	s1687/9	Aspect=Perf|Tense=Past	upstream only	-	ge<v><past><s_p3><o_p2><low>
+magahi	गेलन	gelana	AUX,VERB	33	s1608/8 s1610/9 s1628/11 s1652/17 s1748/4 s1760/6 s1769/6 s1808/12 s1810/9 s1871/14 s1877/18 s1882/10 s1904/9 s1910/12 s1911/15 s1918/19 s1920/15 s1966/18 s1968/15 s1976/5 s1986/5 s1986/13 s1993/4 s1993/18 s1994/5 s1995/10 s1996/14 s2006/8 s2008/14 s2012/8 s2024/13 s2026/8 s2029/13	Aspect=Imp|Tense=Past ; Aspect=Perf ; Aspect=Perf|Tense=Past	upstream only	-	ge<v><past><s_p3>
+magahi	गेला	gelA	AUX	1	s1756/3	Aspect=Perf	upstream only	-	ge<v><past><s_p2> | ge<v><perf><obl>
+magahi	गेली	gelI	AUX	1	s1940/18	Aspect=Perf	both	jA<bmm_v><p1><f><pl><bmm_ila1><bmm_yA1> | jA<bmm_v><p1><f><sg><bmm_ila1><bmm_yA1> | jA<bmm_v><p1><m><pl><bmm_ila1><bmm_yA1> | jA<bmm_v><p1><m><sg><bmm_ila1><bmm_yA1>	ge<v><past><s_p1>
+magahi	गेले	gele	AUX,VERB	3	s1710/30 s2047/9 s2116/3	Aspect=Perf ; _	upstream only	-	ge<v><past><inf> | gele<v><pres><inf>
+magahi	गेलेन	gelena	VERB	1	s1877/10	Aspect=Perf	neither	-	-
+magahi	गेल्थुन	gelWuna	VERB	1	s1682/5	Aspect=Perf|Tense=Past	neither	-	-
+magahi	घट	Gata	VERB	1	s1945/3	_	BMM only	Gata<bmm_v> | Gata<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	घिचयबे	Gicayabe	VERB	1	s1886/14	_	neither	-	-
+magahi	घींचे	GIMce	VERB	1	s1886/10	_	neither	-	-
+magahi	घुमे-फिरे	-	VERB	1	s1710/6	_	script review	-	-
+magahi	घुरइत	Guraiwa	VERB	1	s1809/13	_	upstream only	-	ghur<v><impf>
+magahi	घुरके	Gurake	VERB	1	s1982/6	_	both	Gura<bmm_v><bmm_kara><bmm_kara>	ghur<v><tv><hab><obl>
+magahi	घुसके	Gusake	VERB	1	s1731/24	_	BMM only	Gusa<bmm_v><bmm_kara><bmm_kara>	-
+magahi	घुसल	Gusala	VERB	3	s1732/10 s1970/15 s1978/5	Aspect=Perf	BMM only	Gusa<bmm_v><bmm_ala><bmm_yA_asp> | Gusa<bmm_v><bmm_ba><bmm_nA> | Gusa<bmm_v><bmm_yala><bmm_yA_huA> | Gusa<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | Gusa<bmm_v><p3><m><sg><bmm_ila><bmm_yA>	-
+magahi	घुसलक	Gusalaka	VERB	1	s1732/2	Aspect=Perf|Tense=Past	neither	-	-
+magahi	घुसुक	Gusuka	VERB	1	s1701/16	Case=Acc	neither	-	-
+magahi	घुसे	Guse	VERB	1	s1730/9	_	neither	-	-
+magahi	घूम-फिर	-	VERB	1	s1730/3	_	script review	-	-
+magahi	घोके	Goke	VERB	1	s2063/7	Aspect=Imp	neither	-	-
+magahi	चढ़	caDZa	VERB	6	s1666/9 s1970/19 s1983/13 s1986/12 s1993/3 s2076/7	Tense=Past ; _	both	caDZa<bmm_v> | caDZa<bmm_v><p2><pl><bmm_e><bmm_e>	caṛh<v><pres><inf> | caṛh<v><pres><s_p2>
+magahi	चढ़के	caDZake	VERB	6	s1695/23 s1928/3 s1965/13 s1977/5 s1981/5 s1991/5	_	both	caDZa<bmm_v><bmm_kara><bmm_kara>	caṛh<v><tv><hab><obl>
+magahi	चढ़जयतन	caDZajayawana	VERB	1	s1985/7	Aspect=Imp|Tense=Fut	neither	-	-
+magahi	चपोत	capowa	VERB	1	s1612/4	Aspect=Imp|Tense=Past	neither	-	-
+magahi	चर-चुर	-	VERB	1	s1698/31	_	script review	-	-
+magahi	चल	cala	AUX,VERB	21	s1651/3 s1656/19 s1665/6 s1702/9 s1724/10 s1751/11 s1775/15 s1776/13 s1798/27 s1822/3 s1825/10 s1855/9 s1880/8 s1910/11 s1922/11 s1928/5 s1947/12 s1968/14 s2034/10 s2082/3 s2132/3	Aspect=Imp ; Aspect=Imp|Person=3 ; Aspect=Perf ; _	both	cala<bmm_v> | cala<bmm_v><p2><pl><bmm_e><bmm_e>	ca<v><past><inf> | ca<v><past><s_p2> | cal<v><pres><inf> | cal<v><pres><s_p2>
+magahi	चलइत	calaiwa	VERB	1	s1800/3	Aspect=Imp	upstream only	-	cal<v><impf> | calai<v><pis><inf> | calai<v><pis><s_p2> | calai<v><pp> | calai<v><pres><inf><o_p3><hi>
+magahi	चलके	calake	VERB	1	s1779/14	_	both	cala<bmm_v><bmm_kara><bmm_kara>	cal<v><tv><hab><obl>
+magahi	चलत	calawa	VERB	1	s2131/7	Aspect=Imp|Tense=Fut	both	cala<bmm_v><bmm_wa1><bmm_wA_huA> | cala<bmm_v><bmm_wa><bmm_rahA>	ca<v><past><inf><o_p3><hi> | ca<v><past><s_p2><o_p3><hi> | cal<v><pis><inf> | cal<v><pis><s_p2> | cal<v><pp> | cal<v><pres><inf><o_p3><hi> | cal<v><pres><s_p2><o_p3><hi>
+magahi	चलब	calaba	AUX,VERB	4	s1736/5 s1940/5 s1975/6 s1985/22	Aspect=Imp|Tense=Fut	upstream only	-	cal<v><fut><inf> | cal<v><fut><s_p2> | calba<v><pres><inf>
+magahi	चलबऽ	-	VERB	1	s1939/8	Aspect=Imp|Tense=Fut	script review	-	-
+magahi	चलल	calala	AUX,VERB	7	s1664/6 s1694/15 s1715/10 s1737/15 s1767/10 s1938/11 s2068/7	Aspect=Perf ; Aspect=Perf|Tense=Past ; Aspect=Perf|Tense=Pres ; _	both	cala<bmm_v><bmm_ala><bmm_yA_asp> | cala<bmm_v><bmm_ba><bmm_nA> | cala<bmm_v><bmm_yala><bmm_yA_huA> | cala<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | cala<bmm_v><p3><m><sg><bmm_ila><bmm_yA>	cal<v><past><inf> | cal<v><past><s_p2> | cal<v><perf>
+magahi	चललन	calalana	AUX,VERB	7	s1666/18 s1676/5 s1902/12 s1919/3 s1965/14 s1977/7 s1993/22	Aspect=Perf ; Aspect=Perf|Tense=Past ; Aspect=Perf|Tense=Pres	upstream only	-	cal<v><past><s_p3>
+magahi	चलऽ	-	AUX	1	s1916/6	_	script review	-	-
+magahi	चलावे	calAve	VERB	1	s1658/16	Aspect=Imp|Tense=Pres	neither	-	-
+magahi	चलूँ	calUz	AUX	1	s1735/7	_	neither	-	-
+magahi	चले	cale	VERB	4	s1812/10 s1937/17 s1941/15 s2141/4	Case=Acc ; _	upstream only	-	ca<v><past><inf> | cal<v><hab><obl> | cal<v><pres><inf> | cale<v><pres><inf>
+magahi	चाही	cAhI	AUX	1	s1625/16	Aspect=Imp|Tense=Pres	upstream only	-	cāH<v><pres><s_p1>
+magahi	चाहीं	cAhIM	VERB	1	s2045/9	_	both	cAha<bmm_v><p1><pl><bmm_e><bmm_e> | cAha<bmm_v><p1><sg><bmm_e><bmm_e> | cAha<bmm_v><p2><sg><bmm_e><bmm_e><bmm_hon>	cāH<v><pres><s_p1><o_p2><hi>
+magahi	चिरववलक	ciravavalaka	VERB	1	s1898/8	_	neither	-	-
+magahi	चिल्लाइत	cillAiwa	VERB	1	s1755/20	Aspect=Prog|Tense=Pres	BMM only	cillA<bmm_v><bmm_wa1><bmm_wA_huA> | cillA<bmm_v><bmm_wai1><bmm_wA_huA><bmm_rdp>	-
+magahi	चिल्लाय	cillAya	VERB	2	s1642/12 s2005/19	Aspect=Imp|Tense=Past ; _	neither	-	-
+magahi	चिल्लावे	cillAve	VERB	1	s1753/23	Aspect=Prog|Tense=Pres	neither	-	-
+magahi	चीर	cIra	VERB	2	s1795/9 s1799/7	_	BMM only	cIra<bmm_v> | cIra<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	चुगली	cugalI	VERB	1	s2039/9	Case=Acc|Person=3	BMM only	cuga<bmm_v><bmm_yale><bmm_yA> | cuga<bmm_v><p1><f><pl><bmm_ila><bmm_yA> | cuga<bmm_v><p1><f><sg><bmm_ila><bmm_yA> | cuga<bmm_v><p1><m><pl><bmm_ila><bmm_yA> | cuga<bmm_v><p1><m><sg><bmm_ila><bmm_yA> | cuga<bmm_v><p2><f><pl><bmm_ila><bmm_yA> | cuga<bmm_v><p2><f><sg><bmm_ila><bmm_yA> | cuga<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | cuga<bmm_v><p2><m><sg><bmm_ila><bmm_yA> | cuga<bmm_v><p3><m><pl><bmm_ila><bmm_yA>	-
+magahi	चुट्टी	cuttI	VERB	1	s1859/9	Case=Acc|Number=Plur|Person=3	neither	-	-
+magahi	चुपचाप	cupacApa	VERB	1	s2029/11	_	neither	-	-
+magahi	चेता	cewA	VERB	1	s1609/4	Aspect=Perf|Tense=Past	BMM only	cewA<bmm_v> | cewA<bmm_v><p2><pl><bmm_e><bmm_e> | cewa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	छिड़	CidZa	VERB	1	s2125/18	_	BMM only	CidZa<bmm_v> | CidZa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	छुपके	Cupake	VERB	1	s1808/10	_	BMM only	Cupa<bmm_v><bmm_kara><bmm_kara>	-
+magahi	छोड़	CodZa	VERB	9	s1669/16 s1698/20 s1700/8 s1776/23 s1787/11 s1932/4 s1933/8 s2128/8 s2130/15	Aspect=Imp ; Aspect=Perf ; _	both	CodZa<bmm_v> | CodZa<bmm_v><p2><pl><bmm_e><bmm_e>	choṛ<v><pres><inf> | choṛ<v><pres><s_p2>
+magahi	छोड़इत	CodZaiwa	VERB	1	s1780/2	Aspect=Prog	upstream only	-	choṛ<v><impf>
+magahi	छोड़के	CodZake	VERB	1	s1694/4	Aspect=Perf	both	CodZa<bmm_v><bmm_kara><bmm_kara>	choṛ<v><tv><hab><obl>
+magahi	छोड़ऽ	-	VERB	1	s2138/1	Aspect=Imp	script review	-	-
+magahi	जइती	jaiwI	VERB	1	s1774/14	_	neither	-	-
+magahi	जइहँऽ	-	AUX,VERB	3	s1602/6 s1896/8 s1985/16	Aspect=Imp|Tense=Fut	script review	-	-
+magahi	जगा	jagA	VERB	1	s1736/2	Aspect=Perf	both	jagA<bmm_v> | jagA<bmm_v><p2><pl><bmm_e><bmm_e> | jaga<bmm_v><p2><pl><bmm_e><bmm_e>	ja<v><fut><s_p2> | jagā<v>
+magahi	जतबऽ	-	AUX	1	s1681/28	Tense=Fut	script review	-	-
+magahi	जतवऽ	-	AUX	3	s1798/28 s1900/12 s2027/38	Aspect=Imp|Tense=Fut ; Tense=Fut	script review	-	-
+magahi	जथुन	jaWuna	AUX	1	s1687/15	Aspect=Imp|Tense=Fut	upstream only	-	ja<v><pres><s_p3><o_p2><low>
+magahi	जनते	janawe	VERB	1	s2134/5	Aspect=Prog	upstream only	-	jan<v><pis><inf>
+magahi	जनमउली	janamaulI	VERB	1	s1664/13	Aspect=Perf	neither	-	-
+magahi	जयते	jayawe	VERB	1	s1991/10	_	neither	-	-
+magahi	जयतो	jayawo	AUX,VERB	3	s1634/7 s2034/11 s2067/6	Aspect=Hab|Tense=Fut ; Aspect=Imp|Tense=Fut ; _	neither	-	-
+magahi	जयबें	jayabeM	VERB	1	s1714/13	Aspect=Imp|Tense=Fut	neither	-	-
+magahi	जयवे	jayave	VERB	1	s1696/11	Aspect=Imp|Tense=Fut	neither	-	-
+magahi	जयवें	jayaveM	AUX	2	s1908/18 s1908/25	Aspect=Imp|Tense=Fut	neither	-	-
+magahi	जा	jA	AUX,VERB	19	s1599/3 s1603/10 s1663/15 s1681/19 s1693/9 s1723/15 s1742/2 s1775/12 s1779/2 s1784/22 s1807/5 s1820/5 s1842/2 s1876/6 s1896/4 s1912/21 s2017/9 s2023/5 s2063/10	Aspect=Imp|Tense=Fut ; Aspect=Imp|Tense=Past ; _	both	jA<bmm_v> | jA<bmm_v><p2><pl><bmm_e><bmm_e>	jā<v><pres><inf>
+magahi	जाइत	jAiwa	AUX,VERB	24	s1624/10 s1695/28 s1725/1 s1725/3 s1738/1 s1738/3 s1738/22 s1784/1 s1784/3 s1882/1 s1882/3 s1903/1 s1903/3 s1930/20 s1966/3 s1966/5 s1983/28 s1987/16 s2008/30 s2071/9 s2072/1 s2072/3 s2074/5 s2105/6	Aspect=Imp ; Aspect=Prog ; Aspect=Prog|Tense=Pres ; _	both	jA<bmm_v><bmm_wa1><bmm_wA_huA> | jA<bmm_v><bmm_wai1><bmm_wA_huA><bmm_rdp>	jā<v><pres><s_p1><o_p3><hi>
+magahi	जाऊँ	jAUz	AUX,VERB	3	s1674/12 s1680/10 s2026/13	Aspect=Imp|Tense=Fut ; Aspect=Perf ; _	neither	-	-
+magahi	जाके	jAke	VERB	19	s1604/3 s1656/8 s1675/12 s1762/1 s1768/4 s1780/6 s1808/4 s1814/1 s1823/13 s1904/1 s1911/2 s1946/17 s1974/1 s1981/11 s1996/2 s1997/3 s2037/8 s2042/10 s2057/8	Aspect=Imp|Tense=Past ; Aspect=Perf ; _	both	jA<bmm_v><bmm_kara><bmm_kara>	jā<v><tv><hab><obl>
+magahi	जाथ	jAWa	AUX	1	s1825/11	Aspect=Hab	upstream only	-	jā<v><pres><s_p3>
+magahi	जान	jAna	VERB	1	s1953/3	_	both	jAna<bmm_v> | jAna<bmm_v><p2><pl><bmm_e><bmm_e>	jān<v><pres><inf> | jān<v><pres><s_p2>
+magahi	जानबो	jAnabo	VERB	1	s1634/10	Aspect=Imp|Tense=Fut	both	jAna<bmm_v><bmm_wa><bmm_rahA><bmm_emph1> | jAna<bmm_v><fut><bmm_gA><bmm_gA><bmm_emph1> | jAna<bmm_v><fut><p1><f><pl><bmm_gA><bmm_gA> | jAna<bmm_v><fut><p1><f><sg><bmm_gA><bmm_gA> | jAna<bmm_v><fut><p1><m><pl><bmm_gA><bmm_gA> | jAna<bmm_v><fut><p1><m><sg><bmm_gA><bmm_gA>	jān<v><fut><inf><o_p2><hi> | jān<v><fut><s_p3> | jānbo<v><pres><inf>
+magahi	जाने	jAne	VERB	3	s1952/3 s2047/8 s2116/2	Case=Acc ; _	upstream only	-	jān<v><hab><obl> | jān<v><pres><inf>
+magahi	जाय	jAya	AUX,VERB	12	s1616/3 s1651/4 s1661/15 s1674/17 s1728/7 s1783/13 s1786/6 s1856/6 s1951/25 s2045/7 s2080/6 s2103/2	Aspect=Hab|Tense=Pres ; Aspect=Imp ; Aspect=Imp|Tense=Fut ; Aspect=Perf ; _	upstream only	-	jā<v><imp><inf> | jā<v><imp><s_p2> | jā<v><pres><s_p1>
+magahi	जायत	jAyawa	AUX,VERB	7	s1651/10 s1769/21 s1791/3 s1896/13 s1945/4 s2027/33 s2130/10	Aspect=Imp|Tense=Fut ; Tense=Fut	both	jA<bmm_v><bmm_wa1><bmm_wA_huA>	jā<v><imp><inf><o_p3><hi> | jā<v><imp><s_p2><o_p3><hi> | jā<v><pres><s_p1><o_p3><hi>
+magahi	जायब	jAyaba	AUX,VERB	8	s1615/13 s1616/14 s1932/14 s1963/24 s1983/14 s2013/10 s2015/25 s2132/4	Aspect=Imp|Tense=Fut ; Tense=Fut	neither	-	-
+magahi	जाहे	jAhe	AUX	1	s1785/9	Aspect=Hab|Tense=Pres	upstream only	-	jāHe<v><pres><inf>
+magahi	जी	jI	VERB	2	s2079/3 s2083/3	_	BMM only	jI<bmm_v>	-
+magahi	जीतलक	jIwalaka	VERB	1	s2037/6	Aspect=Perf	neither	-	-
+magahi	जुट	juta	VERB	1	s1652/16	Aspect=Perf	both	juta<bmm_v> | juta<bmm_v><p2><pl><bmm_e><bmm_e>	juṭ<v><pres><inf> | juṭ<v><pres><s_p2>
+magahi	जुल	jula	VERB	1	s2032/13	_	neither	-	-
+magahi	जो	jo	VERB	2	s1696/6 s1696/8	_	upstream only	-	jo<v><pres><inf>
+magahi	झडुआवे	JaduAve	VERB	1	s1779/4	Aspect=Prog	neither	-	-
+magahi	टुटल	tutala	VERB	1	s1753/8	Aspect=Perf|Tense=Past	neither	-	-
+magahi	टूट	tUta	VERB	3	s1631/21 s1738/10 s1896/12	Aspect=Imp ; _	BMM only	tUta<bmm_v> | tUta<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	टूटल	tUtala	VERB	4	s1629/8 s1646/6 s1744/7 s1905/6	Aspect=Perf ; Aspect=Perf|Tense=Past	BMM only	tUta<bmm_v><bmm_ala><bmm_yA_asp> | tUta<bmm_v><bmm_ba><bmm_nA> | tUta<bmm_v><bmm_yala><bmm_yA_huA> | tUta<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | tUta<bmm_v><p3><m><sg><bmm_ila><bmm_yA>	-
+magahi	ठगलक	Tagalaka	VERB	1	s1994/11	Aspect=Perf	neither	-	-
+magahi	ठगी	TagI	VERB	1	s1968/12	_	neither	-	-
+magahi	ठहर	Tahara	VERB	2	s1966/17 s1989/4	_	BMM only	Tahara<bmm_v> | Tahara<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	डर	dara	VERB	1	s2026/7	_	both	dara<bmm_v> | dara<bmm_v><p2><pl><bmm_e><bmm_e>	ḍar<v><pres><inf> | ḍar<v><pres><s_p2>
+magahi	डाल	dAla	VERB	1	s1908/13	_	BMM only	dAla<bmm_v> | dAla<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	डाललन	dAlalana	VERB	1	s1886/7	Aspect=Perf	neither	-	-
+magahi	डोल	dola	VERB	2	s1594/13 s2027/26	Aspect=Perf|Tense=Past ; _	BMM only	dola<bmm_v> | dola<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	तउला	waulA	VERB	1	s1931/5	_	neither	-	-
+magahi	तान	wAna	VERB	3	s2049/15 s2090/3 s2118/7	Aspect=Imp ; Aspect=Perf ; _	BMM only	wAna<bmm_v> | wAna<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	तेयागे	weyAge	VERB	1	s1778/4	Case=Dat|Person=3	neither	-	-
+magahi	तो	wo	AUX	1	s1963/19	_	neither	-	-
+magahi	तोड़	wodZa	VERB	1	s2077/15	Aspect=Imp	BMM only	wodZa<bmm_v> | wodZa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	तोड़लक	wodZalaka	VERB	2	s2082/14 s2082/21	Aspect=Perf	neither	-	-
+magahi	थमले	Wamale	VERB	1	s1988/4	_	neither	-	-
+magahi	थरथराय	WaraWarAya	VERB	1	s2025/3	_	neither	-	-
+magahi	दंऽ	-	AUX	1	s2110/16	Aspect=Imp	script review	-	-
+magahi	दउगल	xaugala	VERB	1	s2100/12	Aspect=Perf	neither	-	-
+magahi	दउगलन	xaugalana	VERB	1	s1981/6	Aspect=Perf	neither	-	-
+magahi	दउड़ल	xaudZala	VERB	1	s1695/38	Aspect=Perf	both	xaudZa<bmm_v><bmm_ala><bmm_yA_asp> | xaudZa<bmm_v><bmm_ba><bmm_nA> | xaudZa<bmm_v><bmm_yala><bmm_yA_huA> | xaudZa<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | xaudZa<bmm_v><p3><m><sg><bmm_ila><bmm_yA>	dauṛ<v><past><inf> | dauṛ<v><past><s_p2> | dauṛ<v><perf>
+magahi	दऽ	-	AUX	5	s1888/12 s1892/7 s2003/8 s2078/21 s2078/30	_	script review	-	-
+magahi	दान	xAna	VERB	1	s2119/24	Aspect=Imp	neither	-	-
+magahi	दीहँ	xIhaz	AUX	1	s2133/19	Aspect=Perf	neither	-	-
+magahi	दीहऽ	-	VERB	1	s1700/9	Aspect=Perf|Tense=Fut	script review	-	-
+magahi	दीहीं	xIhIM	AUX	3	s1787/12 s1906/18 s2107/7	Aspect=Imp ; Aspect=Perf ; _	neither	-	-
+magahi	दीहें	xIheM	VERB	1	s1731/29	Aspect=Imp|Tense=Fut	neither	-	-
+magahi	दुट	xuta	VERB	1	s1633/15	Aspect=Perf	neither	-	-
+magahi	दुटल	xutala	VERB	1	s1605/5	Aspect=Perf|Tense=Past	neither	-	-
+magahi	दूटल	xUtala	VERB	1	s1743/4	Aspect=Perf|Tense=Past	neither	-	-
+magahi	दे	xe	VERB	23	s1617/5 s1663/23 s1684/10 s1719/14 s1772/15 s1865/14 s1900/15 s1944/29 s1956/7 s1964/3 s2003/7 s2004/6 s2011/9 s2015/5 s2019/6 s2021/14 s2037/12 s2041/6 s2065/5 s2103/5 s2108/4 s2110/15 s2112/5	Aspect=Imp ; Aspect=Perf ; Aspect=Perf|Tense=Pres ; _	both	xe<bmm_v>	de<v><pres><inf>
+magahi	देइत	xeiwa	VERB	1	s1640/29	Aspect=Prog	both	xe<bmm_v><bmm_wa1><bmm_wA_huA> | xe<bmm_v><bmm_wai1><bmm_wA_huA><bmm_rdp>	de<v><pres><s_p1><o_p3><hi>
+magahi	देख	xeKa	VERB	15	s1632/4 s1645/1 s1666/21 s1667/10 s1700/4 s1710/13 s1745/3 s1779/15 s1827/6 s1840/8 s1935/10 s2029/9 s2039/2 s2105/12 s2137/2	Aspect=Imp ; Aspect=Imp|Tense=Pres ; Aspect=Perf ; Aspect=Perf|Tense=Past ; _	both	xeKa<bmm_v> | xeKa<bmm_v><p2><pl><bmm_e><bmm_e>	dekh<v><pres><inf> | dekh<v><pres><s_p2>
+magahi	देखआव	xeKaAva	VERB	1	s2129/12	Aspect=Imp	neither	-	-
+magahi	देखइत	xeKaiwa	VERB	14	s1635/8 s1643/3 s1648/4 s1733/1 s1761/1 s1809/1 s1814/4 s1882/12 s1887/18 s1937/4 s1937/8 s2072/8 s2100/2 s2100/8	Aspect=Imp ; Aspect=Perf|Tense=Pres ; Aspect=Prog ; Aspect=Prog|Tense=Pres	upstream only	-	dekh<v><impf>
+magahi	देखके	xeKake	VERB	5	s1625/4 s1630/3 s1647/3 s1676/3 s1767/6	Aspect=Imp ; Aspect=Perf ; Aspect=Perf|Tense=Past ; _	both	xeKa<bmm_v><bmm_kara><bmm_kara>	dekh<v><tv><hab><obl>
+magahi	देखत	xeKawa	VERB	1	s1609/15	Aspect=Imp|Tense=Fut	both	xeKa<bmm_v><bmm_wa1><bmm_wA_huA> | xeKa<bmm_v><bmm_wa><bmm_rahA>	dekh<v><pis><inf> | dekh<v><pis><s_p2> | dekh<v><pp> | dekh<v><pres><inf><o_p3><hi> | dekh<v><pres><s_p2><o_p3><hi>
+magahi	देखलई	xeKalaI	VERB	1	s1623/4	Aspect=Perf|Tense=Past	neither	-	-
+magahi	देखलक	xeKalaka	AUX,VERB	13	s1629/10 s1631/24 s1641/8 s1646/11 s1695/10 s1695/24 s1738/13 s1841/7 s1878/3 s1980/15 s1982/7 s1999/19 s2084/3	Aspect=Imp|Tense=Past ; Aspect=Perf ; Aspect=Perf|Tense=Past	upstream only	-	dekh<v><past><tv><inf> | dekh<v><past><tv><s_p2> | dekh<v><perf><tv>
+magahi	देखलन	xeKalana	VERB	6	s1626/16 s1730/5 s1743/6 s1833/6 s2005/9 s2029/7	Aspect=Perf ; Aspect=Perf|Tense=Past	upstream only	-	dekh<v><past><s_p3>
+magahi	देखली	xeKalI	VERB	1	s1805/20	Aspect=Perf	both	xeKa<bmm_v><bmm_yale><bmm_yA> | xeKa<bmm_v><p1><f><pl><bmm_ila><bmm_yA> | xeKa<bmm_v><p1><f><sg><bmm_ila><bmm_yA> | xeKa<bmm_v><p1><m><pl><bmm_ila><bmm_yA> | xeKa<bmm_v><p1><m><sg><bmm_ila><bmm_yA> | xeKa<bmm_v><p2><f><pl><bmm_ila><bmm_yA> | xeKa<bmm_v><p2><f><sg><bmm_ila><bmm_yA> | xeKa<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | xeKa<bmm_v><p2><m><sg><bmm_ila><bmm_yA> | xeKa<bmm_v><p3><m><pl><bmm_ila><bmm_yA>	dekh<v><past><s_p1>
+magahi	देखहुन	xeKahuna	VERB	1	s1807/7	_	neither	-	-
+magahi	देखऽ	-	VERB	3	s1693/1 s1799/1 s1987/8	_	script review	-	-
+magahi	देखा	xeKA	VERB	1	s1734/10	Aspect=Perf	both	xeKA<bmm_v> | xeKA<bmm_v><p2><pl><bmm_e><bmm_e> | xeKa<bmm_v><p2><pl><bmm_e><bmm_e>	dekh<v><hab> | dekh<v><pres><s_p2> | dekhā<v><pres><inf>
+magahi	देखाई	xeKAI	VERB	2	s1695/17 s1703/6	Aspect=Imp ; _	upstream only	-	dekhā<v><pres><s_p1>
+magahi	देखे	xeKe	VERB	3	s1768/13 s1989/8 s2076/12	Aspect=Imp ; Aspect=Prog ; _	upstream only	-	dekh<v><hab><obl> | dekh<v><pres><inf> | dekhe<v><pres><inf>
+magahi	देत	xewa	AUX,VERB	3	s2053/13 s2093/18 s2128/9	Aspect=Imp|Tense=Fut ; Tense=Fut	both	xe<bmm_v><bmm_wa1><bmm_wA_huA> | xe<bmm_v><bmm_wa><bmm_rahA>	de<v><pis><inf> | de<v><pis><s_p2> | de<v><pp> | de<v><pres><inf><o_p3><hi>
+magahi	देतवऽ	-	AUX	1	s1924/11	Aspect=Perf	script review	-	-
+magahi	देतिअइन	xewiaina	VERB	1	s1722/7	Aspect=Hab|Tense=Pres	upstream only	-	de<v><pis><s_p1><o_p3><hi>
+magahi	देतुअऽ	-	AUX	1	s2055/3	Aspect=Imp|Tense=Fut	script review	-	-
+magahi	देथ	xeWa	AUX,VERB	2	s1818/11 s1826/17	Aspect=Hab ; Aspect=Hab|Tense=Pres	upstream only	-	de<v><pres><s_p3>
+magahi	देथुन	xeWuna	AUX	2	s1851/4 s1852/12	Aspect=Imp|Tense=Fut	upstream only	-	de<v><pres><s_p3><o_p2><low>
+magahi	देब	xeba	AUX	3	s1944/30 s2096/25 s2108/5	Aspect=Imp|Tense=Fut ; Tense=Fut	upstream only	-	de<v><fut><inf> | de<v><fut><s_p2> | deba<v><pres><inf>
+magahi	देबऊ	xebaU	AUX	1	s1960/29	Aspect=Imp|Tense=Fut	neither	-	-
+magahi	देबव	xebava	AUX	1	s1821/12	Aspect=Imp|Tense=Fut	neither	-	-
+magahi	देबो	xebo	VERB	1	s2089/6	Tense=Fut	both	xe<bmm_v><bmm_wa><bmm_rahA><bmm_emph1>	de<v><fut><inf><o_p2><hi> | de<v><fut><s_p3> | debo<v><pres><inf>
+magahi	देय	xeya	AUX	1	s1824/14	Aspect=Perf	upstream only	-	de<v><imp><inf> | de<v><imp><s_p2> | de<v><pres><s_p1>
+magahi	देल	xela	VERB	3	s1613/10 s1618/8 s1969/18	Aspect=Imp|Tense=Past ; Aspect=Perf ; _	both	xe<bmm_v><bmm_ala><bmm_yA_asp> | xe<bmm_v><bmm_ba><bmm_nA> | xe<bmm_v><bmm_yala><bmm_yA_huA> | xe<bmm_v><p1><m><pl><bmm_ila><bmm_yA>	de<v><past><inf> | de<v><past><s_p2>
+magahi	देलक	xelaka	AUX,VERB	42	s1615/8 s1672/5 s1684/11 s1732/6 s1734/11 s1742/11 s1751/9 s1793/6 s1793/10 s1869/3 s1871/28 s1898/17 s1899/6 s1900/16 s1925/8 s1925/20 s1936/11 s1949/12 s1955/20 s1961/7 s2011/10 s2019/7 s2021/15 s2022/12 s2025/16 s2027/10 s2027/20 s2036/6 s2037/13 s2053/7 s2066/7 s2066/14 s2077/18 s2080/13 s2082/27 s2087/19 s2093/8 s2100/17 s2103/6 s2105/18 s2109/10 s2111/12	Aspect=Imp|Tense=Past ; Aspect=Perf ; Aspect=Perf|Tense=Past	upstream only	-	de<v><past><tv><inf> | de<v><past><tv><s_p2>
+magahi	देलकई	xelakaI	VERB	1	s1601/7	Aspect=Perf|Tense=Past	neither	-	-
+magahi	देलकथिन	xelakaWina	VERB	1	s1609/5	Aspect=Perf|Tense=Past	upstream only	-	de<v><past><tv><inf><o_p3><hi> | de<v><past><tv><s_p2><o_p3><hi> | de<v><past><tv><s_p3><o_p3><hi>
+magahi	देलका	xelakA	VERB	1	s1612/9	Aspect=Imp|Tense=Past	upstream only	-	de<v><past><tv><s_p2>
+magahi	देलन	xelana	AUX,VERB	40	s1617/6 s1620/7 s1628/29 s1640/24 s1669/17 s1698/21 s1702/10 s1707/9 s1719/15 s1724/11 s1726/11 s1763/6 s1776/14 s1782/14 s1783/18 s1865/15 s1872/10 s1880/9 s1889/6 s1908/5 s1909/7 s1911/9 s1928/6 s1931/8 s1932/5 s1933/9 s1942/13 s1948/10 s1956/8 s1962/7 s1964/4 s1997/13 s2004/7 s2030/10 s2031/13 s2041/7 s2065/6 s2112/6 s2121/8 s2121/13	Aspect=Imp|Number=Sing|Person=3 ; Aspect=Perf ; Aspect=Perf|Tense=Past ; Case=Acc|Tense=Past ; _	upstream only	-	de<v><past><s_p3>
+magahi	देली	xelI	VERB	1	s1922/23	Aspect=Perf	both	xe<bmm_v><p1><m><sg><bmm_ila><bmm_yA>	de<v><past><s_p1>
+magahi	देले	xele	AUX,VERB	2	s1879/9 s2002/9	Aspect=Perf	both	xe<bmm_v><p1><f><pl><bmm_ila><bmm_yA> | xe<bmm_v><p1><f><sg><bmm_ila><bmm_yA> | xe<bmm_v><p2><f><pl><bmm_ila><bmm_yA> | xe<bmm_v><p2><f><sg><bmm_ila><bmm_yA> | xe<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | xe<bmm_v><p2><m><sg><bmm_ila><bmm_yA> | xe<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | xe<bmm_v><p3><m><pl><bmm_ila><bmm_yA> | xe<bmm_v><p3><m><sg><bmm_ila><bmm_yA>	de<v><past><inf> | dele<v><pres><inf>
+magahi	देव	xeva	AUX,VERB	2	s1888/24 s1944/23	Aspect=Imp|Tense=Fut ; _	both	xe<bmm_v>	dew<v><pres><inf> | dew<v><pres><s_p2>
+magahi	देवउ	xevau	AUX	1	s2057/26	Tense=Fut	upstream only	-	dew<v><pres><inf><o_p2><low>
+magahi	देवऽ	-	VERB	2	s1616/4 s2092/14	Aspect=Imp|Tense=Fut ; Tense=Fut	script review	-	-
+magahi	देवे	xeve	AUX,VERB	5	s1622/12 s1829/13 s2011/16 s2119/18 s2130/16	Aspect=Imp ; Aspect=Imp|Tense=Fut ; Tense=Past ; _	upstream only	-	dew<v><hab><obl> | dew<v><pres><inf>
+magahi	धयले	Xayale	VERB	1	s1887/9	_	BMM only	XA<bmm_v><bmm_yale><bmm_yA>	-
+magahi	धोआ	XoA	VERB	1	s1607/5	Aspect=Imp|Tense=Past	both	Xoa<bmm_v><p2><pl><bmm_e><bmm_e>	dho<v><hab> | dho<v><pres><s_p2> | dhoā<v><pres><inf>
+magahi	धोके	Xoke	VERB	1	s2064/8	Aspect=Imp	both	Xo<bmm_v><bmm_kara><bmm_kara>	dho<v><tv><hab><obl>
+magahi	धोयलक	Xoyalaka	VERB	1	s2099/7	Aspect=Perf	neither	-	-
+magahi	धोलक	Xolaka	VERB	1	s2095/7	Aspect=Perf	upstream only	-	dho<v><past><tv><inf> | dho<v><past><tv><s_p2>
+magahi	धोवऽ	-	VERB	1	s2094/5	Aspect=Imp	script review	-	-
+magahi	नसले	nasale	VERB	1	s1829/24	Aspect=Perf	neither	-	-
+magahi	निकल	nikala	VERB	3	s1686/9 s1925/11 s2109/17	_	both	nikala<bmm_v> | nikala<bmm_v><p2><pl><bmm_e><bmm_e>	ni<v><tv><perf>
+magahi	निकलत	nikalawa	VERB	1	s1609/19	Aspect=Imp|Tense=Fut	BMM only	nikala<bmm_v><bmm_wa1><bmm_wA_huA> | nikala<bmm_v><bmm_wa><bmm_rahA>	-
+magahi	निकलन	nikalana	VERB	1	s1650/14	Aspect=Perf|Tense=Past	neither	-	-
+magahi	निकललन	nikalalana	VERB	1	s1943/17	Aspect=Perf	neither	-	-
+magahi	निकाल	nikAla	VERB	7	s1888/11 s1889/5 s1908/20 s1911/8 s1942/8 s1997/8 s2036/2	_	both	nikA<bmm_v><bmm_ba><bmm_nA> | nikAla<bmm_v> | nikAla<bmm_v><p2><pl><bmm_e><bmm_e>	nikā<v><past><inf> | nikā<v><past><s_p2>
+magahi	निकाले	nikAle	VERB	1	s1920/12	Case=Dat	upstream only	-	nikā<v><past><inf> | nikāle<v><pres><inf>
+magahi	निगल	nigala	VERB	2	s1602/5 s1608/7	Aspect=Imp|Tense=Fut ; Aspect=Imp|Tense=Past	BMM only	nigala<bmm_v> | nigala<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	निगलबऽ	-	VERB	1	s1606/23	Aspect=Imp|Tense=Fut	script review	-	-
+magahi	निहारलन	nihAralana	VERB	1	s1669/8	Aspect=Perf|Tense=Past	neither	-	-
+magahi	नेहा	nehA	VERB	1	s1607/3	Aspect=Imp|Tense=Past	neither	-	-
+magahi	पकड़	pakadZa	VERB	6	s1602/2 s1608/5 s1842/8 s1944/13 s1946/20 s1991/6	Aspect=Imp|Tense=Fut ; Aspect=Imp|Tense=Past ; _	both	pakadZa<bmm_v> | pakadZa<bmm_v><p2><pl><bmm_e><bmm_e>	pakaṛ<v><pres><inf> | pakaṛ<v><pres><s_p2>
+magahi	पकड़लन	pakadZalana	VERB	1	s1604/29	Aspect=Imp|Tense=Past	upstream only	-	pakaṛ<v><past><s_p3>
+magahi	पकड़ले	pakadZale	VERB	1	s1887/28	_	upstream only	-	pakaṛ<v><past><inf> | pakaṛle<v><pres><inf>
+magahi	पकड़ा	pakadZA	VERB	1	s1695/40	Aspect=Perf	both	pakadZA<bmm_v> | pakadZA<bmm_v><p2><pl><bmm_e><bmm_e> | pakadZa<bmm_v><p2><pl><bmm_e><bmm_e>	pakaṛ<v><hab> | pakaṛ<v><pres><s_p2> | pakaṛā<v><pres><inf>
+magahi	पकड़े	pakadZe	VERB	1	s1695/36	Case=Dat	upstream only	-	pakaṛ<v><hab><obl> | pakaṛ<v><pres><inf>
+magahi	पका	pakA	VERB	1	s1793/2	_	BMM only	pakA<bmm_v> | pakA<bmm_v><p2><pl><bmm_e><bmm_e> | paka<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	पगला	pagalA	VERB	1	s1647/7	Case=Acc|Person=3	BMM only	pagalA<bmm_v> | pagalA<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	पड़	padZa	VERB	3	s1657/10 s1712/9 s2001/9	Aspect=Perf|Tense=Past ; _	both	padZa<bmm_v> | padZa<bmm_v><p2><pl><bmm_e><bmm_e>	paṛa<v><pres><inf>
+magahi	पड़ल	padZala	AUX,VERB	3	s1703/7 s1774/8 s1778/11	Aspect=Perf|Tense=Past ; Aspect=Prog	both	padZa<bmm_v><bmm_ala><bmm_yA_asp> | padZa<bmm_v><bmm_ba><bmm_nA> | padZa<bmm_v><bmm_yala><bmm_yA_huA> | padZa<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | padZa<bmm_v><p3><m><sg><bmm_ila><bmm_yA>	paṛa<v><past><inf> | paṛa<v><past><s_p2>
+magahi	पढ़	paDZa	VERB	1	s1681/6	Aspect=Perf|Tense=Past	both	paDZa<bmm_v> | paDZa<bmm_v><p2><pl><bmm_e><bmm_e>	paṛh<v><pres><inf> | paṛh<v><pres><s_p2>
+magahi	पढ़के	paDZake	VERB	1	s2101/2	Aspect=Perf	both	paDZa<bmm_v><bmm_kara><bmm_kara>	paṛh<v><tv><hab><obl>
+magahi	पढ़े	paDZe	VERB	1	s1661/11	_	upstream only	-	paṛh<v><hab><obl> | paṛh<v><pres><inf>
+magahi	पतिआइत	pawiAiwa	VERB	1	s1840/4	Aspect=Prog	BMM only	pawiA<bmm_v><bmm_wa1><bmm_wA_huA> | pawiA<bmm_v><bmm_wai1><bmm_wA_huA><bmm_rdp>	-
+magahi	परल	parala	AUX	1	s1695/18	_	upstream only	-	par<v><past><inf> | par<v><past><s_p2> | par<v><perf>
+magahi	पहँचल	pahazcala	VERB	1	s2069/3	Aspect=Perf	neither	-	-
+magahi	पहन	pahana	VERB	1	s2042/7	_	BMM only	pahana<bmm_v> | pahana<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	पहुँच	pahuzca	VERB	4	s1834/15 s1882/9 s1986/4 s1995/9	Aspect=Perf ; _	both	pahuzca<bmm_v> | pahuzca<bmm_v><p2><pl><bmm_e><bmm_e>	paHuṃc<v><pres><inf> | paHuṃc<v><pres><s_p2>
+magahi	पहुँचल	pahuzcala	VERB	1	s2024/6	Aspect=Perf	both	pahuzca<bmm_v><bmm_ala><bmm_yA_asp> | pahuzca<bmm_v><bmm_ba><bmm_nA> | pahuzca<bmm_v><bmm_yala><bmm_yA_huA> | pahuzca<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | pahuzca<bmm_v><p3><m><sg><bmm_ila><bmm_yA>	paHuṃc<v><past><inf> | paHuṃc<v><past><s_p2> | paHuṃc<v><perf>
+magahi	पहुँचलन	pahuzcalana	VERB	10	s1603/11 s1698/8 s1716/4 s1729/3 s1759/12 s1784/9 s1903/7 s1920/8 s1930/7 s1935/5	Aspect=Imp|Tense=Past ; Aspect=Perf ; Aspect=Perf|Tense=Past	upstream only	-	paHuṃc<v><past><s_p3>
+magahi	पहुँचा	pahuzcA	VERB	3	s1749/14 s1824/13 s2111/11	Aspect=Perf	both	pahuzcA<bmm_v> | pahuzcA<bmm_v><p2><pl><bmm_e><bmm_e> | pahuzca<bmm_v><p2><pl><bmm_e><bmm_e>	paHuṃc<v><hab> | paHuṃc<v><pres><s_p2> | paHuṃcā<v><pres><inf>
+magahi	पहुंचलन	pahuMcalana	VERB	3	s1619/10 s1725/10 s1776/18	Aspect=Perf ; Aspect=Perf|Tense=Past	upstream only	-	paHuṃc<v><past><s_p3>
+magahi	पहुंचा	pahuMcA	VERB	2	s1751/8 s1821/11	Aspect=Imp ; Aspect=Perf|Tense=Past	both	pahuMcA<bmm_v> | pahuMcA<bmm_v><p2><pl><bmm_e><bmm_e> | pahuMca<bmm_v><p2><pl><bmm_e><bmm_e>	paHuṃc<v><hab> | paHuṃc<v><pres><s_p2> | paHuṃcā<v><pres><inf>
+magahi	पावे	pAve	VERB	1	s1709/8	_	neither	-	-
+magahi	पी	pI	VERB	1	s2099/11	Aspect=Imp	both	pI<bmm_v>	pī<v><pres><inf>
+magahi	पीअब	pIaba	VERB	2	s2051/20 s2092/21	Aspect=Imp|Tense=Fut	neither	-	-
+magahi	पीअऽ	-	VERB	1	s2054/4	_	script review	-	-
+magahi	पीके	pIke	VERB	1	s1724/8	_	upstream only	-	pī<v><tv><hab><obl>
+magahi	पीबो	pIbo	VERB	1	s1980/6	_	both	pI<bmm_v><bmm_wa><bmm_rahA><bmm_emph1> | pI<bmm_v><fut><bmm_gA><bmm_gA><bmm_emph1>	pī<v><fut><inf><o_p2><hi> | pī<v><fut><s_p3> | pībo<v><pres><inf>
+magahi	पीय	pIya	VERB	4	s1818/7 s1821/6 s1824/8 s1855/5	Case=Dat	upstream only	-	pī<v><imp><inf> | pī<v><imp><s_p2> | pī<v><pres><s_p1>
+magahi	पीये	pIye	VERB	1	s1705/11	_	upstream only	-	pī<v><imp><inf>
+magahi	पुचलक	pucalaka	VERB	1	s2011/12	Aspect=Perf	neither	-	-
+magahi	पुछ	puCa	VERB	1	s2058/6	Aspect=Imp	upstream only	-	puch<v><pres><inf> | puch<v><pres><s_p2>
+magahi	पुछलक	puCalaka	VERB	5	s1636/5 s1710/17 s2000/2 s2009/7 s2014/7	Aspect=Perf ; Aspect=Perf|Tense=Past	upstream only	-	puch<v><past><tv><inf> | puch<v><past><tv><s_p2> | puch<v><perf><tv>
+magahi	पुछलकै	puCalakE	VERB	1	s2078/6	Aspect=Perf	upstream only	-	puch<v><past><tv><inf><o_p3><low>
+magahi	पुछलन	puCalana	VERB	2	s1815/1 s1872/14	Aspect=Perf	upstream only	-	puch<v><past><s_p3>
+magahi	पुछले	puCale	VERB	1	s1716/13	_	upstream only	-	puch<v><past><inf> | puchle<v><pres><inf>
+magahi	पुछा	puCA	VERB	1	s1764/3	_	both	puCA<bmm_v> | puCA<bmm_v><p2><pl><bmm_e><bmm_e>	puch<v><hab> | puch<v><pres><s_p2> | puchā<v><pres><inf>
+magahi	पुछी	puCI	VERB	1	s1764/5	_	upstream only	-	puch<v><pres><s_p1>
+magahi	पूछबै	pUCabE	VERB	1	s1745/14	Aspect=Imp|Tense=Fut	both	pUCa<bmm_v><bmm_ba><bmm_nA><bmm_emph> | pUCa<bmm_v><fut><p1><f><pl><bmm_gA><bmm_gA> | pUCa<bmm_v><fut><p1><f><sg><bmm_gA><bmm_gA> | pUCa<bmm_v><fut><p1><m><pl><bmm_gA><bmm_gA> | pUCa<bmm_v><fut><p1><m><sg><bmm_gA><bmm_gA>	pūch<v><fut><inf><o_p3><low> | pūchba<v><pres><s_p1>
+magahi	पूछलक	pUCalaka	VERB	2	s1802/4 s2097/4	Aspect=Perf	upstream only	-	pūch<v><past><tv><inf> | pūch<v><past><tv><s_p2> | pūch<v><perf><tv>
+magahi	पूछलन	pUCalana	VERB	1	s2016/10	Aspect=Perf	upstream only	-	pūch<v><past><s_p3>
+magahi	पूछे	pUCe	VERB	1	s1718/5	_	upstream only	-	pūch<v><hab><obl> | pūch<v><pres><inf>
+magahi	पृछलन	pqCalana	VERB	1	s1810/12	Aspect=Perf	neither	-	-
+magahi	पेन्ह	penha	VERB	1	s2044/4	_	neither	-	-
+magahi	पोत	powa	VERB	1	s2027/9	_	BMM only	po<bmm_v><bmm_wa1><bmm_wA_huA> | powa<bmm_v> | powa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	पोसले	posale	VERB	1	s2043/6	_	neither	-	-
+magahi	फंसल	PaMsala	VERB	1	s1998/7	_	BMM only	PaMsa<bmm_v><bmm_ala><bmm_yA_asp> | PaMsa<bmm_v><bmm_ba><bmm_nA> | PaMsa<bmm_v><bmm_yala><bmm_yA_huA> | PaMsa<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | PaMsa<bmm_v><p3><m><sg><bmm_ila><bmm_yA>	-
+magahi	फड़फड़ा	PadZaPadZA	VERB	1	s1639/11	Aspect=Perf	BMM only	PadZaPadZA<bmm_v> | PadZaPadZA<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	फरमउलक	Paramaulaka	VERB	1	s2064/16	Aspect=Perf	neither	-	-
+magahi	फाड़	PAdZa	VERB	2	s1795/11 s1799/9	_	BMM only	PAdZa<bmm_v> | PAdZa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	फिरइत	Piraiwa	VERB	1	s1809/15	Aspect=Prog	neither	-	-
+magahi	फिरे	Pire	VERB	1	s2105/5	Aspect=Imp	neither	-	-
+magahi	फुलके	Pulake	VERB	1	s1941/5	_	BMM only	Pula<bmm_v><bmm_kara><bmm_kara>	-
+magahi	फुसलावइत	PusalAvaiwa	VERB	1	s1972/3	_	neither	-	-
+magahi	फुसलावे	PusalAve	VERB	1	s1971/6	_	neither	-	-
+magahi	फेंक	PeMka	VERB	3	s1601/6 s1826/16 s2100/16	Aspect=Imp ; Aspect=Perf|Tense=Past ; _	BMM only	PeMka<bmm_v> | PeMka<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	बंद	baMxa	VERB	1	s1593/7	Aspect=Imp|Tense=Past	neither	-	-
+magahi	बइठ	baiTa	AUX,VERB	7	s1607/21 s1686/19 s1706/11 s1808/11 s1810/8 s1918/18 s1983/18	Aspect=Imp ; Aspect=Imp|Tense=Past ; _	upstream only	-	baiṭh<v><pres><inf> | baiṭh<v><pres><s_p2>
+magahi	बइठत	baiTawa	VERB	1	s1600/14	Aspect=Imp|Tense=Fut	upstream only	-	baiṭh<v><pis><inf> | baiṭh<v><pis><s_p2> | baiṭh<v><pp> | baiṭh<v><pres><inf><o_p3><hi> | baiṭh<v><pres><s_p2><o_p3><hi>
+magahi	बइठल	baiTala	VERB	5	s1604/19 s1761/9 s1814/11 s1955/10 s1979/19	Aspect=Imp|Tense=Past ; Aspect=Perf ; Aspect=Prog ; Aspect=Prog|Tense=Pres ; _	upstream only	-	baiṭh<v><past><inf> | baiṭh<v><past><s_p2> | baiṭh<v><perf>
+magahi	बइठलन	baiTalana	VERB	2	s1668/6 s1967/6	Aspect=Perf ; Aspect=Perf|Tense=Past	upstream only	-	baiṭh<v><past><s_p3>
+magahi	बइठले	baiTale	VERB	1	s1675/10	_	upstream only	-	baiṭh<v><past><inf> | baiṭhle<v><pres><inf>
+magahi	बइठाऊँ	baiTAUz	VERB	1	s1792/8	_	neither	-	-
+magahi	बइठे	baiTe	VERB	1	s1763/3	Case=Dat	upstream only	-	baiṭh<v><hab><obl> | baiṭh<v><pres><inf>
+magahi	बचइत	bacaiwa	VERB	2	s1693/4 s1980/21	Aspect=Imp ; Aspect=Prog	upstream only	-	baca<v><pres><s_p1><o_p3><hi>
+magahi	बचतवऽ	-	VERB	2	s1686/28 s2087/12	Aspect=Imp|Tense=Fut	script review	-	-
+magahi	बचे	bace	VERB	3	s1688/12 s1802/7 s2078/3	Aspect=Imp ; Case=Dat ; _	neither	-	-
+magahi	बजइत	bajaiwa	VERB	1	s1799/15	_	upstream only	-	baja<v><pres><s_p1><o_p3><hi>
+magahi	बजावइत	bajAvaiwa	VERB	1	s1793/15	Aspect=Prog|Tense=Fut	neither	-	-
+magahi	बठ	baTa	VERB	1	s1834/6	_	neither	-	-
+magahi	बढ़वते	baDZavawe	VERB	1	s2017/8	_	neither	-	-
+magahi	बतलावऽ	-	VERB	1	s1873/3	_	script review	-	-
+magahi	बतवले	bawavale	VERB	1	s1689/3	Aspect=Perf|Tense=Past	neither	-	-
+magahi	बता	bawA	VERB	1	s1909/6	_	both	bawA<bmm_v> | bawA<bmm_v><p2><pl><bmm_e><bmm_e>	ba<v><pis><s_p2> | ba<v><pp>
+magahi	बताव	bawAva	VERB	1	s1689/6	Aspect=Imp|Tense=Fut	BMM only	bawA<bmm_v>	-
+magahi	बतिअयलकै	bawiayalakE	VERB	1	s2023/9	Aspect=Perf	neither	-	-
+magahi	बतौलक	bawOlaka	VERB	1	s1637/4	Aspect=Perf|Tense=Past	neither	-	-
+magahi	बतौलन	bawOlana	VERB	1	s1598/2	Aspect=Imp|Tense=Past	neither	-	-
+magahi	बदल	baxala	VERB	1	s1638/17	Aspect=Imp	BMM only	baxa<bmm_v><bmm_ala><bmm_yA_asp> | baxa<bmm_v><bmm_ba><bmm_nA> | baxa<bmm_v><bmm_yala><bmm_yA_huA> | baxa<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | baxa<bmm_v><p3><m><sg><bmm_ila><bmm_yA> | baxala<bmm_v> | baxala<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	बन	bana	VERB	4	s1908/24 s1910/3 s2008/19 s2074/4	_	both	bana<bmm_v> | bana<bmm_v><p2><pl><bmm_e><bmm_e>	ban<v><pres><inf> | ban<v><pres><s_p2>
+magahi	बनल	banala	VERB	2	s1728/21 s1882/17	Aspect=Perf ; Aspect=Perf|Tense=Past	both	bana<bmm_v><bmm_ala><bmm_yA_asp> | bana<bmm_v><bmm_ba><bmm_nA> | bana<bmm_v><bmm_yala><bmm_yA_huA> | bana<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | bana<bmm_v><p3><m><sg><bmm_ila><bmm_yA>	ban<v><past><inf> | ban<v><past><s_p2> | ban<v><perf>
+magahi	बनवलक	banavalaka	VERB	1	s1731/17	_	neither	-	-
+magahi	बना	banA	VERB	7	s1726/10 s1925/19 s1936/7 s1953/12 s1961/6 s2078/20 s2087/18	Aspect=Imp ; Aspect=Perf ; _	both	banA<bmm_v> | banA<bmm_v><p2><pl><bmm_e><bmm_e> | bana<bmm_v><p2><pl><bmm_e><bmm_e>	ba<v><pis><inf> | ban<v><hab> | ban<v><pres><s_p2> | banā<v><pres><inf>
+magahi	बनाके	banAke	VERB	1	s1943/11	_	both	banA<bmm_v><bmm_kara><bmm_kara>	banā<v><tv><hab><obl>
+magahi	बनावल	banAvala	VERB	1	s1772/5	Aspect=Perf	upstream only	-	banāw<v><past><inf> | banāw<v><past><s_p2> | banāw<v><perf>
+magahi	बनावऽ	-	VERB	1	s1960/22	_	script review	-	-
+magahi	बनावे	banAve	VERB	1	s1721/14	_	upstream only	-	banāw<v><hab><obl> | banāw<v><pres><inf> | banāwe<v><pres><inf>
+magahi	बनौलक	banOlaka	VERB	1	s1812/13	Aspect=Perf	neither	-	-
+magahi	बनौलन	banOlana	VERB	1	s1918/10	_	neither	-	-
+magahi	बरइत	baraiwa	AUX,VERB	2	s1999/18 s2000/7	Aspect=Prog ; _	neither	-	-
+magahi	बरऽ	-	VERB	1	s1627/6	Aspect=Hab	script review	-	-
+magahi	बह	baha	VERB	1	s2069/16	Aspect=Imp	BMM only	baha<bmm_v> | baha<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	बहइत	bahaiwa	VERB	1	s2075/7	Aspect=Prog	neither	-	-
+magahi	बहे	bahe	VERB	1	s2081/8	_	neither	-	-
+magahi	बान्ह	bAnha	VERB	1	s1936/10	_	neither	-	-
+magahi	बान्हले	bAnhale	VERB	1	s1953/14	Aspect=Perf	neither	-	-
+magahi	बार	bAra	VERB	1	s2027/19	_	BMM only	bAra<bmm_v> | bAra<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	बिदा	bixA	VERB	1	s1902/6	_	neither	-	-
+magahi	बीत	bIwa	VERB	1	s1790/7	_	BMM only	bIwa<bmm_v> | bIwa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	बीतइहऽ	-	VERB	1	s1699/5	Aspect=Imp|Tense=Fut	script review	-	-
+magahi	बीतल	bIwala	VERB	3	s1615/3 s1831/4 s1957/6	Aspect=Imp|Tense=Past ; Aspect=Perf	BMM only	bIwa<bmm_v><bmm_ala><bmm_yA_asp> | bIwa<bmm_v><bmm_ba><bmm_nA> | bIwa<bmm_v><bmm_yala><bmm_yA_huA> | bIwa<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | bIwa<bmm_v><p3><m><sg><bmm_ila><bmm_yA>	-
+magahi	बीतला	bIwalA	VERB	1	s1721/3	_	neither	-	-
+magahi	बुझत	buJawa	VERB	1	s1592b/18	Aspect=Imp|Tense=Past	BMM only	buJa<bmm_v><bmm_wa1><bmm_wA_huA> | buJa<bmm_v><bmm_wa><bmm_rahA>	-
+magahi	बुझब	buJaba	VERB	1	s1596/14	Aspect=Imp|Tense=Fut	neither	-	-
+magahi	बुझा	buJA	VERB	1	s2027/32	_	BMM only	buJA<bmm_v> | buJA<bmm_v><p2><pl><bmm_e><bmm_e> | buJa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	बुझाहत	buJAhawa	VERB	1	s1806/11	Aspect=Prog|Tense=Pres	neither	-	-
+magahi	बेचे	bece	VERB	1	s2008/22	_	upstream only	-	bec<v><hab><obl> | bec<v><pres><inf>
+magahi	बोलइत	bolaiwa	VERB	7	s2125/23 s2126/11 s2129/18 s2133/12 s2133/22 s2135/9 s2135/22	Aspect=Prog	upstream only	-	bol<v><impf> | bolai<v><pis><inf> | bolai<v><pis><s_p2> | bolai<v><pp> | bolai<v><pres><inf><o_p3><hi>
+magahi	बोलन	bolana	VERB	1	s2126/8	Aspect=Perf	upstream only	-	bo<v><past><s_p3> | bol<v><pres><s_p3>
+magahi	बोलल	bolala	VERB	3	s1649/3 s1664/9 s1803/2	Aspect=Perf|Tense=Past	both	bola<bmm_v><bmm_ala><bmm_yA_asp> | bola<bmm_v><bmm_ba><bmm_nA> | bola<bmm_v><bmm_yala><bmm_yA_huA> | bola<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | bola<bmm_v><p3><m><sg><bmm_ila><bmm_yA>	bol<v><past><inf> | bol<v><past><s_p2> | bol<v><perf>
+magahi	बोललन	bolalana	VERB	2	s1596/9 s1906/11	Aspect=Imp|Tense=Past ; Aspect=Perf|Tense=Past	upstream only	-	bol<v><past><s_p3>
+magahi	बोलवलन	bolavalana	VERB	2	s2096/5 s2106/5	Aspect=Perf	neither	-	-
+magahi	बोलवले	bolavale	VERB	1	s2102/17	Aspect=Imp	neither	-	-
+magahi	बोला	bolA	VERB	8	s1749/3 s1827/19 s1955/14 s2021/11 s2040/5 s2057/5 s2129/8 s2133/6	Aspect=Imp ; _	both	bolA<bmm_v> | bolA<bmm_v><p2><pl><bmm_e><bmm_e> | bola<bmm_v><p2><pl><bmm_e><bmm_e>	bo<v><past><s_p2> | bo<v><perf><obl> | bol<v><hab> | bol<v><pres><s_p2> | bolā<v><pres><inf>
+magahi	बोलाके	bolAke	VERB	1	s2030/5	_	both	bolA<bmm_v><bmm_kara><bmm_kara>	bolā<v><tv><hab><obl>
+magahi	बोलावल	bolAvala	VERB	1	s1959/3	_	neither	-	-
+magahi	बोलावे	bolAve	VERB	1	s1831/19	Case=Dat	neither	-	-
+magahi	बोलौलक	bolOlaka	VERB	1	s2020/26	Aspect=Perf	neither	-	-
+magahi	बोलौलन	bolOlana	VERB	1	s1957/13	Aspect=Perf	neither	-	-
+magahi	भगवले	Bagavale	VERB	2	s1983/27 s1987/15	Case=Gen|Number=Sing ; _	neither	-	-
+magahi	भरवा	BaravA	VERB	5	s1962/6 s2030/9 s2031/12 s2057/25 s2096/24	Aspect=Imp ; _	BMM only	BaravA<bmm_v> | BaravA<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	भाग	BAga	VERB	9	s1676/4 s1693/8 s1694/14 s1695/27 s1789/21 s1977/6 s1985/21 s1993/21 s2045/6	Aspect=Perf ; Aspect=Perf|Tense=Past ; _	BMM only	BAga<bmm_v> | BAga<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	भागइत	BAgaiwa	VERB	2	s1995/2 s1995/4	_	neither	-	-
+magahi	भागऽ	-	VERB	3	s1973/4 s1975/5 s2067/2	Aspect=Hab ; Aspect=Imp ; _	script review	-	-
+magahi	भागा	BAgA	VERB	1	s1681/18	_	both	BAga<bmm_v><p2><pl><bmm_e><bmm_e>	bhāgā<v>
+magahi	भागे	BAge	VERB	1	s1671/5	Aspect=Imp	neither	-	-
+magahi	भुल	Bula	VERB	1	s1920/14	_	neither	-	-
+magahi	भुला	BulA	VERB	1	s2006/7	_	BMM only	BulA<bmm_v> | BulA<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	भे	Be	VERB	2	s1655/9 s1747/4	Aspect=Perf ; _	both	Be<bmm_v>	bhe<v><pres><inf>
+magahi	भेज	Beja	VERB	1	s2107/6	Aspect=Imp	both	Beja<bmm_v> | Beja<bmm_v><p2><pl><bmm_e><bmm_e>	bheja<v><pres><inf>
+magahi	भेजल	Bejala	VERB	1	s1705/7	_	both	Beja<bmm_v><bmm_ala><bmm_yA_asp> | Beja<bmm_v><bmm_ba><bmm_nA> | Beja<bmm_v><bmm_yala><bmm_yA_huA> | Beja<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | Beja<bmm_v><p3><m><sg><bmm_ila><bmm_yA>	bheja<v><past><inf> | bheja<v><past><s_p2>
+magahi	भेजलन	Bejalana	VERB	2	s1758/10 s1831/21	Aspect=Perf ; Aspect=Perf|Tense=Past	upstream only	-	bheja<v><past><s_p3>
+magahi	भेल	Bela	AUX,VERB	11	s1654/5 s1663/6 s1664/23 s1683/5 s1723/1 s1746/12 s1755/5 s1816/5 s1970/4 s2077/3 s2099/14	Aspect=Perf ; Aspect=Perf|Tense=Past ; _	upstream only	-	bhe<v><past><inf> | bhe<v><past><s_p2>
+magahi	भेलन	Belana	VERB	1	s1937/20	Aspect=Perf|Tense=Past	upstream only	-	bhe<v><past><s_p3>
+magahi	भेला	BelA	VERB	1	s2015/19	_	upstream only	-	bhe<v><past><s_p2> | bhe<v><perf><obl>
+magahi	मँगवा	mazgavA	VERB	1	s2040/8	_	BMM only	mazgavA<bmm_v> | mazgavA<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	मँगा	mazgA	VERB	1	s2055/2	_	BMM only	mazgA<bmm_v> | mazgA<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	मँगौलक	mazgOlaka	VERB	1	s1980/13	Aspect=Perf	neither	-	-
+magahi	मचवलन	macavalana	VERB	1	s1833/16	Aspect=Perf	neither	-	-
+magahi	मनावइत	manAvaiwa	VERB	1	s1972/1	_	neither	-	-
+magahi	मनावल	manAvala	VERB	1	s1858/5	_	neither	-	-
+magahi	मनावे	manAve	VERB	1	s2119/6	Aspect=Imp	neither	-	-
+magahi	ममोर	mamora	VERB	1	s1731/10	_	neither	-	-
+magahi	मर	mara	VERB	2	s1616/13 s1838/3	Aspect=Imp ; _	both	mara<bmm_v> | mara<bmm_v><p2><pl><bmm_e><bmm_e>	mar<v><pres><inf> | mar<v><pres><s_p2>
+magahi	मरजायत	marajAyawa	VERB	1	s1736/10	Aspect=Imp|Tense=Fut	upstream only	-	marjā<v><imp><inf><o_p3><hi> | marjā<v><imp><s_p2><o_p3><hi> | marjā<v><pres><s_p1><o_p3><hi>
+magahi	माँगल	mAzgala	VERB	1	s1856/5	_	both	mAzga<bmm_v><bmm_ala><bmm_yA_asp> | mAzga<bmm_v><bmm_ba><bmm_nA> | mAzga<bmm_v><bmm_yala><bmm_yA_huA> | mAzga<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | mAzga<bmm_v><p3><m><sg><bmm_ila><bmm_yA>	māṃg<v><past><inf> | māṃg<v><past><s_p2> | māṃg<v><perf>
+magahi	माँगलक	mAzgalaka	VERB	1	s1734/6	Aspect=Perf	upstream only	-	māṃg<v><past><tv><inf> | māṃg<v><past><tv><s_p2> | māṃg<v><perf><tv>
+magahi	माँगलथिन	mAzgalaWina	VERB	1	s1867/8	Aspect=Perf	both	mAzga<bmm_v><p3><f><pl><bmm_ila><bmm_yA>	māṃg<v><past><inf><o_p3><hi> | māṃg<v><past><s_p2><o_p3><hi> | māṃg<v><past><s_p3><o_p3><hi>
+magahi	माँगवऽ	-	VERB	1	s1900/8	Aspect=Imp|Tense=Fut	script review	-	-
+magahi	माँगऽ	-	VERB	1	s1889/21	_	script review	-	-
+magahi	माँगिहँऽ	-	VERB	2	s1723/26 s2063/31	Aspect=Imp ; Aspect=Imp|Tense=Fut	script review	-	-
+magahi	माँगे	mAzge	VERB	1	s1867/13	_	upstream only	-	māṃg<v><hab><obl> | māṃg<v><pres><inf>
+magahi	माँगो	mAzgo	VERB	1	s1905/11	_	upstream only	-	māṃg<v><pres><inf><o_p2><hi> | māṃg<v><pres><s_p3>
+magahi	मान	mAna	VERB	1	s1972/6	_	both	mAna<bmm_v> | mAna<bmm_v><p2><pl><bmm_e><bmm_e>	mān<v><pres><inf> | mān<v><pres><s_p2>
+magahi	मानम	mAnama	VERB	1	s2140/3	Aspect=Imp|Tense=Fut	upstream only	-	mān<v><pres><inf><o_p2><hi> | mān<v><pres><s_p2><o_p2><hi>
+magahi	मानलन	mAnalana	VERB	1	s1788/5	Aspect=Perf|Tense=Past	upstream only	-	mān<v><past><s_p3>
+magahi	मार	mAra	VERB	4	s1795/7 s1869/2 s1942/12 s1960/28	_	both	mAra<bmm_v> | mAra<bmm_v><p2><pl><bmm_e><bmm_e>	mār<v><pres><inf> | mār<v><pres><s_p2>
+magahi	मारते	mArawe	VERB	1	s1834/12	_	upstream only	-	mār<v><pis><inf>
+magahi	मारलक	mAralaka	VERB	2	s1946/12 s1947/9	Aspect=Perf	upstream only	-	mār<v><past><tv><inf> | mār<v><past><tv><s_p2> | mār<v><perf><tv>
+magahi	मारे	mAre	VERB	1	s1970/23	_	upstream only	-	mār<v><hab><obl> | mār<v><pres><inf>
+magahi	मालुम	mAluma	VERB	1	s1765/3	_	neither	-	-
+magahi	मिल	mila	VERB	4	s1634/6 s1773/8 s1900/11 s2032/11	Aspect=Perf ; _	both	mila<bmm_v> | mila<bmm_v><p2><pl><bmm_e><bmm_e>	mil<v><pres><inf> | mil<v><pres><s_p2>
+magahi	मिलइत	milaiwa	VERB	1	s1796/4	Aspect=Prog	upstream only	-	mil<v><impf>
+magahi	मिलत	milawa	VERB	1	s2120/12	Aspect=Imp|Tense=Fut	both	mila<bmm_v><bmm_wa1><bmm_wA_huA> | mila<bmm_v><bmm_wa><bmm_rahA>	mil<v><pis><inf> | mil<v><pis><s_p2> | mil<v><pp> | mil<v><pres><inf><o_p3><hi> | mil<v><pres><s_p2><o_p3><hi>
+magahi	मिलतवऽ	-	VERB	1	s1893/12	Aspect=Imp|Tense=Fut	script review	-	-
+magahi	मिलल	milala	VERB	6	s1701/14 s1708/5 s1730/13 s1754/7 s1888/5 s1949/3	Aspect=Perf ; Aspect=Perf|Tense=Past	both	mila<bmm_v><bmm_ala><bmm_yA_asp> | mila<bmm_v><bmm_ba><bmm_nA> | mila<bmm_v><bmm_yala><bmm_yA_huA> | mila<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | mila<bmm_v><p3><m><sg><bmm_ila><bmm_yA>	mil<v><past><inf> | mil<v><past><s_p2> | mil<v><perf>
+magahi	मिललई	milalaI	VERB	1	s1623/12	Aspect=Perf|Tense=Past	neither	-	-
+magahi	मुंद	muMxa	VERB	1	s1741/3	_	BMM only	muMxa<bmm_v> | muMxa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	मोटा	motA	VERB	1	s1709/15	_	BMM only	motA<bmm_v> | motA<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	मोटाय	motAya	VERB	1	s1711/2	_	neither	-	-
+magahi	मोहा	mohA	VERB	1	s1632/7	Aspect=Perf	BMM only	mohA<bmm_v> | mohA<bmm_v><p2><pl><bmm_e><bmm_e> | moha<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	रख	raKa	VERB	11	s1612/8 s1628/28 s1640/23 s1742/10 s1872/9 s1949/11 s1996/10 s1997/12 s2002/8 s2036/5 s2066/6	Aspect=Imp ; Aspect=Imp|Tense=Past ; Aspect=Perf ; _	both	raKa<bmm_v> | raKa<bmm_v><p2><pl><bmm_e><bmm_e>	rakh<v><pres><inf> | rakh<v><pres><s_p2>
+magahi	रखइत	raKaiwa	VERB	1	s1871/21	_	upstream only	-	rakh<v><impf>
+magahi	रखल	raKala	AUX,VERB	3	s1691/16 s1692/5 s1884/6	Aspect=Perf ; Aspect=Perf|Tense=Pres ; Aspect=Prog|Tense=Pres	both	raKa<bmm_v><bmm_ala><bmm_yA_asp> | raKa<bmm_v><bmm_ba><bmm_nA> | raKa<bmm_v><bmm_yala><bmm_yA_huA> | raKa<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | raKa<bmm_v><p3><m><sg><bmm_ila><bmm_yA>	rakh<v><past><inf> | rakh<v><past><s_p2> | rakh<v><perf>
+magahi	रखे	raKe	VERB	1	s1846/11	_	upstream only	-	rakh<v><hab><obl> | rakh<v><pres><inf>
+magahi	रगड़	ragadZa	VERB	2	s1899/5 s1925/7	_	BMM only	ragadZa<bmm_v> | ragadZa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	रचवले	racavale	VERB	1	s1944/5	Aspect=Perf	neither	-	-
+magahi	रह	raha	VERB	4	s1658/13 s1829/5 s1903/12 s2029/12	Aspect=Imp ; Aspect=Prog ; _	both	raha<bmm_v> | raha<bmm_v><p2><pl><bmm_e><bmm_e>	raHa<v><pres><inf>
+magahi	रहइत	rahaiwa	AUX,VERB	3	s1593/8 s1799/16 s2048/5	Aspect=Imp|Tense=Past ; _	upstream only	-	raHa<v><pres><s_p1><o_p3><hi>
+magahi	रहतई	rahawaI	AUX	1	s1800/4	Aspect=Imp|Tense=Fut	neither	-	-
+magahi	रहतथिन	rahawaWina	VERB	1	s2117/9	Aspect=Prog|Tense=Pres	upstream only	-	raHa<v><pis><inf><o_p3><hi> | raHa<v><pis><s_p2><o_p3><hi> | raHa<v><pis><s_p3><o_p3><hi>
+magahi	रहते	rahawe	VERB	2	s2006/3 s2006/5	_	upstream only	-	raHa<v><pis><inf>
+magahi	रहब	rahaba	AUX,VERB	2	s1713/8 s1984/11	Aspect=Imp|Tense=Fut ; Aspect=Imp|Tense=Past	upstream only	-	raHa<v><fut><inf> | raHa<v><fut><s_p2> | raHaba<v><pres><inf>
+magahi	रहल	rahala	AUX,VERB	6	s1657/11 s1712/10 s1823/17 s2001/10 s2049/18 s2059/10	Aspect=Perf ; Aspect=Perf|Tense=Past	both	raha<bmm_v><bmm_ala><bmm_yA_asp> | raha<bmm_v><bmm_ba><bmm_nA> | raha<bmm_v><bmm_yala><bmm_yA_huA> | raha<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | raha<bmm_v><p3><m><sg><bmm_ila><bmm_yA> | rahala<bmm_v><p3><m><pl><bmm_WA><bmm_WA> | rahala<bmm_v><p3><m><sg><bmm_WA><bmm_WA>	raHa<v><past><inf> | raHa<v><past><s_p2>
+magahi	रहलन	rahalana	AUX,VERB	3	s1914/7 s1982/16 s2090/8	Aspect=Perf ; Aspect=Prog	upstream only	-	raHa<v><past><s_p3>
+magahi	रहऽ	-	AUX,VERB	6	s1727/7 s1759/23 s1827/21 s1912/23 s1997/18 s2124/7	Aspect=Hab ; Aspect=Imp ; Aspect=Prog ; _	script review	-	-
+magahi	रहिवऽ	-	AUX	1	s1988/5	_	script review	-	-
+magahi	रहिहँऽ	-	AUX	1	s1793/16	Aspect=Prog|Tense=Fut	script review	-	-
+magahi	रहिहऽ	-	VERB	1	s1930/27	_	script review	-	-
+magahi	रहे	rahe	AUX,VERB	17	s1604/23 s1705/13 s1708/9 s1719/11 s1720/6 s1726/5 s1771/5 s1796/5 s1805/28 s1828/5 s1852/9 s1853/8 s1865/11 s1866/16 s1915/8 s2022/7 s2032/16	Aspect=Prog ; Aspect=Prog|Tense=Pres ; Case=Dat ; _	upstream only	-	raHe<v><pres><inf>
+magahi	रहो	raho	VERB	1	s1634/17	Aspect=Hab|Tense=Pres	neither	-	-
+magahi	रोप	ropa	VERB	1	s1615/7	Aspect=Imp|Tense=Past	BMM only	ropa<bmm_v> | ropa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	रोबइहँऽ	-	AUX	1	s1847/8	Aspect=Imp|Tense=Fut	script review	-	-
+magahi	रोयब	royaba	AUX	1	s1983/20	Aspect=Imp|Tense=Fut	neither	-	-
+magahi	रोवइत	rovaiwa	VERB	4	s1848/12 s1849/10 s1861/10 s1862/9	Aspect=Prog ; Aspect=Prog|Tense=Pres	neither	-	-
+magahi	रोवत	rovawa	VERB	1	s1848/3	Aspect=Imp|Tense=Fut	BMM only	ro<bmm_v><bmm_wa1><bmm_wA_huA> | ro<bmm_v><bmm_wa><bmm_rahA>	-
+magahi	रोवे	rove	VERB	4	s1605/11 s1646/23 s1753/20 s1860/5	Aspect=Imp|Tense=Past ; Aspect=Prog ; _	neither	-	-
+magahi	लउट	lauta	VERB	1	s1994/4	_	neither	-	-
+magahi	लग	laga	VERB	2	s1723/8 s1929/5	_	both	laga<bmm_v> | laga<bmm_v><p2><pl><bmm_e><bmm_e>	lag<v><pres><inf> | lag<v><pres><s_p2> | laga<v><pres><inf>
+magahi	लगइत	lagaiwa	VERB	3	s2046/10 s2048/10 s2114/11	Aspect=Prog ; Aspect=Prog|Tense=Pres ; _	upstream only	-	lag<v><impf> | laga<v><pres><s_p1><o_p3><hi>
+magahi	लगत	lagawa	VERB	1	s2051/13	Aspect=Imp|Tense=Fut	both	laga<bmm_v><bmm_wa1><bmm_wA_huA> | laga<bmm_v><bmm_wa><bmm_rahA>	lag<v><pis><inf> | lag<v><pis><s_p2> | lag<v><pp> | lag<v><pres><inf><o_p3><hi> | lag<v><pres><s_p2><o_p3><hi> | laga<v><pis><inf> | laga<v><pis><s_p2> | laga<v><pp> | laga<v><pres><inf><o_p3><hi>
+magahi	लगल	lagala	AUX,VERB	30	s1604/22 s1642/13 s1646/24 s1653/6 s1658/17 s1661/16 s1670/14 s1678/15 s1708/10 s1718/6 s1718/13 s1753/21 s1753/24 s1764/7 s1768/14 s1771/6 s1789/14 s1795/14 s1860/6 s1885/6 s1895/5 s1941/16 s1987/6 s1989/9 s2025/4 s2035/5 s2036/10 s2076/13 s2080/7 s2081/9	Aspect=Imp ; Aspect=Imp|Tense=Fut ; Aspect=Imp|Tense=Past ; Aspect=Imp|Tense=Pres ; Aspect=Perf ; Aspect=Perf|Tense=Past ; Aspect=Perf|Tense=Pres ; Aspect=Prog ; Aspect=Prog|Tense=Past ; Aspect=Prog|Tense=Pres ; _	both	laga<bmm_v><bmm_ala><bmm_yA_asp> | laga<bmm_v><bmm_ba><bmm_nA> | laga<bmm_v><bmm_yala><bmm_yA_huA> | laga<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | laga<bmm_v><p3><m><sg><bmm_ila><bmm_yA>	lag<v><past><inf> | lag<v><past><s_p2> | lag<v><perf> | laga<v><past><inf> | laga<v><past><s_p2>
+magahi	लगलई	lagalaI	AUX	1	s1867/14	_	neither	-	-
+magahi	लगलन	lagalana	AUX,VERB	17	s1605/12 s1622/13 s1671/6 s1705/14 s1720/7 s1755/27 s1827/10 s1829/14 s1860/2 s1866/17 s1971/7 s2005/20 s2032/17 s2032/23 s2033/14 s2119/7 s2122/12	Aspect=Imp|Tense=Past ; Aspect=Perf|Tense=Past ; Aspect=Prog ; Aspect=Prog|Tense=Past ; Aspect=Prog|Tense=Pres ; Tense=Past ; _	upstream only	-	lag<v><past><s_p3> | laga<v><past><s_p3>
+magahi	लगवलन	lagavalana	VERB	1	s2039/10	Aspect=Perf	neither	-	-
+magahi	लगवले	lagavale	VERB	1	s1984/10	Aspect=Imp	neither	-	-
+magahi	लगवऽ	-	AUX	1	s1853/9	Aspect=Imp|Tense=Fut	script review	-	-
+magahi	लगवे	lagave	VERB	1	s1827/9	_	neither	-	-
+magahi	लगा	lagA	VERB	5	s1618/7 s2053/12 s2066/13 s2069/11 s2070/5	Aspect=Imp ; Aspect=Perf ; _	both	lagA<bmm_v> | lagA<bmm_v><p2><pl><bmm_e><bmm_e> | laga<bmm_v><p2><pl><bmm_e><bmm_e>	lag<v><hab> | lag<v><pres><s_p2> | lagā<v><pres><inf>
+magahi	लगैबऽ	-	VERB	1	s1600/3	Aspect=Imp|Tense=Fut	script review	-	-
+magahi	लगौलन	lagOlana	VERB	3	s1604/10 s1607/13 s2127/5	Aspect=Imp|Tense=Past ; Aspect=Perf	neither	-	-
+magahi	लपेट	lapeta	VERB	1	s2025/13	_	BMM only	lapeta<bmm_v> | lapeta<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	लयबे	layabe	VERB	1	s2096/15	Aspect=Imp|Tense=Fut	neither	-	-
+magahi	लवलन	lavalana	AUX	1	s1976/19	Aspect=Perf	neither	-	-
+magahi	लवली	lavalI	VERB	1	s1811/14	Aspect=Perf	neither	-	-
+magahi	लऽ	-	AUX,VERB	2	s1793/12 s1957/29	_	script review	-	-
+magahi	ला	lA	AUX,VERB	4	s1645/2 s1912/7 s2093/6 s2093/16	Aspect=Imp ; _	BMM only	lA<bmm_v> | lA<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	लाके	lAke	VERB	2	s1734/9 s2092/12	Aspect=Imp ; _	BMM only	lA<bmm_v><bmm_kara><bmm_kara>	-
+magahi	लागल	lAgala	AUX	1	s1779/5	Aspect=Prog	upstream only	-	lāg<v><past><inf> | lāg<v><past><s_p2> | lāg<v><perf>
+magahi	लागा	lAgA	VERB	1	s2078/29	Aspect=Imp	upstream only	-	lāg<v><hab> | lāg<v><pres><s_p2> | lāgā<v><pres><inf>
+magahi	लान	lAna	VERB	1	s2002/6	_	neither	-	-
+magahi	लाल	lAla	VERB	2	s1701/9 s1709/9	_	BMM only	lA<bmm_v><bmm_ba><bmm_nA>	-
+magahi	लावत	lAvawa	VERB	1	s1944/14	_	neither	-	-
+magahi	लावलऽ	-	VERB	1	s1810/20	Aspect=Perf	script review	-	-
+magahi	लावऽ	-	VERB	1	s1804/1	Aspect=Perf	script review	-	-
+magahi	लावेला	lAvelA	AUX	1	s1956/5	_	neither	-	-
+magahi	लिया	liyA	VERB	1	s1938/10	_	neither	-	-
+magahi	लिहँऽ	-	AUX	1	s1991/7	_	script review	-	-
+magahi	लीहऽ	-	VERB	1	s1897/10	Aspect=Imp|Tense=Fut	script review	-	-
+magahi	लुका	lukA	VERB	2	s2025/15 s2076/5	Aspect=Perf ; _	BMM only	lukA<bmm_v> | lukA<bmm_v><p2><pl><bmm_e><bmm_e> | luka<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	लुकायल	lukAyala	VERB	1	s1813/6	Aspect=Perf|Tense=Pres	BMM only	lukA<bmm_v><bmm_ala><bmm_yA_asp> | lukA<bmm_v><bmm_yala><bmm_yA_huA>	-
+magahi	ले	le	AUX,VERB	20	s1628/10 s1658/8 s1735/6 s1736/4 s1737/14 s1738/21 s1779/16 s1889/12 s1916/5 s1932/13 s1934/15 s1951/24 s1963/23 s1974/4 s2008/34 s2008/37 s2011/5 s2057/17 s2070/6 s2118/10	Aspect=Imp ; _	both	le<bmm_v>	le<v><pres><inf>
+magahi	लेई	leI	AUX,VERB	2	s1667/11 s2069/12	Aspect=Perf|Tense=Past ; _	upstream only	-	le<v><pres><s_p1>
+magahi	लेके	leke	VERB	13	s1664/3 s1669/4 s1715/9 s1776/12 s1809/9 s1854/21 s1902/7 s1970/10 s2019/4 s2066/4 s2089/4 s2104/5 s2111/8	Aspect=Imp ; Aspect=Perf|Tense=Past ; _	both	le<bmm_v><bmm_kara><bmm_kara>	le<v><tv><hab><obl>
+magahi	लेतऽ	-	VERB	1	s1924/5	_	script review	-	-
+magahi	लेलक	lelaka	AUX,VERB	8	s1611/5 s1662/8 s1946/21 s2015/11 s2038/13 s2042/8 s2113/10 s2118/11	Aspect=Imp|Tense=Past ; Aspect=Perf ; Aspect=Perf|Tense=Past	upstream only	-	le<v><past><tv><inf> | le<v><past><tv><s_p2>
+magahi	लेलकई	lelakaI	VERB	1	s1656/16	Aspect=Perf	neither	-	-
+magahi	लेलन	lelana	AUX	6	s1592b/4 s1638/18 s1842/9 s1958/9 s1981/16 s2040/9	Aspect=Imp|Tense=Past ; Aspect=Perf ; Aspect=Perf|Tense=Past	upstream only	-	le<v><past><s_p3>
+magahi	लेव	leva	AUX	1	s1840/9	Aspect=Imp|Tense=Fut	BMM only	le<bmm_v>	-
+magahi	लेवे	leve	VERB	2	s1935/2 s2110/9	Aspect=Imp ; _	neither	-	-
+magahi	लेवें	leveM	AUX	2	s1908/14 s1908/21	Aspect=Imp|Tense=Fut	neither	-	-
+magahi	लैले	lEle	VERB	1	s1749/10	Aspect=Perf|Tense=Past	upstream only	-	lai<v><past><inf> | laile<v><pres><inf>
+magahi	लौट	lOta	VERB	2	s1665/4 s1963/16	_	BMM only	lOta<bmm_v> | lOta<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	लौटब	lOtaba	VERB	1	s1881/17	Aspect=Imp|Tense=Fut	neither	-	-
+magahi	सकल	sakala	AUX	1	s1695/42	Aspect=Perf|Tense=Past	both	saka<bmm_v><bmm_ala><bmm_yA_asp> | saka<bmm_v><bmm_ba><bmm_nA> | saka<bmm_v><bmm_yala><bmm_yA_huA> | saka<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | saka<bmm_v><p3><m><sg><bmm_ila><bmm_yA>	sak<v><past><inf> | sak<v><past><s_p2> | sak<v><perf>
+magahi	सकलन	sakalana	VERB	1	s1927/11	Tense=Past	upstream only	-	sak<v><past><s_p3>
+magahi	सकऽ	-	AUX	1	s1693/10	_	script review	-	-
+magahi	सके	sake	AUX	1	s1772/16	_	upstream only	-	sak<v><hab><obl> | sak<v><pres><inf>
+magahi	समझ	samaJa	VERB	3	s1748/3 s1844/8 s2007/6	_	BMM only	samaJa<bmm_v> | samaJa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	समझके	samaJake	VERB	1	s1705/8	_	BMM only	samaJa<bmm_v><bmm_kara><bmm_kara>	-
+magahi	समझतथुन	samaJawaWuna	VERB	1	s1940/9	Aspect=Imp|Tense=Fut	neither	-	-
+magahi	समझब	samaJaba	VERB	1	s1945/6	Aspect=Imp|Tense=Fut	upstream only	-	samajhba<v>
+magahi	समझोलक	samaJolaka	VERB	1	s1779/8	Aspect=Perf|Tense=Past	neither	-	-
+magahi	सवार	savAra	VERB	1	s1694/12	_	neither	-	-
+magahi	सुंघा	suMGA	VERB	1	s2082/26	_	BMM only	suMGA<bmm_v> | suMGA<bmm_v><p2><pl><bmm_e><bmm_e> | suMGa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	सुख	suKa	VERB	1	s1739/6	Aspect=Perf	BMM only	suKa<bmm_v> | suKa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	सुघाँ	suGAz	VERB	1	s2077/17	_	neither	-	-
+magahi	सुत	suwa	VERB	4	s1823/16 s2012/7 s2049/17 s2090/7	Aspect=Perf ; _	both	suwa<bmm_v> | suwa<bmm_v><p2><pl><bmm_e><bmm_e>	sut<v><pres><inf> | sut<v><pres><s_p2>
+magahi	सुतल	suwala	VERB	6	s1628/21 s1629/14 s1733/10 s1743/16 s2044/8 s2060/8	Aspect=Imp ; Aspect=Perf ; Aspect=Prog ; Aspect=Prog|Tense=Past	both	suwa<bmm_v><bmm_ala><bmm_yA_asp> | suwa<bmm_v><bmm_ba><bmm_nA> | suwa<bmm_v><bmm_yala><bmm_yA_huA> | suwa<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | suwa<bmm_v><p3><m><sg><bmm_ila><bmm_yA>	sut<v><past><inf> | sut<v><past><s_p2> | sut<v><perf>
+magahi	सुतलन	suwalana	VERB	1	s1949/22	Aspect=Perf	upstream only	-	sut<v><past><s_p3>
+magahi	सुता	suwA	VERB	1	s1622/6	Case=Gen|Number=Sing|Person=3	both	suwa<bmm_v><p2><pl><bmm_e><bmm_e>	sut<v><hab> | sut<v><pres><s_p2> | sutā<v><pres><inf>
+magahi	सुते	suwe	VERB	2	s1951/34 s1969/12	Aspect=Hab|Tense=Pres ; _	upstream only	-	sut<v><hab><obl> | sut<v><pres><inf>
+magahi	सुन	suna	VERB	11	s1592a/2 s1597/2 s1603/2 s1606/3 s1877/2 s1941/2 s1980/1 s2009/2 s2049/4 s2118/2 s2119/4	Aspect=Imp|Gender=Masc|Tense=Pres ; Aspect=Imp|Tense=Past ; Aspect=Perf ; _	both	suna<bmm_v> | suna<bmm_v><p2><pl><bmm_e><bmm_e>	sun<v><pres><inf> | sun<v><pres><s_p2>
+magahi	सुनइत	sunaiwa	VERB	1	s1828/4	Aspect=Prog	upstream only	-	sun<v><impf>
+magahi	सुनउलक	sunaulaka	VERB	1	s1711/6	Aspect=Perf|Tense=Past	neither	-	-
+magahi	सुनके	sunake	VERB	2	s1713/1 s1755/25	Aspect=Perf ; _	both	suna<bmm_v><bmm_kara><bmm_kara>	sun<v><tv><hab><obl>
+magahi	सुनत	sunawa	VERB	1	s1595/13	Aspect=Imp|Tense=Pres	both	suna<bmm_v><bmm_wa1><bmm_wA_huA> | suna<bmm_v><bmm_wa><bmm_rahA>	sun<v><pis><inf> | sun<v><pis><s_p2> | sun<v><pp> | sun<v><pres><inf><o_p3><hi> | sun<v><pres><s_p2><o_p3><hi>
+magahi	सुनते	sunawe	VERB	1	s1781/5	_	upstream only	-	sun<v><pis><inf>
+magahi	सुनलक	sunalaka	VERB	1	s2008/6	Aspect=Perf	upstream only	-	sun<v><past><tv><inf> | sun<v><past><tv><s_p2> | sun<v><perf><tv>
+magahi	सुनलन	sunalana	VERB	2	s1666/2 s1837/2	Aspect=Perf ; Aspect=Perf|Tense=Past	upstream only	-	sun<v><past><s_p3>
+magahi	सुनवलन	sunavalana	AUX	1	s1819/6	Aspect=Perf	neither	-	-
+magahi	सुनायल	sunAyala	VERB	1	s2125/10	Aspect=Perf	BMM only	sunA<bmm_v><bmm_ala><bmm_yA_asp> | sunA<bmm_v><bmm_yala><bmm_yA_huA>	-
+magahi	सुने	sune	VERB	1	s1718/12	_	upstream only	-	sun<v><hab><obl> | sun<v><pres><inf>
+magahi	सुनौलक	sunOlaka	AUX,VERB	2	s2021/21 s2061/6	Aspect=Perf	neither	-	-
+magahi	सूत	sUwa	VERB	2	s1741/5 s2059/9	Aspect=Perf ; _	BMM only	sUwa<bmm_v> | sUwa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	सूतल	sUwala	VERB	4	s1631/33 s2042/13 s2097/12 s2113/19	Aspect=Prog ; Aspect=Prog|Tense=Pres	BMM only	sUwa<bmm_v><bmm_ala><bmm_yA_asp> | sUwa<bmm_v><bmm_ba><bmm_nA> | sUwa<bmm_v><bmm_yala><bmm_yA_huA> | sUwa<bmm_v><p3><f><sg><bmm_ila><bmm_yA> | sUwa<bmm_v><p3><m><sg><bmm_ila><bmm_yA>	-
+magahi	सूते	sUwe	VERB	1	s1871/12	_	neither	-	-
+magahi	सोच	soca	VERB	3	s1724/2 s2071/2 s2133/2	Aspect=Perf ; _	BMM only	soca<bmm_v> | soca<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	सोचके	socake	VERB	1	s1675/2	Aspect=Perf|Tense=Past	BMM only	soca<bmm_v><bmm_kara><bmm_kara>	-
+magahi	सोचलक	socalaka	VERB	6	s1674/3 s1680/2 s1684/28 s1735/2 s1745/7 s2069/5	Aspect=Perf ; Aspect=Perf|Tense=Past	neither	-	-
+magahi	सोचलन	socalana	VERB	2	s1635/2 s2120/4	Aspect=Perf|Tense=Past	neither	-	-
+magahi	सोभइत	soBaiwa	VERB	1	s2117/3	Aspect=Prog	neither	-	-
+magahi	सौंप	sOMpa	VERB	1	s2121/12	_	BMM only	sOMpa<bmm_v> | sOMpa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	हँस	hazsa	VERB	1	s1871/27	_	BMM only	hazsa<bmm_v> | hazsa<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	हँसलऽ	-	VERB	1	s1872/20	Aspect=Perf	script review	-	-
+magahi	हँसली	hazsalI	VERB	1	s1874/6	_	BMM only	hazsa<bmm_v><bmm_yale><bmm_yA> | hazsa<bmm_v><p1><f><pl><bmm_ila><bmm_yA> | hazsa<bmm_v><p1><f><sg><bmm_ila><bmm_yA> | hazsa<bmm_v><p1><m><pl><bmm_ila><bmm_yA> | hazsa<bmm_v><p1><m><sg><bmm_ila><bmm_yA> | hazsa<bmm_v><p2><f><pl><bmm_ila><bmm_yA> | hazsa<bmm_v><p2><f><sg><bmm_ila><bmm_yA> | hazsa<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | hazsa<bmm_v><p2><m><sg><bmm_ila><bmm_yA> | hazsa<bmm_v><p3><m><pl><bmm_ila><bmm_yA>	-
+magahi	हइन	haina	AUX	1	s1721/21	Aspect=Hab|Tense=Pres	upstream only	-	<aux><v><pres><inf><o_p3><hi> | <aux><v><pres><s_p2><o_p3><hi>
+magahi	हइना	hainA	AUX	1	s2102/12	Tense=Pres	neither	-	-
+magahi	हई	haI	AUX,VERB	4	s1634/18 s1645/5 s1923/5 s1934/9	Aspect=Imp|Tense=Pres ; Tense=Pres ; _	upstream only	-	<aux><v><pres><s_p1>
+magahi	हउ	hau	VERB	1	s2009/12	Tense=Pres	both	ha<bmm_v><p2><pl><bmm_hE><bmm_hE> | ha<bmm_v><p3><sg><bmm_hE><bmm_hE>	<aux><v><pres><inf><o_p2><low>
+magahi	हथ	haWa	AUX,VERB	21	s1643/4 s1648/5 s1761/2 s1761/10 s1809/2 s1809/16 s1814/5 s1814/12 s1836/7 s1839/12 s1841/14 s1845/14 s1851/9 s1864/10 s1871/22 s1882/13 s1887/19 s1894/8 s1937/5 s1937/9 s2139/12	Aspect=Hab ; Aspect=Hab|Tense=Pres ; Aspect=Prog|Tense=Pres ; Polite=Form|Tense=Pres ; Tense=Pres ; _	upstream only	-	<aux><v><pres><s_p3>
+magahi	हथिन	haWina	AUX	4	s2002/10 s2046/11 s2102/18 s2114/12	Tense=Past ; Tense=Pres	both	ha<bmm_v><p2><bmm_hE><bmm_hE><bmm_hon> | ha<bmm_v><p3><pl><bmm_hE><bmm_hE>	<aux><v><pres><inf><o_p3><hi> | <aux><v><pres><s_p2><o_p3><hi> | <aux><v><pres><s_p3><o_p3><hi>
+magahi	हथुन	haWuna	AUX	3	s1811/10 s1813/7 s1850/15	Aspect=Perf|Tense=Pres ; Tense=Fut ; Tense=Pres	upstream only	-	<aux><v><pres><s_p3><o_p2><low>
+magahi	हल	hala	AUX,VERB	59	s1609/6 s1614/6 s1626/17 s1627/7 s1628/22 s1660/4 s1679/6 s1681/11 s1686/5 s1690/8 s1704/9 s1722/8 s1726/12 s1727/8 s1728/11 s1728/22 s1740/6 s1754/8 s1759/24 s1774/15 s1776/25 s1777/8 s1778/12 s1780/3 s1789/23 s1797/6 s1797/20 s1885/7 s1899/10 s1921/18 s1922/24 s1924/6 s1924/12 s1926/4 s1952/6 s1953/5 s1954/7 s1954/17 s1968/16 s1979/15 s1979/21 s1982/17 s1997/19 s2006/9 s2008/31 s2017/10 s2042/14 s2043/7 s2048/6 s2048/11 s2052/6 s2071/10 s2082/22 s2085/4 s2105/7 s2113/20 s2117/4 s2117/10 s2135/23	Aspect=Hab|Tense=Past ; Aspect=Imp|Tense=Past ; Aspect=Perf|Tense=Past ; Aspect=Prog|Tense=Past ; Aspect=Prog|Tense=Pres ; Tense=Fut ; Tense=Past ; Tense=Pres ; _	upstream only	-	<aux><v><past><inf> | <aux><v><past><s_p2>
+magahi	हलइ	halai	AUX	1	s1722/11	Aspect=Imp|Tense=Fut	both	rahala<bmm_v><p3><f><sg><bmm_WA><bmm_WA> | rahala<bmm_v><p3><m><sg><bmm_WA><bmm_WA>	<aux><v><past><inf><o_p3><low>
+magahi	हलन	halana	AUX,VERB	11	s1593/9 s1624/11 s1640/30 s1870/4 s1903/13 s1944/6 s1968/8 s1998/8 s1999/6 s2124/8 s2136/9	Aspect=Imp|Tense=Past ; Aspect=Perf|Tense=Past ; Aspect=Prog|Tense=Past ; Tense=Past	both	rahala<bmm_v><p3><m><pl><bmm_WA><bmm_WA>	<aux><v><past><s_p3>
+magahi	हलऽ	-	AUX	1	s1855/11	Tense=Past	script review	-	-
+magahi	हलिअउ	haliau	AUX	1	s1752/7	Aspect=Prog|Tense=Pres	upstream only	-	<aux><v><past><s_p1><o_p2><low>
+magahi	हलिवऽ	-	AUX	1	s2062/7	Tense=Past	script review	-	-
+magahi	हवऽ	-	AUX,VERB	8	s1691/17 s1692/6 s1775/10 s1799/12 s1846/14 s1876/14 s1987/17 s2000/6	Aspect=Perf|Tense=Pres ; Aspect=Prog|Tense=Pres ; Tense=Pres	script review	-	-
+magahi	हऽ	-	AUX	4	s1686/23 s1693/11 s1798/19 s2134/6	Aspect=Prog|Tense=Pres ; Tense=Pres	script review	-	-
+magahi	हा	hA	AUX	1	s1896/7	_	upstream only	-	<aux><v><pres><inf> | <aux><v><pres><s_p2>
+magahi	हिय	hiya	AUX	3	s1932/11 s2060/9 s2097/13	Aspect=Imp|Tense=Fut ; Tense=Pres	BMM only	ha<bmm_v><p1><pl><bmm_hE><bmm_hE>	-
+magahi	हियउ	hiyau	VERB	1	s1843/11	Tense=Pres	neither	-	-
+magahi	हिया	hiyA	AUX	3	s1716/15 s1794/3 s1840/5	Aspect=Perf|Tense=Pres ; Aspect=Prog|Tense=Pres	neither	-	-
+magahi	हिल	hila	VERB	1	s2027/24	_	BMM only	hila<bmm_v> | hila<bmm_v><p2><pl><bmm_e><bmm_e>	-
+magahi	हिवऽ	-	AUX	1	s1807/12	Aspect=Prog|Tense=Pres	script review	-	-
+magahi	ही	hI	AUX	2	s1635/9 s1934/17	Aspect=Prog|Tense=Pres ; Tense=Pres	both	ha<bmm_v><p2><sg><bmm_hE><bmm_hE>	<aux><v><pres><s_p1>
+magahi	हे	he	AUX,VERB	76	s1594/5 s1598/6 s1598/12 s1629/15 s1631/34 s1636/11 s1643/8 s1643/13 s1647/9 s1648/9 s1648/16 s1650/21 s1650/28 s1664/14 s1664/24 s1685/5 s1687/10 s1688/17 s1695/29 s1710/31 s1733/2 s1733/11 s1738/23 s1743/17 s1748/11 s1755/11 s1755/21 s1755/32 s1797/12 s1800/10 s1802/11 s1803/11 s1805/21 s1806/12 s1810/21 s1811/15 s1815/8 s1817/9 s1848/13 s1849/11 s1861/11 s1862/10 s1863/9 s1872/21 s1874/7 s1874/12 s1875/9 s1882/18 s1883/8 s1884/7 s1887/29 s1940/19 s1945/11 s1951/16 s1958/21 s1973/5 s1973/11 s1980/22 s1983/29 s2008/15 s2044/12 s2053/8 s2069/19 s2072/9 s2073/6 s2074/6 s2075/8 s2076/17 s2093/9 s2100/3 s2115/9 s2125/24 s2126/12 s2133/23 s2135/10 s2137/15	Aspect=Imp|Tense=Pres ; Aspect=Perf|Tense=Pres ; Aspect=Prog|Tense=Past ; Aspect=Prog|Tense=Pres ; Tense=Past ; Tense=Pres ; _	neither	-	-
+magahi	हें	heM	AUX	2	s1749/11 s1835/10	Aspect=Perf|Tense=Past ; Aspect=Prog|Tense=Pres	upstream only	-	<aux><v><pres><inf> | <aux><v><pres><s_p2>
+magahi	हेय	heya	AUX,VERB	10	s1827/22 s1829/25 s1837/15 s1838/5 s1891/10 s1953/15 s1972/21 s2018/8 s2060/6 s2072/16	Aspect=Hab|Tense=Pres ; Aspect=Prog|Tense=Pres ; Tense=Pres ; _	neither	-	-
+magahi	हेयऽ	-	AUX	1	s2098/7	Tense=Pres	script review	-	-
+magahi	है	hE	AUX,VERB	3	s1879/10 s1907/8 s2039/19	Tense=Pres	upstream only	-	<aux><v><pres><inf><o_p3><low> | <aux><v><pres><s_p1>
+magahi	हो	ho	AUX,VERB	35	s1619/14 s1630/6 s1638/8 s1651/9 s1653/11 s1661/8 s1670/4 s1674/16 s1690/6 s1701/21 s1710/29 s1756/2 s1765/4 s1769/5 s1770/11 s1783/5 s1877/17 s1887/13 s1899/12 s1901/5 s1904/8 s1908/17 s1911/14 s1912/9 s1926/2 s1935/14 s1937/14 s1940/17 s1941/7 s1954/15 s1966/9 s1970/26 s2130/9 s2137/14 s2141/7	Aspect=Hab ; Aspect=Imp|Tense=Fut ; Aspect=Imp|Tense=Past ; Aspect=Perf ; _	both	ho<bmm_v>	<aux><v><pres><inf><o_p2><hi> | <aux><v><pres><s_p3> | <aux><v><prs><inf>
+magahi	होइत	hoiwa	VERB	2	s1797/5 s1876/13	Aspect=Prog	both	ho<bmm_v><bmm_wa1><bmm_wA_huA> | ho<bmm_v><bmm_wai1><bmm_wA_huA><bmm_rdp>	<aux><v><prs><s_p1><o_p3><hi>
+magahi	होइते	hoiwe	VERB	1	s1679/5	Aspect=Prog|Tense=Pres	BMM only	ho<bmm_v><bmm_wa1><bmm_wA_huA>	-
+magahi	होके	hoke	VERB	7	s1617/3 s1678/8 s1680/14 s1694/13 s1790/5 s1797/18 s1852/7	Aspect=Perf ; _	BMM only	ho<bmm_v><bmm_kara><bmm_kara>	-
+magahi	होतवऽ	-	AUX,VERB	3	s1606/27 s1895/6 s1897/6	Aspect=Imp|Tense=Fut ; Tense=Fut	script review	-	-
+magahi	होते	howe	VERB	2	s1657/3 s2023/2	Aspect=Imp|Tense=Past ; _	BMM only	ho<bmm_v><bmm_wa><bmm_rahA><bmm_emph>	-
+magahi	होबऽ	-	VERB	1	s1721/20	Aspect=Hab|Tense=Pres	script review	-	-
+magahi	होयत	hoyawa	AUX,VERB	11	s1714/18 s1846/21 s1915/12 s1917/3 s1939/12 s2062/15 s2070/10 s2128/5 s2130/20 s2132/9 s2133/13	Aspect=Imp|Tense=Fut ; Tense=Fut	upstream only	-	<aux><v><prs><s_p1><o_p3><hi>
+magahi	होयल	hoyala	AUX,VERB	5	s1746/7 s1789/9 s1831/10 s2084/7 s2097/7	Aspect=Perf ; _	BMM only	ho<bmm_v><bmm_ala><bmm_yA_asp> | ho<bmm_v><bmm_yala><bmm_yA_huA>	-
+magahi	होयलन	hoyalana	VERB	1	s1921/8	Aspect=Perf	neither	-	-
+magahi	होलन	holana	VERB	1	s2007/10	Aspect=Perf	upstream only	-	<aux><v><past><s_p3>
+magahi	होवऽ	-	VERB	1	s2139/11	Aspect=Hab	script review	-	-
+magahi	होवे	hove	AUX,VERB	7	s1625/14 s1653/5 s1693/5 s1764/6 s1831/8 s2102/10 s2110/11	Aspect=Imp ; Aspect=Imp|Tense=Pres ; _	neither	-	-

@@ -1,0 +1,667 @@
+language	WX	surface	result	shared_classes	local	upstream
+bhojpuri	AKira	आखिर	other analysis	-	AKira<adj> | AKira<adv>	आखिर<cnjcoo>
+bhojpuri	Aja	आज	other analysis	-	Aja<adv> | Aja<n><m><pl><nom><bmm_p3> | Aja<n><m><sg><nom><bmm_p3> | Aja<n><m><sg><obl><bmm_p3>	आज<n><m><pl><nom> | आज<n><m><pl><obl> | आज<n><m><sg><nom> | आज<n><m><sg><obl>
+bhojpuri	Apa	आप	shared class	prn	Apa<adv> | wU<prn><p2><nom><bmm_hon> | wU<prn><p2><obl><bmm_hon> | wU<prn><p2><pl><nom>	आप<cnjadv> | आप<prn><pers><p2><pl><frm><nom> | आप<prn><pers><p2><pl><frm><obl>
+bhojpuri	Apake	आपके	shared class	prn	Apaka<adj><bmm_emph> | wU<prn><p2><obl><bmm_ko><bmm_ko><bmm_hon>	आपका<det><pos><m><pl> | आपका<det><pos><pol><m><sg> | आपका<prn><pos><m><pl> | आपका<prn><pos><pol><m><sg>
+bhojpuri	BI	भी	shared class	adv	BI<adv> | BI<bmm_avy>	भी<adv>
+bhojpuri	KAwira	खातिर	shared class	post	KAwira<n><f><sg><nom><bmm_p3> | KAwira<n><f><sg><obl><bmm_p3> | KAwira<n><f><sg><obl><bmm_p3><bmm_emph> | KAwira<post>	खातिर<n><m><pl><nom> | खातिर<n><m><pl><obl> | खातिर<n><m><sg><nom> | खातिर<n><m><sg><obl> | खातिर<post>
+bhojpuri	KZuxa	ख़ुद	other analysis	-	KZuxa<adv>	ख़ुद<prn><pers><p3><mf><pl><nom> | ख़ुद<prn><pers><p3><mf><pl><obl>
+bhojpuri	aba	अब	shared class	adv	aba<adv> | aba<bmm_avy> | aba<post>	अब<adv>
+bhojpuri	aura	अउर	shared class	bmm_avy	aura<adj> | aura<bmm_avy>	अउर<cnjcoo>
+bhojpuri	bAkira	बाकिर	shared class	bmm_avy	bAkira<adv> | bAkira<bmm_avy>	बाकिर<cnjcoo>
+bhojpuri	bAxa	बाद	shared class	adv	bAxa<adv> | bAxa<post>	बाद<adv>
+bhojpuri	bIca	बीच	shared class	adv	bIca<adv> | bIca<post>	बीच<adv>
+bhojpuri	bajAya	बजाय	shared class	adv	bajA<bmm_v><p3><sg><bmm_e><bmm_e> | bajAya<adv>	बजाय<adv>
+bhojpuri	balki	बल्कि	shared class	adv	balki<adv> | balki<bmm_avy>	बल्कि<adv>
+bhojpuri	cAhe	चाहे	shared class	bmm_avy	cAhe<adv> | cAhe<bmm_avy>	चाहे<cnjadv>
+bhojpuri	e	ए	shared class	prn	e<bmm_avy> | i<prn><p3><pl><nom> | i<prn><p3><sg><obl>	इ<prn><dem><p3><mf><sg><obl>
+bhojpuri	eha	एह	other analysis	-	i<prn><p3><sg><obl>	एह<det><ind><sp>
+bhojpuri	ekara	एकर	shared class	prn	i<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl> | i<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg> | i<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl> | i<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg> | i<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl> | i<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg> | i<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl> | i<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg>	इ<prn><dem><p3><f><pl><gen> | इ<prn><dem><p3><f><sg><gen> | इ<prn><dem><p3><m><pl><gen> | इ<prn><dem><p3><m><sg><gen> | इ<prn><dem><p3><mf><pl><gen> | इ<prn><dem><p3><mf><sg><gen>
+bhojpuri	hama	हम	shared class	prn	hama<prn><p1><pl><nom> | hama<prn><p1><pl><obl> | hama<prn><p1><sg><nom> | hama<prn><p1><sg><obl>	हम<prn><pers><p1><mf><pl><nom> | हम<prn><pers><p1><mf><pl><obl>
+bhojpuri	hamarA	हमरा	shared class	prn	hama<prn><p1><sg><obl>	हम<prn><pers><p1><f><pl><gen> | हम<prn><pers><p1><m><pl><gen>
+bhojpuri	hamase	हमसे	shared class	prn	hama<prn><p1><pl><obl><bmm_se><bmm_se> | hama<prn><p1><sg><obl><bmm_se><bmm_se>	हम<prn><pers><p1><mf><pl><ins>
+bhojpuri	hara	हर	shared class	adv	hara<adj> | hara<adv> | hara<bmm_v> | hara<bmm_v><p2><pl><bmm_e><bmm_e>	हर<adj><f><pl><nom> | हर<adj><f><pl><obl> | हर<adj><f><sg><nom> | हर<adj><f><sg><obl> | हर<adj><m><pl><nom> | हर<adj><m><pl><obl> | हर<adj><m><sg><nom> | हर<adj><m><sg><obl> | हर<adv> | हर<det><ind><sp>
+bhojpuri	haraxama	हरदम	shared class	adv	haraxama<adv>	हरदम<adv>
+bhojpuri	i	इ	shared class	prn	i<prn><p3><bmm_dexis> | i<prn><p3><sg><nom> | i<prn><p3><sg><obl>	इ<prn><dem><p3><mf><pl><nom> | इ<prn><dem><p3><mf><pl><obl> | इ<prn><dem><p3><mf><sg><erg> | इ<prn><dem><p3><mf><sg><nom>
+bhojpuri	jAnI	जानी	other analysis	-	jAnI<adj> | jAnI<bmm_avy> | jAna<bmm_v><fut><p3><f><sg><bmm_gA><bmm_gA> | jAna<bmm_v><fut><p3><m><sg><bmm_gA><bmm_gA>	जान<vblex><tv><imp><p2><frm><pl> | जान<vblex><tv><pres><p1><pl> | जान<vblex><tv><pres><p1><sg>
+bhojpuri	jAnabUJake	जानबूझके	shared class	adv	jAnabUJake<adv>	जानबूझके<adv>
+bhojpuri	jaba	जब	shared class	adv	jaba<adv> | jaba<bmm_avy>	जब<adv>
+bhojpuri	jagaha	जगह	other analysis	-	jagaha<adv> | jagaha<n><f><pl><nom><bmm_p3> | jagaha<n><f><sg><nom><bmm_p3> | jagaha<n><f><sg><obl><bmm_p3>	जगह<n><f><sg><nom> | जगह<n><f><sg><obl> | जगह<n><m><pl><nom> | जगह<n><m><sg><nom> | जगह<n><m><sg><obl>
+bhojpuri	jaisana	जइसन	shared class	adv	jaisA<post><f><pl><nom><bmm_kA><bmm_kA> | jaisA<post><f><pl><obl><bmm_kA><bmm_kA> | jaisA<post><f><sg><nom><bmm_kA><bmm_kA> | jaisA<post><f><sg><obl><bmm_kA><bmm_kA> | jaisA<post><m><pl><nom><bmm_kA><bmm_kA> | jaisA<post><m><pl><obl><bmm_kA><bmm_kA> | jaisA<post><m><sg><nom><bmm_kA><bmm_kA> | jaisA<post><m><sg><obl><bmm_kA><bmm_kA> | jaisana<adv>	जइसन<adv>
+bhojpuri	jalxI	जल्दी	shared class	adv	jalxI<adv> | jalxI<n><f><sg><nom><bmm_p3> | jalxI<n><f><sg><obl><bmm_p3>	जल्दी<adv> | जल्दी<n><f><pl><nom> | जल्दी<n><f><pl><obl> | जल्दी<n><f><sg><nom> | जल्दी<n><f><sg><obl>
+bhojpuri	javana	जवन	shared class	prn	javA<n><m><pl><nom><bmm_p3> | javA<n><m><pl><obl><bmm_p3> | java<n><m><pl><obl><bmm_p3> | javana<adv> | je<prn><p3><pl><nom> | je<prn><p3><pl><obl> | je<prn><p3><sg><nom> | je<prn><p3><sg><obl>	जवन<det><ind><sp> | जवन<prn><rel><mf><pl><erg> | जवन<prn><rel><mf><pl><nom> | जवन<prn><rel><mf><sg><nom> | जवन<prn><rel><mf><sg><obl>
+bhojpuri	je	जे	shared class	prn	je<prn><p3><pl><nom> | je<prn><p3><pl><obl> | je<prn><p3><sg><nom> | je<prn><p3><sg><obl>	जवन<prn><rel><mf><pl><obl> | जवन<prn><rel><mf><sg><erg>
+bhojpuri	jekarAke	जेकराके	shared class	prn	je<prn><p3><sg><obl><bmm_ko><bmm_ko>	जवन<prn><rel><mf><pl><dat> | जवन<prn><rel><mf><sg><dat>
+bhojpuri	jekarAmeM	जेकरामें	shared class	prn	je<prn><p3><sg><obl><bmm_meM><bmm_meM>	जवन<prn><rel><mf><pl><loc>
+bhojpuri	jekarAse	जेकरासे	shared class	prn	je<prn><p3><sg><obl><bmm_se><bmm_se>	जवन<prn><rel><mf><pl><ins> | जवन<prn><rel><mf><sg><ins>
+bhojpuri	jekara	जेकर	shared class	prn	je<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl> | je<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg> | je<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl> | je<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg> | je<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl> | je<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg> | je<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl> | je<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg>	जवन<prn><rel><f><pl><gen> | जवन<prn><rel><f><sg><gen> | जवन<prn><rel><m><pl><gen> | जवन<prn><rel><m><sg><gen> | जवन<prn><rel><mf><pl><gen> | जवन<prn><rel><mf><sg><gen> | जेकर<det><ind><sp>
+bhojpuri	kA	का	other analysis	-	kA<adv> | kA<bmm_avy>	का<post><gen><m><sg>
+bhojpuri	kAhe	काहे	shared class	adv	kAhe<adv>	काहे<adv><itg> | काहे<cnjsub>
+bhojpuri	kAheMki	काहेंकि	other analysis	-	kAheMki<adv>	काहेंकि<cnjsub>
+bhojpuri	kAraNa	कारण	other analysis	-	kAraNa<adv> | kAraNa<post>	कारण<n><m><pl><nom> | कारण<n><m><sg><nom> | कारण<n><m><sg><obl>
+bhojpuri	kama	कम	shared class	adv	kama<adj> | kama<adv>	कम<adv> | कम<det><ind><sp>
+bhojpuri	kavano	कवनो	other analysis	-	kehu<prn><p3><pl><obl>	कवनो<det><ind><sp>
+bhojpuri	ke	के	shared class	post,prn	kavana<prn><p3><pl><nom> | kavana<prn><p3><sg><nom> | kavana<prn><p3><sg><obl> | ke<post>	का<post><gen><m><pl> | कीया<prn><itg><mf><sp><erg> | के<post>
+bhojpuri	kehU	केहू	other analysis	-	kehu<prn><p3><pl><nom> | kehu<prn><p3><sg><nom> | kehu<prn><p3><sg><obl>	केहू<adv>
+bhojpuri	kekara	केकर	shared class	prn	kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg>	कीया<prn><itg><f><sp><gen> | कीया<prn><itg><m><sp><gen> | कीया<prn><itg><mf><pl><gen> | कीया<prn><itg><mf><sp><obl>
+bhojpuri	kese	केसे	shared class	prn	kavana<prn><p3><sg><obl><bmm_se><bmm_se>	कीया<prn><itg><mf><sp><ins>
+bhojpuri	ki	कि	shared class	bmm_avy	ki<bmm_avy>	कि<cnjsub>
+bhojpuri	lagaBaga	लगभग	shared class	adv	lagaBaga<adv>	लगभग<adv>
+bhojpuri	lekina	लेकिन	shared class	bmm_avy	lekina<adv> | lekina<bmm_avy>	लेकिन<cnjcoo>
+bhojpuri	meM	में	shared class	post	meM<post>	में<post>
+bhojpuri	nA	ना	shared class	adv	nA<adv> | nA<bmm_avy> | na<bmm_v><p2><pl><bmm_e><bmm_e>	ना<adv>
+bhojpuri	na	न	shared class	adv	na<adv> | na<bmm_avy> | na<bmm_v> | na<bmm_v><p2><pl><bmm_e><bmm_e>	न<adv> | न<n><m><pl><nom> | न<n><m><pl><obl> | न<n><m><sg><nom> | न<n><m><sg><obl>
+bhojpuri	o	ओ	other analysis	-	o<bmm_avy> | u<prn><p3><sg><nom> | u<prn><p3><sg><obl>	ओ<n><m><pl><nom> | ओ<n><m><pl><obl> | ओ<n><m><sg><nom> | ओ<n><m><sg><obl>
+bhojpuri	okara	ओकर	shared class	prn	u<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl> | u<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg> | u<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl> | u<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg> | u<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl> | u<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg> | u<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl> | u<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg>	उ<prn><dem><p3><f><sg><gen> | उ<prn><dem><p3><m><sg><gen> | उ<prn><dem><p3><mf><pl><gen> | उ<prn><dem><p3><mf><sg><gen> | ओकर<det><dem><sg><gen>
+bhojpuri	okare	ओकरे	shared class	prn	u<prn><p3><sg><obl><bmm_emph>	ओकरा<det><pos><m><pl> | ओकरा<det><pos><pol><m><sg> | ओकरा<prn><pos><m><pl> | ओकरा<prn><pos><pol><m><sg>
+bhojpuri	oke	ओके	other analysis	-	u<prn><p3><sg><obl><bmm_ko><bmm_ko>	ओके<post>
+bhojpuri	pahale	पहले	other analysis	-	pahale<bmm_avy> | pahale<post>	पहले<adv>
+bhojpuri	para	पर	shared class	post	para<bmm_avy> | para<post>	पर<post>
+bhojpuri	rAura	राउर	other analysis	-	wU<prn><p2><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl><bmm_hon> | wU<prn><p2><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg><bmm_hon> | wU<prn><p2><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl><bmm_hon> | wU<prn><p2><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg><bmm_hon> | wU<prn><p2><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl><bmm_hon> | wU<prn><p2><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg><bmm_hon> | wU<prn><p2><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl><bmm_hon> | wU<prn><p2><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg><bmm_hon>	राउर<cnjcoo>
+bhojpuri	saba	सब	shared class	prn	saba<adj><pl><nom> | saba<adj><pl><obl> | saba<prn><p3><sg><obl>	सब<adv> | सब<prn><pers><p3><mf><pl><nom> | सब<prn><pers><p3><mf><pl><obl>
+bhojpuri	sabake	सबके	shared class	prn	saba<prn><p3><pl><obl><bmm_ko><bmm_ko>	सब<prn><pers><p3><mf><pl><gen>
+bhojpuri	sabameM	सबमें	shared class	prn	saba<prn><p3><pl><obl><bmm_meM><bmm_meM>	सब<prn><pers><p3><mf><pl><loc>
+bhojpuri	sabase	सबसे	shared class	prn	saba<prn><p3><pl><obl><bmm_se><bmm_se> | sabalA<n><f><pl><nom><bmm_p3><bmm_emph> | sabalA<n><f><sg><nom><bmm_p3><bmm_emph> | sabalA<n><f><sg><obl><bmm_p3><bmm_emph>	सब<prn><pers><p3><mf><pl><ins> | सब<prn><pers><p3><mf><pl><obl>
+bhojpuri	se	से	shared class	post	se<bmm_v> | se<post>	से<post>
+bhojpuri	u	उ	shared class	prn	u<prn><p3><bmm_dexis> | u<prn><p3><pl><nom> | u<prn><p3><pl><obl> | u<prn><p3><sg><nom> | u<prn><p3><sg><obl>	उ<prn><dem><p3><mf><sg><erg> | उ<prn><dem><p3><mf><sg><nom>
+bhojpuri	unakara	उनकर	shared class	prn	u<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl> | u<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg> | u<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl> | u<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg> | u<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl> | u<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg> | u<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl> | u<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg>	उ<prn><dem><p3><mf><pl><obl> | उ<prn><dem><p3><mf><sg><obj>
+bhojpuri	vAlA	वाला	shared class	post	vAlA<post><m><sg><nom><bmm_kA><bmm_kA>	वाला<n><m><sg><nom> | वाला<post>
+bhojpuri	vAle	वाले	shared class	post	vAlA<post><m><pl><nom><bmm_kA><bmm_kA> | vAlA<post><m><pl><obl><bmm_kA><bmm_kA> | vAlA<post><m><sg><obl><bmm_kA><bmm_kA>	वाला<n><m><pl><nom> | वाला<n><m><sg><obl> | वाले<post>
+bhojpuri	va	व	other analysis	-	va<bmm_avy>	व<n><m><pl><nom> | व<n><m><pl><obl> | व<n><m><sg><nom> | व<n><m><sg><obl>
+bhojpuri	vajaha	वजह	other analysis	-	vajaha<post>	वजह<n><m><pl><nom> | वजह<n><m><sg><nom> | वजह<n><m><sg><obl>
+bhojpuri	wa	त	shared class	bmm_avy	wa<bmm_avy> | wa<bmm_v>	त<adv> | त<cnjsub> | त<n><m><pl><nom> | त<n><m><pl><obl> | त<n><m><sg><nom> | त<n><m><sg><obl>
+bhojpuri	waba	तब	other analysis	-	waba<bmm_avy>	तब<adv>
+bhojpuri	waka	तक	other analysis	-	waka<bmm_v> | waka<bmm_v><p2><pl><bmm_e><bmm_e> | waka<post>	तक<cnjadv>
+bhojpuri	wanika	तनिक	other analysis	-	wanika<adv>	तनिक<adj><f><pl><nom> | तनिक<adj><f><pl><obl> | तनिक<adj><f><sg><nom> | तनिक<adj><f><sg><obl> | तनिक<adj><m><pl><nom> | तनिक<adj><m><pl><obl> | तनिक<adj><m><sg><nom> | तनिक<adj><m><sg><obl>
+bhojpuri	waraPa	तरफ	other analysis	-	waraPa<post>	तरफ<n><m><pl><nom> | तरफ<n><m><sg><nom> | तरफ<n><m><sg><obl>
+bhojpuri	waraha	तरह	other analysis	-	waraha<post>	तरह<n><m><pl><nom> | तरह<n><m><sg><nom> | तरह<n><m><sg><obl>
+bhojpuri	wo	तो	other analysis	-	wU<prn><p2><sg><obl> | wo<bmm_avy>	तो<adv>
+bhojpuri	yaxyapi	यद्यपि	shared class	bmm_avy	yaxyapi<bmm_avy>	यद्यपि<cnjcoo>
+magahi	AKira	आखिर	shared class	adv	AKira<adj> | AKira<adv>	ākhir<adv>
+magahi	AgAmI	आगामी	other analysis	-	AgAmI<adj> | AgAmI<adv>	āgām<adj> | āgām<v><pres><s_p1>
+magahi	AgAmiau	आगामिअउ	other analysis	-	AgAmI<adv><bmm_emph1>	āgām<v><pres><s_p1><o_p2><low>
+magahi	AgAmio	आगामिओ	other analysis	-	AgAmI<adv><bmm_emph1>	āgām<v><pres><s_p1><o_p2><hi>
+magahi	AgAmiyo	आगामियो	other analysis	-	AgAmI<adv><bmm_emph1>	āgām<v><pres><s_p1><o_p2><hi>
+magahi	AgE	आगै	other analysis	-	Aga<n><f><pl><nom><bmm_p3><bmm_emph> | Aga<n><f><sg><nom><bmm_p3><bmm_emph> | Aga<n><f><sg><obl><bmm_p3><bmm_emph> | Age<adv><bmm_emph>	ā<v><fut><inf><o_p3><low>
+magahi	AgalE	आगलै	other analysis	-	AgalA<adv><bmm_emph>	āglai<v>
+magahi	Agalai	आगलइ	other analysis	-	Agala<adv><bmm_emph>	āglai<v>
+magahi	Agale	आगले	other analysis	-	AgalA<adv><bmm_emph>	āgle<v>
+magahi	Agarahe	आगरहे	other analysis	-	Agara<adv><bmm_emph>	āgraHe<v>
+magahi	Age	आगे	other analysis	-	Aga<n><f><pl><nom><bmm_p3><bmm_emph> | Aga<n><f><sg><nom><bmm_p3><bmm_emph> | Aga<n><f><sg><obl><bmm_p3><bmm_emph> | Age<adv> | Age<post>	ā<v><fut><inf> | āg<n><loc> | āg<n><obl> | āge<v><pres><inf>
+magahi	AgoM	आगों	other analysis	-	Age<adv><bmm_emph1> | Age<adv><bmm_emph>	ā<v><fut><s_p3><o_p2><hi> | āgo<v><pres><inf><o_p2><hi>
+magahi	AjE	आजै	other analysis	-	Aja<adv><bmm_emph>	āja<v><pres><s_p1>
+magahi	Aja	आज	shared class	adv	Aja<adv>	āj<adv> | āja<v><pres><inf>
+magahi	Ajai	आजइ	other analysis	-	AjI<n><f><sg><nom><bmm_p3><bmm_emph> | AjI<n><f><sg><obl><bmm_p3><bmm_emph> | Aja<adv><bmm_emph>	āja<v><pres><s_p1>
+magahi	Ajakala	आजकल	other analysis	-	Ajakala<adv>	āja<v><tv><perf>
+magahi	Ajawaka	आजतक	other analysis	-	Ajawaka<adv>	āja<v><pis><tv><inf> | āja<v><pis><tv><s_p2>
+magahi	Ajawakai	आजतकइ	other analysis	-	Ajawaka<adv><bmm_emph>	āja<v><pis><tv><inf><o_p3><low>
+magahi	Ajo	आजो	other analysis	-	Aja<adv><bmm_emph1>	ājo<v><pres><inf>
+magahi	Akarana	आकरन	other analysis	-	Akarana<adv>	ākar<v><pres><s_p3>
+magahi	Akaranai	आकरनइ	other analysis	-	Akarana<adv><bmm_emph>	ākar<v><pres><s_p3><o_p3><low>
+magahi	Amarana	आमरन	other analysis	-	Amarana<adj> | Amarana<adv>	āmar<v><pres><s_p3>
+magahi	Amaranai	आमरनइ	other analysis	-	Amarana<adj><bmm_emph> | Amarana<adv><bmm_emph>	āmar<v><pres><s_p3><o_p3><low>
+magahi	ApO	आपौ	other analysis	-	wU<prn><p2><nom><bmm_emph1><bmm_hon> | wU<prn><p2><obl><bmm_emph1><bmm_hon>	āpau<v><pres><inf>
+magahi	Apau	आपउ	other analysis	-	wU<prn><p2><nom><bmm_emph1><bmm_hon> | wU<prn><p2><obl><bmm_emph1><bmm_hon>	āpau<v><pres><inf>
+magahi	ArapArE	आरपारै	other analysis	-	ArapAra<adv><bmm_emph>	ārpār<v><pres><inf><o_p3><low>
+magahi	ArapAra	आरपार	other analysis	-	ArapAra<adv>	ārpār<v><pres><inf> | ārpār<v><pres><s_p2>
+magahi	ArapArai	आरपारइ	other analysis	-	ArapAra<adv><bmm_emph>	ārpār<v><pres><inf><o_p3><low>
+magahi	ArapAro	आरपारो	other analysis	-	ArapAra<adv><bmm_emph1>	ārpār<v><pres><inf><o_p2><hi> | ārpār<v><pres><s_p3>
+magahi	Aura	आउर	shared class	bmm_avy	Aura<bmm_avy>	āur<cnj>
+magahi	BAwe	भाते	other analysis	-	BAwe<adv>	bhāt<n><loc> | bhāt<n><obl>
+magahi	BI	भी	shared class	adv	BI<adv> | BI<bmm_avy>	bhī<adv>
+magahi	BIwara	भीतर	shared class	post	BIwara<adv> | BIwara<post>	bhītar<post>
+magahi	BUKe	भूखे	other analysis	-	BUKA<adj><m><bmm_emph> | BUKe<adv>	bhūkh<n><loc> | bhūkh<n><obl>
+magahi	Bale	भले	other analysis	-	BalA<adj><m><bmm_emph> | Bale<adv> | Bale<adv><bmm_emph>	bhale<adj>
+magahi	Bara	भर	other analysis	-	Bara<adj> | Bara<adv> | Bara<bmm_v> | Bara<bmm_v><p2><pl><bmm_e><bmm_e>	bhar<v><pres><inf> | bhar<v><pres><s_p2>
+magahi	Barai	भरइ	other analysis	-	BarA<adj><m><bmm_emph> | Bara<adj><bmm_emph> | Bara<adv><bmm_emph> | Bara<bmm_v><p3><sg><bmm_e><bmm_e>	bhar<v><pres><inf><o_p3><low>
+magahi	BarasakE	भरसकै	other analysis	-	Barasaka<adj><bmm_emph> | Barasaka<adv><bmm_emph>	bharsak<v><pres><inf><o_p3><low>
+magahi	Barasaka	भरसक	other analysis	-	Barasaka<adj> | Barasaka<adv>	bharsak<v><pres><inf> | bharsak<v><pres><s_p2>
+magahi	Barasakai	भरसकइ	other analysis	-	Barasaka<adj><bmm_emph> | Barasaka<adv><bmm_emph>	bharsak<v><pres><inf><o_p3><low>
+magahi	Barasako	भरसको	other analysis	-	Barasaka<adj><bmm_emph1> | Barasaka<adv><bmm_emph1>	bharsak<v><pres><inf><o_p2><hi> | bharsak<v><pres><s_p3>
+magahi	CamACama	छमाछम	other analysis	-	CamACama<adv>	chamācham<n><nom> | chamācham<n><obl>
+magahi	CamaCama	छमछम	other analysis	-	CamaCama<adv>	chamcham<n><nom> | chamcham<n><obl>
+magahi	Ese	ऐसे	other analysis	-	EsA<adj><m><bmm_emph> | EsA<adv><bmm_emph> | Esa<n><m><pl><nom><bmm_p3><bmm_emph> | Esa<n><m><sg><nom><bmm_p3><bmm_emph> | Esa<n><m><sg><obl><bmm_p3><bmm_emph> | Ese<adv> | Ese<adv><bmm_emph>	prn<prn><dem><man>
+magahi	JakAJakE	झकाझकै	other analysis	-	JakAJaka<adj><bmm_emph> | JakAJaka<adv><bmm_emph>	jhakājha<v><pres><tv><inf><o_p3><low> | jhakājhakai<v><pres><inf>
+magahi	JakAJaka	झकाझक	other analysis	-	JakAJaka<adj> | JakAJaka<adv>	jhakājha<v><pres><tv><inf> | jhakājha<v><pres><tv><s_p2>
+magahi	JakAJakahI	झकाझकही	other analysis	-	JakAJaka<adv><bmm_emph>	jhakājhakaH<v><pres><s_p1>
+magahi	JakAJakahi	झकाझकहि	other analysis	-	JakAJaka<adv><bmm_emph>	jhakājhakaH<v><pres><s_p1>
+magahi	JakAJakai	झकाझकइ	other analysis	-	JakAJaka<adj><bmm_emph> | JakAJaka<adv><bmm_emph>	jhakājha<v><pres><tv><inf><o_p3><low> | jhakājhakai<v><pres><inf>
+magahi	JakAJako	झकाझको	other analysis	-	JakAJaka<adj><bmm_emph1> | JakAJaka<adv><bmm_emph1>	jhakājha<v><pres><tv><inf><o_p2><hi> | jhakājha<v><pres><tv><s_p3>
+magahi	JamAJama	झमाझम	other analysis	-	JamAJama<adj> | JamAJama<adv>	jhamājha<v><pres><inf><o_p2><hi>
+magahi	KAlI	खाली	other analysis	-	KAlI<adj> | KAlI<adv>	khā<v><past><s_p1>
+magahi	KAliau	खालिअउ	other analysis	-	KAlI<adv><bmm_emph1>	khā<v><past><s_p1><o_p2><low>
+magahi	KAlio	खालिओ	other analysis	-	KAlI<adv><bmm_emph1>	khā<v><past><s_p1><o_p2><hi>
+magahi	KAliyo	खालियो	other analysis	-	KAlI<adv><bmm_emph1>	khā<v><past><s_p1><o_p2><hi>
+magahi	KAsakarahe	खासकरहे	other analysis	-	KAsakara<adv><bmm_emph>	khāsakraHe<v><pres><inf>
+magahi	KAwira	खातिर	other analysis	-	KAwira<adv> | KAwira<post>	khātir<n><nom> | khātir<n><obl>
+magahi	KUba	खूब	other analysis	-	KUba<adj> | KUba<adv> | KUba<bmm_avy>	khūb<adj>
+magahi	KuleAma	खुलेआम	other analysis	-	KuleAma<adv>	khule<v><pres><s_p2><o_p2><hi> | khuleā<v><pres><inf><o_p2><hi>
+magahi	Ora	और	shared class	bmm_avy	Ora<adj> | Ora<adv> | Ora<bmm_avy> | Ora<n><m><pl><nom><bmm_p3> | Ora<n><m><pl><obl><bmm_p3> | Ora<n><m><sg><nom><bmm_p3> | Ora<n><m><sg><obl><bmm_p3>	aur<cnj>
+magahi	ParaPara	फरफर	other analysis	-	ParaPara<adj> | ParaPara<adv> | ParaPara<n><m><pl><nom><bmm_p3> | ParaPara<n><m><sg><nom><bmm_p3> | ParaPara<n><m><sg><obl><bmm_p3>	pharphar<n><nom> | pharphar<n><obl>
+magahi	Pira	फिर	shared class	adv	Pira<adv> | Pira<bmm_avy> | Pira<bmm_v> | Pira<bmm_v><p2><pl><bmm_e><bmm_e>	phir<adv>
+magahi	TIka	ठीक	other analysis	-	TIka<adj> | TIka<adv> | TIka<bmm_avy>	ṭhīk<adj>
+magahi	U	ऊ	shared class	prn	u<prn><p3><pl><nom> | u<prn><p3><sg><nom>	prpers<prn><p3><sg><nom>
+magahi	Upara	ऊपर	shared class	adv	Upara<adv> | Upara<post>	ūpar<adv>
+magahi	WodZA	थोड़ा	shared class	adv	WodZA<adv>	thoṛā<adv>
+magahi	WodZe	थोड़े	other analysis	-	WodZA<adv><bmm_emph>	thoṛe<adj>
+magahi	XIre	धीरे	other analysis	-	XIre<adv> | XIre<adv><bmm_emph>	dhīre<adj>
+magahi	aBI	अभी	shared class	adv	aBI<adv>	abhī<adv>
+magahi	aba	अब	shared class	bmm_avy	aba<adv> | aba<bmm_avy> | aba<post>	ab<cnj> | prn<prn><dem><time>
+magahi	agara	अगर	shared class	bmm_avy	agara<adv> | agara<bmm_avy> | agara<bmm_v> | agara<bmm_v><p2><pl><bmm_e><bmm_e>	agar<cnj>
+magahi	alAve	अलावे	other analysis	-	alAvA<adv><bmm_emph>	alāwe<n><nom> | alāwe<n><obl>
+magahi	alaga	अलग	other analysis	-	alaga<adj> | alaga<adv>	alag<adj>
+magahi	apane	अपने	shared class	prn	apanA<adj><m><bmm_emph> | wU<prn><p2><obl><bmm_hon>	prn<prn><refl> | prn<prn><refl><att>
+magahi	are	अरे	shared class	bmm_avy	arA<n><f><pl><nom><bmm_p3><bmm_emph> | arA<n><f><sg><nom><bmm_p3><bmm_emph> | arA<n><f><sg><obl><bmm_p3><bmm_emph> | are<bmm_avy>	are<ij>
+magahi	asarAra	असरार	other analysis	-	asarAra<adv>	asarār<v><pres><inf> | asarār<v><pres><s_p2>
+magahi	asarArahe	असरारहे	other analysis	-	asarAra<adv><bmm_emph>	asarāraHe<v><pres><inf>
+magahi	asarArai	असरारइ	other analysis	-	asarAra<adv><bmm_emph>	asarār<v><pres><inf><o_p3><low>
+magahi	asarawai	असरतइ	other analysis	-	asarawa<adv><bmm_emph>	asar<v><pis><inf><o_p3><low>
+magahi	aura	अउर	shared class	bmm_avy	aura<adj> | aura<bmm_avy>	aur<cnj>
+magahi	bAbawa	बाबत	other analysis	-	bAbawa<adv>	bā<v><fut><inf><o_p3><hi> | bā<v><fut><s_p2><o_p3><hi> | bāba<v><pis><inf> | bāba<v><pis><s_p2> | bāba<v><pp> | bāba<v><pres><inf><o_p3><hi>
+magahi	bAbawai	बाबतइ	other analysis	-	bAbawa<adv><bmm_emph>	bāba<v><pis><inf><o_p3><low>
+magahi	bAhara	बाहर	shared class	post	bAhara<adv> | bAhara<post>	bāHar<post>
+magahi	bApa	बाप	other analysis	-	bApa<bmm_avy>	bāp<n><nom> | bāp<n><obl>
+magahi	bArI	बारी	other analysis	-	bArI<adv>	bār<adj>
+magahi	bAra	बार	other analysis	-	bAra<adv> | bAra<bmm_v> | bAra<bmm_v><p2><pl><bmm_e><bmm_e>	bār<n><nom> | bār<n><obl>
+magahi	bArabAra	बारबार	other analysis	-	bArabAra<adv>	bārbār<n><nom> | bārbār<n><obl>
+magahi	bArahE	बारहै	other analysis	-	bArahA<adv><bmm_emph> | bAraha<adj><bmm_emph>	bāraHa<v><pres><s_p1>
+magahi	bArahayE	बारहयै	other analysis	-	bArahA<adv><bmm_emph>	bāraHa<v><imp><inf><o_p3><low> | bāraHa<v><pres><s_p1><o_p3><low>
+magahi	bArahayO	बारहयौ	other analysis	-	bArahA<adv><bmm_emph1>	bāraHa<v><imp><inf><o_p2><low> | bāraHa<v><pres><s_p1><o_p2><low>
+magahi	bArahaye	बारहये	other analysis	-	bArahA<adv><bmm_emph>	bāraHa<v><imp><inf>
+magahi	bArahayo	बारहयो	other analysis	-	bArahA<adv><bmm_emph1>	bāraHa<v><imp><inf><o_p2><hi> | bāraHa<v><imp><s_p3> | bāraHa<v><pres><inf><o_p2><hi> | bāraHa<v><pres><s_p1><o_p2><hi>
+magahi	bArahe	बारहे	other analysis	-	bArahA<adv><bmm_emph> | bAraha<adj><pl><nom><bmm_emph> | bAraha<adj><pl><obl><bmm_emph>	bāraHe<v><pres><inf>
+magahi	bAre	बारे	other analysis	-	bAre<adv> | bAre<post>	bār<n><loc> | bār<n><obl> | bāre<n><nom> | bāre<n><obl>
+magahi	bAreka	बारेक	other analysis	-	bAreka<adv>	bāreka<v>
+magahi	bArekai	बारेकइ	other analysis	-	bAreka<adv><bmm_emph>	bārekai<v>
+magahi	bAxa	बाद	shared class	post	bAxa<adv> | bAxa<post>	bād<post>
+magahi	bAxahavAI	बादहवाई	other analysis	-	bAxahavAI<adv>	bādHawā<adj>
+magahi	bAxie	बादिए	other analysis	-	bAxa<adv><bmm_emph>	bādi<v><hab><obl> | bādi<v><pres><inf>
+magahi	bAxiye	बादिये	other analysis	-	bAxa<adv><bmm_emph>	bādi<v><imp><inf>
+magahi	bAxiyoM	बादियों	other analysis	-	bAxa<adv><bmm_emph1>	bādi<v><imp><s_p3><o_p2><hi>
+magahi	bIca	बीच	other analysis	-	bIca<adv> | bIca<post>	bīc<n><nom> | bīc<n><obl>
+magahi	bIcamabIca	बीचमबीच	other analysis	-	bIcamabIca<adv>	bīcmabīc<n><nom> | bīcmabīc<n><obl>
+magahi	bIsI	बीसी	other analysis	-	bIsI<adv>	bīs<adj>
+magahi	baDZAcaDZAkahe	बढ़ाचढ़ाकहे	other analysis	-	baDZAcaDZAke<adv><bmm_emph>	baṛhācaṛhākaH<v><hab><obl> | baṛhācaṛhākaH<v><pres><inf>
+magahi	baDZAcaDZAkahi	बढ़ाचढ़ाकहि	other analysis	-	baDZAcaDZAke<adv><bmm_emph>	baṛhācaṛhākaH<v><pres><s_p1>
+magahi	baDZAcaDZAkahiyo	बढ़ाचढ़ाकहियो	other analysis	-	baDZAcaDZAke<adv><bmm_emph1>	baṛhācaṛhākaH<v><pres><s_p1><o_p2><hi>
+magahi	baDZAcaDZAkahoM	बढ़ाचढ़ाकहों	other analysis	-	baDZAcaDZAke<adv><bmm_emph1>	baṛhācaṛhākaH<v><pres><s_p3><o_p2><hi>
+magahi	baDZAcaDZAkara	बढ़ाचढ़ाकर	other analysis	-	baDZAcaDZAkara<adv>	baṛhācaṛhākar<v><pres><inf> | baṛhācaṛhākar<v><pres><s_p2>
+magahi	baDZAcaDZAkarai	बढ़ाचढ़ाकरइ	other analysis	-	baDZAcaDZAkara<adv><bmm_emph>	baṛhācaṛhākar<v><pres><inf><o_p3><low>
+magahi	baDZAcaDZAke	बढ़ाचढ़ाके	other analysis	-	baDZAcaDZAke<adv> | baDZAcaDZAke<adv><bmm_emph>	baṛhācaṛhā<v><tv><hab><obl>
+magahi	baDZAcaDZAkoM	बढ़ाचढ़ाकों	other analysis	-	baDZAcaDZAke<adv><bmm_emph1>	baṛhācaṛhā<v><pres><tv><s_p3><o_p2><hi>
+magahi	baDZiyA	बढ़िया	other analysis	-	baDZiyA<adj> | baDZiyA<adv>	baṛh<n>
+magahi	baDZiyo	बढ़ियो	other analysis	-	baDZa<bmm_v><bmm_yale><bmm_yA><bmm_emph1> | baDZiyA<adj><bmm_emph1> | baDZiyA<adv><bmm_emph1>	baṛh<v><pres><s_p1><o_p2><hi>
+magahi	baKubI	बखुबी	other analysis	-	baKubI<adv>	bakhu<v><fut><s_p1>
+magahi	baKubiau	बखुबिअउ	other analysis	-	baKubI<adv><bmm_emph1>	bakhu<v><fut><s_p1><o_p2><low>
+magahi	baKubio	बखुबिओ	other analysis	-	baKubI<adv><bmm_emph1>	bakhu<v><fut><s_p1><o_p2><hi>
+magahi	baKubiyo	बखुबियो	other analysis	-	baKubI<adv><bmm_emph1>	bakhu<v><fut><s_p1><o_p2><hi>
+magahi	badZA	बड़ा	other analysis	-	badZA<adj><m> | badZA<adv>	baṛā<adj> | baṛā<v>
+magahi	badZI	बड़ी	other analysis	-	badZI<adj><f> | badZI<adv> | badZI<n><f><sg><nom><bmm_p3> | badZI<n><f><sg><obl><bmm_p3>	baṛ<adj>
+magahi	badZe	बड़े	other analysis	-	badZA<adj><m><bmm_emph> | badZA<adv><bmm_emph>	baṛ<n><loc> | baṛ<n><obl>
+magahi	bagala	बगल	other analysis	-	bagala<adv> | bagala<n><f><pl><nom><bmm_p3> | bagala<n><f><sg><nom><bmm_p3> | bagala<n><f><sg><obl><bmm_p3>	bag<v><past><inf> | bag<v><past><s_p2> | bag<v><perf>
+magahi	bagalai	बगलइ	other analysis	-	bagalI<n><f><sg><nom><bmm_p3><bmm_emph> | bagalI<n><f><sg><obl><bmm_p3><bmm_emph> | bagala<adv><bmm_emph> | bagala<n><f><pl><nom><bmm_p3><bmm_emph> | bagala<n><f><sg><nom><bmm_p3><bmm_emph> | bagala<n><f><sg><obl><bmm_p3><bmm_emph>	bag<v><past><inf><o_p3><low> | baglai<v><pres><inf>
+magahi	bagamela	बगमेल	other analysis	-	bagamela<adv>	bagme<v><past><inf> | bagme<v><past><s_p2>
+magahi	bagamelai	बगमेलइ	other analysis	-	bagamela<adv><bmm_emph>	bagme<v><past><inf><o_p3><low> | bagmelai<v><pres><inf>
+magahi	bahuwa	बहुत	shared class	adv	bahuwa<adj> | bahuwa<adv>	baHut<adv>
+magahi	bajAniba	बजानिब	other analysis	-	bajAniba<adv>	bajāni<v><fut><inf> | bajāni<v><fut><s_p2> | bajāniba<v><pres><inf>
+magahi	bajAnibai	बजानिबइ	other analysis	-	bajAniba<adv><bmm_emph>	bajāni<v><fut><inf><o_p3><low> | bajāniba<v><pres><s_p1>
+magahi	bajAyE	बजायै	other analysis	-	bajAya<adv><bmm_emph>	bajā<v><imp><inf><o_p3><low> | bajā<v><pres><s_p1><o_p3><low>
+magahi	bajAya	बजाय	other analysis	-	bajAya<adv>	bajā<v><imp><inf> | bajā<v><imp><s_p2> | bajā<v><pres><s_p1>
+magahi	bajAyai	बजायइ	other analysis	-	bajAya<adv><bmm_emph>	bajā<v><imp><inf><o_p3><low> | bajā<v><pres><s_p1><o_p3><low>
+magahi	bajAyo	बजायो	other analysis	-	bajAya<adv><bmm_emph1>	bajā<v><imp><inf><o_p2><hi> | bajā<v><imp><s_p3> | bajā<v><pres><inf><o_p2><hi> | bajā<v><pres><s_p1><o_p2><hi>
+magahi	bajai	बजइ	other analysis	-	baja<bmm_v><p3><sg><bmm_e><bmm_e> | baje<adv><bmm_emph>	baja<v><pres><s_p1>
+magahi	bajariyA	बजरिया	other analysis	-	bajariyA<adj> | bajariyA<adv> | bajariyA<n><f><sg><nom><bmm_p3> | bajariyA<n><f><sg><obl><bmm_p3>	bajar<adj> | bajariyā<n><nom> | bajariyā<n><obl>
+magahi	baje	बजे	other analysis	-	baje<adv>	baje<n><nom> | baje<n><obl>
+magahi	bajo	बजो	other analysis	-	baje<adv><bmm_emph1>	bajo<v><pres><inf>
+magahi	bakEyAz	बकैयाँ	other analysis	-	bakEyAz<adv>	bakai<v><imp><s_p2><o_p2><hi>
+magahi	bakEyoM	बकैयों	other analysis	-	bakEyAz<adv><bmm_emph1>	bakai<v><imp><s_p3><o_p2><hi>
+magahi	bakEyoz	बकैयोँ	other analysis	-	bakEyAz<adv><bmm_emph1>	bakai<v><imp><s_p3><o_p2><hi>
+magahi	balAwa	बलात	other analysis	-	balAwa<adv>	ba<v><past><s_p2><o_p3><hi>
+magahi	banAma	बनाम	other analysis	-	banAma<adv>	ba<v><pis><inf><o_p2><hi> | ban<v><pres><s_p2><o_p2><hi> | banā<v><pres><inf><o_p2><hi>
+magahi	barAha	बराह	other analysis	-	barAha<adv>	barāHa<v><pres><inf>
+magahi	barAhai	बराहइ	other analysis	-	barAha<adv><bmm_emph> | barAhe<adv><bmm_emph>	barāHa<v><pres><s_p1>
+magahi	basa	बस	other analysis	-	basa<adv> | basa<bmm_avy> | basa<bmm_v> | basa<bmm_v><p2><pl><bmm_e><bmm_e>	bas<adj>
+magahi	basarawe	बसरते	other analysis	-	basarawe<bmm_avy>	basar<v><pis><inf>
+magahi	bihAnE	बिहानै	other analysis	-	bihAna<adv><bmm_emph>	biH<v><pres><s_p3><o_p3><low>
+magahi	bihAnO	बिहानौ	other analysis	-	bihAna<adv><bmm_emph1>	biH<v><pres><s_p3><o_p2><low>
+magahi	bihAna	बिहान	other analysis	-	bihAna<adv>	biH<v><pres><s_p3>
+magahi	bihAno	बिहानो	other analysis	-	bihAna<adv><bmm_emph1>	biH<v><pres><s_p3><o_p2><hi>
+magahi	bihanai	बिहनइ	other analysis	-	bihAna<adv><bmm_emph>	biH<v><pres><s_p3><o_p3><low>
+magahi	bihanau	बिहनउ	other analysis	-	bihAna<adv><bmm_emph1>	biH<v><pres><s_p3><o_p2><low>
+magahi	binA	बिना	other analysis	-	binA<adj> | binA<adj><m> | binA<adv> | binA<bmm_v> | binA<bmm_v><p2><pl><bmm_e><bmm_e> | bina<bmm_v><p2><pl><bmm_e><bmm_e>	binā<post> | binā<v>
+magahi	bine	बिने	other analysis	-	binA<adj><m><bmm_emph> | binA<adv><bmm_emph>	bin<n><loc> | bin<n><obl>
+magahi	cAhai	चाहइ	other analysis	-	cAha<bmm_v><p3><sg><bmm_e><bmm_e> | cAhe<adv><bmm_emph>	cāH<v><pres><inf><o_p3><low>
+magahi	cAhe	चाहे	other analysis	-	cAhe<adv> | cAhe<bmm_avy>	cāH<v><hab><obl> | cāH<v><pres><inf>
+magahi	cAho	चाहो	other analysis	-	cAhe<adv><bmm_emph1>	cāH<v><pres><inf><o_p2><hi> | cāH<v><pres><s_p3>
+magahi	cUkI	चूकी	other analysis	-	cUkI<bmm_avy>	cūk<adj>
+magahi	ca	च	other analysis	-	ca<bmm_avy>	ca<v><pres><inf>
+magahi	caDZawai	चढ़तइ	other analysis	-	caDZa<bmm_v><bmm_wa1><bmm_wA_huA><bmm_emph> | caDZa<bmm_v><bmm_wai1><bmm_wA_huA><bmm_rdp> | caDZa<bmm_v><bmm_wai><bmm_we_hI><bmm_emph> | caDZa<bmm_v><fut><p3><f><sg><bmm_gA><bmm_gA> | caDZa<bmm_v><fut><p3><m><sg><bmm_gA><bmm_gA> | caDZawe<adv><bmm_emph>	caṛh<v><pis><inf><o_p3><low>
+magahi	caDZawe	चढ़ते	other analysis	-	caDZawe<adv>	caṛh<v><pis><inf>
+magahi	caDZawo	चढ़तो	other analysis	-	caDZa<bmm_v><bmm_wai><bmm_we_hI><bmm_emph> | caDZa<bmm_v><fut><p3><f><sg><bmm_gA><bmm_gA> | caDZa<bmm_v><fut><p3><m><sg><bmm_gA><bmm_gA> | caDZawe<adv><bmm_emph1>	caṛh<v><pis><inf><o_p2><hi> | caṛh<v><pis><s_p3>
+magahi	cakAcaka	चकाचक	other analysis	-	cakAcaka<adj> | cakAcaka<adv>	cakāca<v><pres><tv><inf> | cakāca<v><pres><tv><s_p2>
+magahi	cakAcakahI	चकाचकही	other analysis	-	cakAcaka<adv><bmm_emph>	cakācakaH<v><pres><s_p1>
+magahi	cakAcakahi	चकाचकहि	other analysis	-	cakAcaka<adv><bmm_emph>	cakācakaH<v><pres><s_p1>
+magahi	cakAcakai	चकाचकइ	other analysis	-	cakAcaka<adj><bmm_emph> | cakAcaka<adv><bmm_emph>	cakāca<v><pres><tv><inf><o_p3><low> | cakācakai<v><pres><inf>
+magahi	cato	चटो	other analysis	-	catA<adj><m><bmm_emph1> | cata<adv><bmm_emph1>	caṭo<v><pres><inf>
+magahi	catoM	चटों	other analysis	-	cata<adv><bmm_emph1>	caṭo<v><pres><inf><o_p2><hi>
+magahi	cupa	चुप	other analysis	-	cupa<adj> | cupa<adv>	cup<adj>
+magahi	e	ए	shared class	prn	e<bmm_avy> | i<prn><p3><pl><nom> | i<prn><p3><sg><obl>	prn<prn><dem> | prn<prn><dem><att>
+magahi	ehI	एही	other analysis	-	i<prn><p3><sg><obl><bmm_emph>	eHī<n><nom> | eHī<n><obl>
+magahi	ehIpara	एहीपर	other analysis	-	i<prn><p3><sg><obl><bmm_para><bmm_para><bmm_emph>	eHīpar<v>
+magahi	ekaXo	एकधो	other analysis	-	ekaXA<adv><bmm_emph1>	ekadho<v><pres><inf>
+magahi	ekabAra	एकबार	other analysis	-	ekabAra<adv>	ekbār<n><nom> | ekbār<n><obl>
+magahi	ekajuta	एकजुट	other analysis	-	ekajuta<adj> | ekajuta<adv> | ekajuta<n><m><pl><nom><bmm_p3> | ekajuta<n><m><sg><nom><bmm_p3> | ekajuta<n><m><sg><obl><bmm_p3>	ekajuṭ<v><pres><inf> | ekajuṭ<v><pres><s_p2>
+magahi	ekajutai	एकजुटइ	other analysis	-	ekajuta<adj><bmm_emph> | ekajuta<adv><bmm_emph> | ekajuta<n><m><pl><nom><bmm_p3><bmm_emph> | ekajuta<n><m><sg><nom><bmm_p3><bmm_emph> | ekajuta<n><m><sg><obl><bmm_p3><bmm_emph>	ekajuṭ<v><pres><inf><o_p3><low>
+magahi	ekara	एकर	shared class	prn	ekara<n><m><pl><nom><bmm_p3> | ekara<n><m><sg><nom><bmm_p3> | ekara<n><m><sg><obl><bmm_p3> | i<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl> | i<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg> | i<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl> | i<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg> | i<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl> | i<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg> | i<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl> | i<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg>	prn<prn><dem><gen> | prpers<prn><prx><p3><sg><gen>
+magahi	ekawaraPa	एकतरफ	other analysis	-	ekawaraPa<adv>	ektaraph<n><nom> | ektaraph<n><obl>
+magahi	ekaxA	एकदा	other analysis	-	ekaxA<adv>	ekdā<n><nom> | ekdā<n><obl>
+magahi	ekaxama	एकदम	other analysis	-	ekaxama<adv> | ekaxama<bmm_avy>	ekdam<n><nom> | ekdam<n><obl> | ekdama<n><nom> | ekdama<n><obl>
+magahi	ekaxe	एकदे	other analysis	-	ekaxA<adv><bmm_emph>	ekade<v><pres><inf>
+magahi	ewanA	एतना	other analysis	-	ewanA<bmm_avy>	etnā<n><nom> | etnā<n><obl> | prn<prn><dem><quant>
+magahi	galIgalI	गलीगली	other analysis	-	galIgalI<adv>	galīgalī<n><nom> | galīgalī<n><obl>
+magahi	go	गो	other analysis	-	go<adv>	go<det> | go<v><pres><inf>
+magahi	goe	गोए	other analysis	-	go<adv><bmm_emph> | goA<n><m><sg><nom><bmm_p3><bmm_emph> | goA<n><m><sg><obl><bmm_p3><bmm_emph>	go<v><hab><obl> | go<v><pres><inf>
+magahi	goki	गोकि	other analysis	-	goki<adv>	go<v><pres><tv><s_p1>
+magahi	gokiai	गोकिअइ	other analysis	-	goki<adv><bmm_emph>	go<v><pres><tv><s_p1><o_p3><low>
+magahi	gokiau	गोकिअउ	other analysis	-	goki<adv><bmm_emph1>	go<v><pres><tv><s_p1><o_p2><low>
+magahi	gokio	गोकिओ	other analysis	-	goki<adv><bmm_emph1>	go<v><pres><tv><s_p1><o_p2><hi>
+magahi	gokiyo	गोकियो	other analysis	-	goki<adv><bmm_emph1>	go<v><pres><tv><s_p1><o_p2><hi>
+magahi	goyA	गोया	other analysis	-	goyA<adv> | goyA<bmm_avy> | goyA<n><m><sg><nom><bmm_p3> | goyA<n><m><sg><obl><bmm_p3>	go<v><imp><s_p2>
+magahi	goyE	गोयै	other analysis	-	goyA<adv><bmm_emph> | goyA<n><m><sg><nom><bmm_p3><bmm_emph> | goyA<n><m><sg><obl><bmm_p3><bmm_emph> | goya<n><m><pl><nom><bmm_p3><bmm_emph> | goya<n><m><sg><nom><bmm_p3><bmm_emph> | goya<n><m><sg><obl><bmm_p3><bmm_emph>	go<v><imp><inf><o_p3><low> | go<v><pres><s_p1><o_p3><low>
+magahi	goyO	गोयौ	other analysis	-	goyA<adv><bmm_emph1> | goyA<n><m><sg><nom><bmm_p3><bmm_emph1> | goyA<n><m><sg><obl><bmm_p3><bmm_emph1> | goya<n><m><pl><nom><bmm_p3><bmm_emph1> | goya<n><m><sg><nom><bmm_p3><bmm_emph1> | goya<n><m><sg><obl><bmm_p3><bmm_emph1>	go<v><imp><inf><o_p2><low> | go<v><pres><s_p1><o_p2><low>
+magahi	goyayE	गोययै	other analysis	-	goyA<adv><bmm_emph>	go<v><imp><s_p1><o_p3><low>
+magahi	goyayO	गोययौ	other analysis	-	goyA<adv><bmm_emph1>	go<v><imp><s_p1><o_p2><low>
+magahi	goyayo	गोययो	other analysis	-	goyA<adv><bmm_emph1>	go<v><imp><inf><o_p2><hi> | go<v><imp><s_p1><o_p2><hi> | go<v><imp><s_p2><o_p2><hi> | go<v><pres><s_p1><o_p2><hi>
+magahi	goye	गोये	other analysis	-	go<adv><bmm_emph> | goyA<adv><bmm_emph> | goyA<n><m><sg><nom><bmm_p3><bmm_emph> | goyA<n><m><sg><obl><bmm_p3><bmm_emph> | goya<n><m><pl><nom><bmm_p3><bmm_emph> | goya<n><m><sg><nom><bmm_p3><bmm_emph> | goya<n><m><sg><obl><bmm_p3><bmm_emph>	go<v><imp><inf>
+magahi	goyo	गोयो	other analysis	-	goyA<adv><bmm_emph1> | goyA<n><m><sg><nom><bmm_p3><bmm_emph1> | goyA<n><m><sg><obl><bmm_p3><bmm_emph1> | goya<n><m><pl><nom><bmm_p3><bmm_emph1> | goya<n><m><sg><nom><bmm_p3><bmm_emph1> | goya<n><m><sg><obl><bmm_p3><bmm_emph1>	go<v><imp><inf><o_p2><hi> | go<v><imp><s_p3> | go<v><pres><inf><o_p2><hi> | go<v><pres><s_p1><o_p2><hi>
+magahi	hA	हा	other analysis	-	hA<bmm_avy>	<aux><v><pres><inf> | <aux><v><pres><s_p2>
+magahi	hAM	हां	shared class	adv	hAM<adv> | hAM<bmm_avy>	<aux><v><pres><inf><o_p2><hi> | <aux><v><pres><s_p2><o_p2><hi> | Hāṃ<adv>
+magahi	hAli	हालि	other analysis	-	hAli<adv>	<aux><v><past><s_p1>
+magahi	hAliai	हालिअइ	other analysis	-	hAli<adv><bmm_emph> | hAliyA<adj><bmm_emph>	<aux><v><past><s_p1><o_p3><low>
+magahi	hAliau	हालिअउ	other analysis	-	hAli<adv><bmm_emph1> | hAliyA<adj><bmm_emph1>	<aux><v><past><s_p1><o_p2><low>
+magahi	hAlio	हालिओ	other analysis	-	hAli<adv><bmm_emph1> | hAliyA<adj><bmm_emph1>	<aux><v><past><s_p1><o_p2><hi>
+magahi	hAliyo	हालियो	other analysis	-	hAli<adv><bmm_emph1> | hAliyA<adj><bmm_emph1> | hAliyA<adv><bmm_emph1>	<aux><v><past><s_p1><o_p2><hi>
+magahi	hAsilE	हासिलै	other analysis	-	hAsila<adj><bmm_emph> | hAsila<adv><bmm_emph>	Hāsi<v><past><inf><o_p3><low> | Hāsilai<v><pres><inf>
+magahi	hAsila	हासिल	other analysis	-	hAsila<adj> | hAsila<adv>	Hāsi<v><past><inf> | Hāsi<v><past><s_p2>
+magahi	hAsilai	हासिलइ	other analysis	-	hAsila<adj><bmm_emph> | hAsila<adv><bmm_emph>	Hāsi<v><past><inf><o_p3><low> | Hāsilai<v><pres><inf>
+magahi	hAsilo	हासिलो	other analysis	-	hAsila<adj><bmm_emph1> | hAsila<adv><bmm_emph1>	Hāsi<v><past><inf><o_p2><hi> | Hāsi<v><past><s_p3>
+magahi	hAya	हाय	other analysis	-	hAya<bmm_avy>	<aux><v><pres><s_p1>
+magahi	hAz	हाँ	other analysis	-	hAz<bmm_avy>	<aux><v><pres><inf><o_p2><hi> | <aux><v><pres><s_p2><o_p2><hi> | Hāṃ<adv>
+magahi	hI	ही	other analysis	-	hI<bmm_avy> | ha<bmm_v><p2><sg><bmm_hE><bmm_hE>	<aux><v><pres><s_p1>
+magahi	hIM	हीं	other analysis	-	hIM<bmm_avy>	<aux><v><pres><s_p1><o_p2><hi>
+magahi	hama	हम	shared class	prn	hama<prn><p1><pl><nom> | hama<prn><p1><pl><obl> | hama<prn><p1><sg><nom> | hama<prn><p1><sg><obl>	<aux><v><pres><inf><o_p2><hi> | <aux><v><pres><s_p2><o_p2><hi> | prpers<prn><p1><sg><nom>
+magahi	hamahIM	हमहीं	shared class	prn	hama<prn><p1><pl><nom><bmm_emph>	prpers<prn><p1><pl>
+magahi	hamanI	हमनी	other analysis	-	hama<prn><p1><pl><nom> | hama<prn><p1><pl><obl>	Hamanī<n><nom> | Hamanī<n><obl>
+magahi	hamanIpara	हमनीपर	other analysis	-	hama<prn><p1><pl><obl><bmm_para><bmm_para>	Hamanīpar<v>
+magahi	hamarA	हमरा	shared class	prn	hama<prn><p1><sg><obl>	prpers<prn><p1><sg><obl>
+magahi	hamare	हमरे	shared class	prn	hama<prn><p1><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl><bmm_emph> | hama<prn><p1><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg><bmm_emph> | hama<prn><p1><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl><bmm_emph> | hama<prn><p1><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg><bmm_emph> | hama<prn><p1><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl><bmm_emph> | hama<prn><p1><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg><bmm_emph> | hama<prn><p1><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl><bmm_emph> | hama<prn><p1><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg><bmm_emph> | hama<prn><p1><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl><bmm_emph> | hama<prn><p1><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg><bmm_emph> | hama<prn><p1><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl><bmm_emph> | hama<prn><p1><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg><bmm_emph> | hama<prn><p1><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl><bmm_emph> | hama<prn><p1><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg><bmm_emph> | hama<prn><p1><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl><bmm_emph> | hama<prn><p1><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg><bmm_emph>	prpers<prn><p1><sg><gen>
+magahi	hamaro	हमरो	shared class	prn	hama<prn><p1><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl><bmm_emph1> | hama<prn><p1><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg><bmm_emph1> | hama<prn><p1><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl><bmm_emph1> | hama<prn><p1><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg><bmm_emph1> | hama<prn><p1><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl><bmm_emph1> | hama<prn><p1><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg><bmm_emph1> | hama<prn><p1><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl><bmm_emph1> | hama<prn><p1><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg><bmm_emph1>	prpers<prn><p1><sg><obl>
+magahi	hara	हर	other analysis	-	hara<adj> | hara<adv> | hara<bmm_v> | hara<bmm_v><p2><pl><bmm_e><bmm_e> | hara<n><m><pl><nom><bmm_p3> | hara<n><m><sg><nom><bmm_p3> | hara<n><m><sg><obl><bmm_p3>	Har<det> | Har<n><nom> | Har<n><obl>
+magahi	harabAra	हरबार	other analysis	-	harabAra<adv>	Harbār<n><nom> | Harbār<n><obl>
+magahi	harajagaha	हरजगह	other analysis	-	harajagaha<adv> | harajagaha<n><m><pl><nom><bmm_p3> | harajagaha<n><m><sg><nom><bmm_p3> | harajagaha<n><m><sg><obl><bmm_p3>	HarjagaH<n><nom> | HarjagaH<n><obl>
+magahi	harasAla	हरसाल	other analysis	-	harasA<bmm_v><bmm_ba><bmm_nA> | harasAla<adv> | harasAla<n><m><pl><nom><bmm_p3> | harasAla<n><m><sg><nom><bmm_p3> | harasAla<n><m><sg><obl><bmm_p3>	Harsāl<n><nom> | Harsāl<n><obl>
+magahi	harasamaya	हरसमय	other analysis	-	harasamaya<adv>	Harsamay<n><nom> | Harsamay<n><obl>
+magahi	harawaraPa	हरतरफ	other analysis	-	harawaraPa<adv>	Hartaraph<n><nom> | Hartaraph<n><obl>
+magahi	haraxama	हरदम	other analysis	-	haraxama<adv>	Hardam<n><nom> | Hardam<n><obl> | Hardama<n><nom> | Hardama<n><obl>
+magahi	haraxina	हरदिन	other analysis	-	haraxina<adj> | haraxina<adv>	Hardin<n><nom> | Hardin<n><obl>
+magahi	hare	हरे	other analysis	-	harA<adj><m><bmm_emph> | harA<n><m><sg><nom><bmm_p3><bmm_emph> | harA<n><m><sg><obl><bmm_p3><bmm_emph> | hara<n><m><pl><nom><bmm_p3><bmm_emph> | hara<n><m><sg><nom><bmm_p3><bmm_emph> | hara<n><m><sg><obl><bmm_p3><bmm_emph> | hare<bmm_avy>	Har<n><loc> | Har<n><obl>
+magahi	hareka	हरेक	other analysis	-	hareka<adj> | hareka<adv>	Hareka<v>
+magahi	he	हे	shared class	bmm_avy	he<bmm_avy>	He<ij>
+magahi	hi	हि	other analysis	-	hi<adv>	<aux><v><pres><s_p1>
+magahi	hiai	हिअइ	other analysis	-	hi<adv><bmm_emph>	<aux><v><pres><s_p1><o_p3><low>
+magahi	hiau	हिअउ	other analysis	-	hi<adv><bmm_emph1>	<aux><v><pres><s_p1><o_p2><low>
+magahi	hio	हिओ	other analysis	-	hi<adv><bmm_emph1>	<aux><v><pres><s_p1><o_p2><hi>
+magahi	hiyai	हियइ	other analysis	-	ha<bmm_v><p1><pl><bmm_hE><bmm_hE> | hi<adv><bmm_emph>	<aux><v><past><perf>
+magahi	hiyo	हियो	other analysis	-	hi<adv><bmm_emph1>	<aux><v><pres><s_p1><o_p2><hi>
+magahi	i	इ	shared class	prn	i<prn><p3><bmm_dexis> | i<prn><p3><sg><nom> | i<prn><p3><sg><obl>	prpers<prn><prx><p3><sg><nom>
+magahi	ihAM	इहां	other analysis	-	ihAM<post>	iHāṃ<adv>
+magahi	ihAz	इहाँ	other analysis	-	ihAz<post>	iHāṃ<adv>
+magahi	ina	इन	other analysis	-	i<prn><p3><pl><obl>	in<url>
+magahi	inakara	इनकर	shared class	prn	i<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl> | i<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg> | i<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl> | i<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg> | i<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl> | i<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg> | i<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl> | i<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg>	prpers<prn><prx><p3><sg><gen><hi>
+magahi	jAniba	जानिब	other analysis	-	jAniba<adv>	jāni<v><fut><inf> | jāni<v><fut><s_p2> | jāniba<v><pres><inf>
+magahi	jAnibai	जानिबइ	other analysis	-	jAna<bmm_v><fut><bmm_gA><bmm_gA><bmm_emph> | jAniba<adv><bmm_emph>	jāni<v><fut><inf><o_p3><low> | jāniba<v><pres><s_p1>
+magahi	jAno	जानो	other analysis	-	jAno<adv>	jān<v><pres><inf><o_p2><hi> | jān<v><pres><s_p3>
+magahi	jE	जै	other analysis	-	jE<bmm_avy>	ja<v><pres><s_p1>
+magahi	jEsana	जैसन	other analysis	-	jEsana<post>	jaisan<n><nom> | jaisan<n><obl>
+magahi	jEse	जैसे	other analysis	-	jEsA<adj><m><bmm_emph> | jEsA<adv><bmm_emph> | jEse<adv>	prn<prn><rel><man>
+magahi	jI	जी	other analysis	-	jI<bmm_avy> | jI<bmm_v>	jī<post>
+magahi	jaba	जब	other analysis	-	jaba<adv> | jaba<bmm_avy>	ja<v><fut><inf> | ja<v><fut><s_p2> | jaba<v><pres><inf> | prn<prn><rel><time>
+magahi	jabai	जबइ	other analysis	-	jaba<adv><bmm_emph>	ja<v><fut><inf><o_p3><low> | jaba<v><pres><s_p1>
+magahi	jabajabE	जबजबै	other analysis	-	jabajaba<adv><bmm_emph>	jabaja<v><fut><inf><o_p3><low> | jabajaba<v><pres><s_p1>
+magahi	jabajaba	जबजब	other analysis	-	jabajaba<adv>	jabaja<v><fut><inf> | jabaja<v><fut><s_p2> | jabajaba<v><pres><inf>
+magahi	jabajabai	जबजबइ	other analysis	-	jabajaba<adv><bmm_emph>	jabaja<v><fut><inf><o_p3><low> | jabajaba<v><pres><s_p1>
+magahi	jabajabo	जबजबो	other analysis	-	jabajaba<adv><bmm_emph1>	jabaja<v><fut><inf><o_p2><hi> | jabaja<v><fut><s_p3> | jabajabo<v><pres><inf>
+magahi	jabakI	जबकी	other analysis	-	jabakI<bmm_avy>	ja<v><fut><tv><s_p1> | jaba<v><pres><tv><s_p1>
+magahi	jabaki	जबकि	other analysis	-	jabaki<adv> | jabaki<bmm_avy>	ja<v><fut><tv><s_p1> | jaba<v><pres><tv><s_p1>
+magahi	jabakiai	जबकिअइ	other analysis	-	jabaki<adv><bmm_emph>	ja<v><fut><tv><s_p1><o_p3><low> | jaba<v><pres><tv><s_p1><o_p3><low>
+magahi	jabakiau	जबकिअउ	other analysis	-	jabaki<adv><bmm_emph1>	ja<v><fut><tv><s_p1><o_p2><low> | jaba<v><pres><tv><s_p1><o_p2><low>
+magahi	jabakio	जबकिओ	other analysis	-	jabaki<adv><bmm_emph1>	ja<v><fut><tv><s_p1><o_p2><hi> | jaba<v><pres><tv><s_p1><o_p2><hi>
+magahi	jabakiyo	जबकियो	other analysis	-	jabaki<adv><bmm_emph1>	ja<v><fut><tv><s_p1><o_p2><hi> | jaba<v><pres><tv><s_p1><o_p2><hi>
+magahi	jabawaka	जबतक	other analysis	-	jabawaka<bmm_avy>	jaba<v><pis><tv><inf> | jaba<v><pis><tv><s_p2>
+magahi	jagaha	जगह	other analysis	-	jagaha<adv>	jagaH<n><nom> | jagaH<n><obl>
+magahi	jagahajagaha	जगहजगह	other analysis	-	jagahajagaha<adv>	jagaHjagaH<n><nom> | jagaHjagaH<n><obl>
+magahi	jahAM	जहां	other analysis	-	jahAM<adv>	prn<prn><rel><pla>
+magahi	jahAz	जहाँ	other analysis	-	jahAz<adv>	prn<prn><rel><pla>
+magahi	jaisana	जइसन	other analysis	-	jaisA<post><f><pl><nom><bmm_kA><bmm_kA> | jaisA<post><f><pl><obl><bmm_kA><bmm_kA> | jaisA<post><f><sg><nom><bmm_kA><bmm_kA> | jaisA<post><f><sg><obl><bmm_kA><bmm_kA> | jaisA<post><m><pl><nom><bmm_kA><bmm_kA> | jaisA<post><m><pl><obl><bmm_kA><bmm_kA> | jaisA<post><m><sg><nom><bmm_kA><bmm_kA> | jaisA<post><m><sg><obl><bmm_kA><bmm_kA>	jaisan<n><nom> | jaisan<n><obl>
+magahi	jalaxI	जलदी	other analysis	-	jalaxI<adv>	jaldī<n><nom> | jaldī<n><obl>
+magahi	jamakara	जमकर	other analysis	-	jamakara<adv>	jamkar<v> | jamkar<v><pres><inf> | jamkar<v><pres><s_p2>
+magahi	jamakarai	जमकरइ	other analysis	-	jamakara<adv><bmm_emph>	jamkar<v><pres><inf><o_p3><low>
+magahi	janau	जनउ	other analysis	-	janau<adv>	jan<v><pres><inf><o_p2><low>
+magahi	jarUrI	जरूरी	other analysis	-	jarUrI<adj> | jarUrI<adv>	jarūrī<v><pres><inf>
+magahi	jarUra	जरूर	other analysis	-	jarUra<adv> | jarUra<bmm_avy>	jarūra<v><pres><inf>
+magahi	jarUrai	जरूरइ	other analysis	-	jarUra<adv><bmm_emph>	jarūra<v><pres><s_p1>
+magahi	jauna	जउन	other analysis	-	jauna<bmm_avy> | je<prn><p3><pl><obl> | je<prn><p3><sg><obl>	ja<v><pres><inf><o_p2><low>
+magahi	jaya	जय	other analysis	-	jaya<bmm_avy>	ja<v><imp><inf> | ja<v><imp><s_p2> | ja<v><pres><s_p1>
+magahi	je	जे	shared class	prn	je<bmm_avy> | je<prn><p3><pl><nom> | je<prn><p3><pl><obl> | je<prn><p3><sg><nom> | je<prn><p3><sg><obl>	prn<prn><rel> | prn<prn><rel><att>
+magahi	jekara	जेकर	shared class	prn	je<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl> | je<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg> | je<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl> | je<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg> | je<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl> | je<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg> | je<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl> | je<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg>	prn<prn><rel><gen>
+magahi	jo	जो	other analysis	-	jo<bmm_avy>	jo<v><pres><inf>
+magahi	joki	जोकि	other analysis	-	joki<bmm_avy>	jo<v><pres><tv><s_p1>
+magahi	jorAjorI	जोराजोरी	other analysis	-	jorAjorI<adv>	jorājor<v><pres><s_p1>
+magahi	jorAjoriau	जोराजोरिअउ	other analysis	-	jorAjorI<adv><bmm_emph1>	jorājor<v><pres><s_p1><o_p2><low>
+magahi	jorAjorio	जोराजोरिओ	other analysis	-	jorAjorI<adv><bmm_emph1>	jorājor<v><pres><s_p1><o_p2><hi>
+magahi	jorAjoriyo	जोराजोरियो	other analysis	-	jorAjorI<adv><bmm_emph1>	jorājor<v><pres><s_p1><o_p2><hi>
+magahi	kAhe	काहे	other analysis	-	kAhe<adv>	kāHe<n><nom> | kāHe<n><obl>
+magahi	kAhekara	काहेकर	other analysis	-	kAhekara<adv>	kāHekar<v>
+magahi	kAnai	कानइ	other analysis	-	kAnA<adj><m><bmm_emph> | kAne<adv><bmm_emph>	kānai<n><nom> | kānai<n><obl>
+magahi	kAne	काने	other analysis	-	kAnA<adj><m><bmm_emph> | kAne<adv>	kān<n><loc> | kān<n><obl>
+magahi	kAnie	कानिए	other analysis	-	kAne<adv><bmm_emph>	kāni<v><hab><obl> | kāni<v><pres><inf>
+magahi	kAniye	कानिये	other analysis	-	kAne<adv><bmm_emph>	kāni<v><imp><inf> | kāniy<v><hab><obl> | kāniy<v><pres><inf>
+magahi	kAraNa	कारण	other analysis	-	kAraNa<adv> | kAraNa<post>	kārṇa<n><nom> | kārṇa<n><obl>
+magahi	kArana	कारन	other analysis	-	kArana<adv> | kArana<post>	kār<v><pres><s_p3>
+magahi	kAranai	कारनइ	other analysis	-	kArana<adv><bmm_emph>	kār<v><pres><s_p3><o_p3><low>
+magahi	kAwara	कातर	other analysis	-	kAwara<adj> | kAwara<adv>	kātar<n><nom> | kātar<n><obl>
+magahi	kEsAi	कैसाइ	other analysis	-	kEsA<adv><bmm_emph>	kaisā<v><pres><s_p1>
+magahi	kEsE	कैसै	other analysis	-	kEsA<adv><bmm_emph>	kais<v><pres><inf><o_p3><low>
+magahi	kEsO	कैसौ	other analysis	-	kEsA<adv><bmm_emph1>	kais<v><pres><inf><o_p2><low>
+magahi	kEsayE	कैसयै	other analysis	-	kEsA<adv><bmm_emph>	kais<v><imp><inf><o_p3><low> | kais<v><pres><s_p1><o_p3><low>
+magahi	kEsayO	कैसयौ	other analysis	-	kEsA<adv><bmm_emph1>	kais<v><imp><inf><o_p2><low> | kais<v><pres><s_p1><o_p2><low>
+magahi	kEsaye	कैसये	other analysis	-	kEsA<adv><bmm_emph>	kais<v><imp><inf>
+magahi	kEsayo	कैसयो	other analysis	-	kEsA<adv><bmm_emph1>	kais<v><imp><inf><o_p2><hi> | kais<v><imp><s_p3> | kais<v><pres><inf><o_p2><hi> | kais<v><pres><s_p1><o_p2><hi> | kais<v><pres><s_p2><o_p2><hi>
+magahi	kEse	कैसे	other analysis	-	kEsA<adv><bmm_emph> | kEse<adv><bmm_emph>	kais<v><hab><obl> | kais<v><pres><inf> | prn<prn><itg><man>
+magahi	kEso	कैसो	other analysis	-	kEsA<adv><bmm_emph1>	kais<v><pres><inf><o_p2><hi> | kais<v><pres><s_p3>
+magahi	kEsoM	कैसों	other analysis	-	kEse<adv><bmm_emph1>	kais<v><pres><s_p3><o_p2><hi>
+magahi	kI	की	other analysis	-	kI<adv> | kI<bmm_avy>	kī<post>
+magahi	kOna	कौन	other analysis	-	kOna<bmm_avy>	prn<prn><indef><attr>
+magahi	kaBI	कभी	shared class	adv	kaBI<adv>	kabhī<adv>
+magahi	kaba	कब	other analysis	-	kaba<adv>	prn<prn><itg><time>
+magahi	kahAM	कहां	other analysis	-	kahAM<adv>	kaH<v><pres><s_p2><o_p2><hi> | kaHā<v><pres><inf><o_p2><hi> | prn<prn><itg><pla>
+magahi	kahAz	कहाँ	other analysis	-	kahAz<adv>	kaH<v><pres><s_p2><o_p2><hi> | kaHā<v><pres><inf><o_p2><hi> | prn<prn><itg><pla>
+magahi	kahIM	कहीं	other analysis	-	kahIM<adv> | kaha<bmm_v><p1><pl><bmm_e><bmm_e> | kaha<bmm_v><p1><sg><bmm_e><bmm_e> | kaha<bmm_v><p2><sg><bmm_e><bmm_e><bmm_hon> | kara<bmm_v><p1><f><pl><bmm_ilA><bmm_wA_hE> | kara<bmm_v><p1><f><sg><bmm_ilA><bmm_wA_hE> | kara<bmm_v><p1><m><pl><bmm_ilA><bmm_wA_hE> | kara<bmm_v><p1><m><sg><bmm_ilA><bmm_wA_hE> | kara<bmm_v><p2><f><pl><bmm_ilA><bmm_wA_hE> | kara<bmm_v><p2><f><sg><bmm_ilA><bmm_wA_hE> | kara<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | kara<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | kara<bmm_v><p3><f><pl><bmm_ilA><bmm_wA_hE> | kara<bmm_v><p3><f><sg><bmm_ilA><bmm_wA_hE> | kara<bmm_v><p3><m><pl><bmm_ilA><bmm_wA_hE> | kara<bmm_v><p3><m><sg><bmm_ilA><bmm_wA_hE>	kaH<v><pres><s_p1><o_p2><hi>
+magahi	kahaz	कहँ	other analysis	-	kahaz<adv>	kaH<v><pres><inf><o_p2><hi> | kaH<v><pres><s_p2><o_p2><hi>
+magahi	kahoM	कहों	other analysis	-	kahAM<adv><bmm_emph1> | kahAz<adv><bmm_emph1>	kaH<v><pres><s_p3><o_p2><hi>
+magahi	kahoz	कहोँ	other analysis	-	kahAM<adv><bmm_emph1> | kahAz<adv><bmm_emph1>	kaH<v><pres><s_p3><o_p2><hi>
+magahi	kaisE	कइसै	other analysis	-	kaisA<adv><bmm_emph>	kais<v><pres><inf><o_p3><low>
+magahi	kaisO	कइसौ	other analysis	-	kaisA<adv><bmm_emph1>	kais<v><pres><inf><o_p2><low>
+magahi	kaisai	कइसइ	other analysis	-	kaise<adv><bmm_emph>	kais<v><pres><inf><o_p3><low>
+magahi	kaisayE	कइसयै	other analysis	-	kaisA<adv><bmm_emph>	kais<v><imp><inf><o_p3><low> | kais<v><pres><s_p1><o_p3><low>
+magahi	kaisayO	कइसयौ	other analysis	-	kaisA<adv><bmm_emph1>	kais<v><imp><inf><o_p2><low> | kais<v><pres><s_p1><o_p2><low>
+magahi	kaisaye	कइसये	other analysis	-	kaisA<adv><bmm_emph>	kais<v><imp><inf>
+magahi	kaisayo	कइसयो	other analysis	-	kaisA<adv><bmm_emph1>	kais<v><imp><inf><o_p2><hi> | kais<v><imp><s_p3> | kais<v><pres><inf><o_p2><hi> | kais<v><pres><s_p1><o_p2><hi> | kais<v><pres><s_p2><o_p2><hi>
+magahi	kaise	कइसे	other analysis	-	kaisA<adv><bmm_emph>	kais<v><hab><obl> | kais<v><pres><inf> | prn<prn><itg><man>
+magahi	kaiso	कइसो	other analysis	-	kaisA<adv><bmm_emph1> | kaise<adv><bmm_emph1>	kais<v><pres><inf><o_p2><hi> | kais<v><pres><s_p3>
+magahi	kala	कल	other analysis	-	kala<adv>	kal<n><nom> | kal<n><obl>
+magahi	kama	कम	other analysis	-	kama<adj> | kama<adv>	kam<adj>
+magahi	kamawara	कमतर	other analysis	-	kamawara<adj> | kamawara<adv>	kamtar<n><nom> | kamtar<n><obl>
+magahi	karamanE	करमनै	other analysis	-	karamanA<adv><bmm_emph>	karamnai<n><nom> | karamnai<n><obl>
+magahi	kaunAmeM	कउनामें	other analysis	-	kavana<prn><p3><pl><obl><bmm_meM><bmm_meM>	kaunām<n><inst>
+magahi	kauna	कउन	shared class	prn	kauna<bmm_avy> | kavana<prn><p3><pl><obl> | kavana<prn><p3><sg><obl>	prn<prn><indef><attr>
+magahi	kauno	कउनो	shared class	prn	kavana<prn><p3><pl><obl><bmm_emph1> | kavana<prn><p3><sg><obl><bmm_emph1>	prn<prn><indef><attr>
+magahi	ke	के	shared class	post,prn	kavana<prn><p3><pl><nom> | kavana<prn><p3><sg><nom> | kavana<prn><p3><sg><obl> | ke<post>	ke<post> | prn<prn><itg> | prn<prn><itg><att>
+magahi	kekarAke	केकराके	other analysis	-	kavana<prn><p3><sg><obl><bmm_ko><bmm_ko>	kekarā<v><tv><hab><obl>
+magahi	kekarAmeM	केकरामें	other analysis	-	kavana<prn><p3><sg><obl><bmm_meM><bmm_meM>	kekarāme<v><pres><inf><o_p2><hi>
+magahi	kekarApara	केकरापर	other analysis	-	kavana<prn><p3><sg><obl><bmm_para><bmm_para>	kekarāpar<v><pres><inf> | kekarāpar<v><pres><s_p2>
+magahi	kekarE	केकरै	other analysis	-	kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl><bmm_emph> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg><bmm_emph> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl><bmm_emph> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg><bmm_emph> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl><bmm_emph> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg><bmm_emph> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl><bmm_emph> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg><bmm_emph>	kekar<v><pres><inf><o_p3><low>
+magahi	kekara	केकर	shared class	prn	kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg>	kekar<v><pres><inf> | kekar<v><pres><s_p2> | prn<prn><itg><gen>
+magahi	kekarai	केकरइ	other analysis	-	kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl><bmm_emph> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg><bmm_emph> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl><bmm_emph> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg><bmm_emph> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl><bmm_emph> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg><bmm_emph> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl><bmm_emph> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg><bmm_emph>	kekar<v><pres><inf><o_p3><low>
+magahi	kekaro	केकरो	other analysis	-	kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl><bmm_emph1> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl><bmm_emph> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg><bmm_emph1> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg><bmm_emph> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl><bmm_emph1> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl><bmm_emph> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg><bmm_emph1> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg><bmm_emph> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl><bmm_emph1> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl><bmm_emph> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg><bmm_emph1> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg><bmm_emph> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl><bmm_emph1> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl><bmm_emph> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg><bmm_emph1> | kavana<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg><bmm_emph>	kekar<v><pres><inf><o_p2><hi> | kekar<v><pres><s_p3>
+magahi	kemeM	केमें	other analysis	-	kavana<prn><p3><sg><obl><bmm_meM><bmm_meM>	keme<v><pres><inf><o_p2><hi>
+magahi	kepara	केपर	other analysis	-	kavana<prn><p3><sg><obl><bmm_para><bmm_para>	kepar<v><pres><inf> | kepar<v><pres><s_p2>
+magahi	kewanA	केतना	other analysis	-	kewanA<adv>	prn<prn><itg><quant>
+magahi	kewanE	केतनै	other analysis	-	kewanA<adv><bmm_emph>	ketanai<n><nom> | ketanai<n><obl>
+magahi	kewaniau	केतनिअउ	other analysis	-	kewanI<adv><bmm_emph1>	ketani<v><pres><inf><o_p2><low>
+magahi	kewanie	केतनिए	other analysis	-	kewanI<adv><bmm_emph>	ketani<v><hab><obl> | ketani<v><pres><inf>
+magahi	kewanio	केतनिओ	other analysis	-	kewanI<adv><bmm_emph1>	ketani<v><pres><inf><o_p2><hi> | ketani<v><pres><s_p3>
+magahi	kewaniyai	केतनियइ	other analysis	-	kewanI<adv><bmm_emph>	ketani<v><imp><inf><o_p3><low> | ketani<v><pres><s_p1><o_p3><low> | ketaniy<v><pres><inf><o_p3><low>
+magahi	kewaniyau	केतनियउ	other analysis	-	kewanI<adv><bmm_emph1>	ketani<v><imp><inf><o_p2><low> | ketani<v><pres><s_p1><o_p2><low> | ketaniy<v><pres><inf><o_p2><low>
+magahi	kewaniye	केतनिये	other analysis	-	kewanI<adv><bmm_emph>	ketani<v><imp><inf> | ketaniy<v><hab><obl> | ketaniy<v><pres><inf>
+magahi	kewaniyo	केतनियो	other analysis	-	kewanI<adv><bmm_emph1>	ketani<v><imp><inf><o_p2><hi> | ketani<v><imp><s_p3> | ketani<v><pres><inf><o_p2><hi> | ketani<v><pres><s_p1><o_p2><hi> | ketaniy<v><pres><inf><o_p2><hi> | ketaniy<v><pres><s_p3>
+magahi	ki	कि	other analysis	-	ki<bmm_avy>	ki<post>
+magahi	kiXara	किधर	other analysis	-	kiXara<adv>	kidhar<n><nom> | kidhar<n><obl>
+magahi	kisabAra	किसबार	other analysis	-	kisabAra<adv>	kisabār<v><pres><inf> | kisabār<v><pres><s_p2>
+magahi	kisabArai	किसबारइ	other analysis	-	kisabAra<adv><bmm_emph>	kisabār<v><pres><inf><o_p3><low>
+magahi	kiwanE	कितनै	other analysis	-	kiwanA<adv><bmm_emph>	kitanai<n><nom> | kitanai<n><obl>
+magahi	kiwaniau	कितनिअउ	other analysis	-	kiwAbI<adj><bmm_emph1> | kiwanI<adv><bmm_emph1> | kiwaniyaI<adj><f><bmm_emph1>	kitani<v><pres><inf><o_p2><low>
+magahi	kiwanie	कितनिए	other analysis	-	kiwanI<adv><bmm_emph>	kitani<v><hab><obl> | kitani<v><pres><inf>
+magahi	kiwanio	कितनिओ	other analysis	-	kiwAbI<adj><bmm_emph1> | kiwanI<adv><bmm_emph1> | kiwaniyaI<adj><f><bmm_emph1>	kitani<v><pres><inf><o_p2><hi> | kitani<v><pres><s_p3>
+magahi	kiwaniyai	कितनियइ	other analysis	-	kiwAbI<adj><bmm_emph> | kiwanI<adv><bmm_emph>	kitani<v><imp><inf><o_p3><low> | kitani<v><pres><s_p1><o_p3><low> | kitaniy<v><pres><inf><o_p3><low>
+magahi	kiwaniyau	कितनियउ	other analysis	-	kiwAbI<adj><bmm_emph1> | kiwanI<adv><bmm_emph1> | kiwaniyaI<adj><f><bmm_emph1>	kitani<v><imp><inf><o_p2><low> | kitani<v><pres><s_p1><o_p2><low> | kitaniy<v><pres><inf><o_p2><low>
+magahi	kiwaniye	कितनिये	other analysis	-	kiwanI<adv><bmm_emph>	kitani<v><imp><inf> | kitaniy<v><hab><obl> | kitaniy<v><pres><inf>
+magahi	kiwaniyo	कितनियो	other analysis	-	kiwAbI<adj><bmm_emph1> | kiwanI<adv><bmm_emph1> | kiwaniyaI<adj><f><bmm_emph1>	kitani<v><imp><inf><o_p2><hi> | kitani<v><imp><s_p3> | kitani<v><pres><inf><o_p2><hi> | kitani<v><pres><s_p1><o_p2><hi> | kitaniy<v><pres><inf><o_p2><hi> | kitaniy<v><pres><s_p3>
+magahi	koI	कोई	other analysis	-	kehu<prn><p3><pl><nom> | kehu<prn><p3><sg><nom> | koI<adj> | koI<adv>	koī<adj>
+magahi	koise	कोइसे	shared class	prn	kehu<prn><p3><sg><obl><bmm_se><bmm_se>	prn<prn><itg><man><prx>
+magahi	ku	कु	other analysis	-	ku<adv>	prn<prn><itg><att><prx> | prn<prn><itg><prx>
+magahi	kuCa	कुछ	other analysis	-	kuCa<adj> | kuCa<adv>	kuch<det> | prn<prn><indef><num> | prn<prn><indef><quant>
+magahi	laGuwara	लघुतर	other analysis	-	laGuwara<adv>	laghutar<n><nom> | laghutar<n><obl>
+magahi	lagI	लगी	other analysis	-	lagI<post>	lag<v><pres><s_p1>
+magahi	lagaBaga	लगभग	shared class	adv	lagaBaga<adv>	lagabhag<adv>
+magahi	le	ले	other analysis	-	le<bmm_avy> | le<bmm_v>	le<post> | le<v><pres><inf>
+magahi	lekina	लेकिन	shared class	bmm_avy	lekina<adv> | lekina<bmm_avy>	le<v><pres><tv><inf><o_p3><hi> | lekin<cnj>
+magahi	lekinai	लेकिनइ	other analysis	-	lekina<adv><bmm_emph>	lekinai<n><nom> | lekinai<n><obl>
+magahi	lie	लिए	shared class	post	lie<post>	lie<post>
+magahi	mAWai	माथइ	other analysis	-	mAWA<n><m><pl><nom><bmm_p3><bmm_emph> | mAWA<n><m><sg><nom><bmm_p3><bmm_emph> | mAWA<n><m><sg><obl><bmm_p3><bmm_emph> | mAWe<adv><bmm_emph>	mā<v><pres><s_p3><o_p3><low>
+magahi	mAWe	माथे	other analysis	-	mAWA<n><m><pl><nom><bmm_p3><bmm_emph> | mAWA<n><m><sg><nom><bmm_p3><bmm_emph> | mAWA<n><m><sg><obl><bmm_p3><bmm_emph> | mAWe<adv>	māthe<v><pres><inf>
+magahi	mAWo	माथो	other analysis	-	mAWA<n><m><pl><nom><bmm_p3><bmm_emph1> | mAWA<n><m><sg><nom><bmm_p3><bmm_emph1> | mAWA<n><m><sg><obl><bmm_p3><bmm_emph1> | mAWe<adv><bmm_emph1>	mā<v><pres><s_p3><o_p2><hi>
+magahi	mAne	माने	other analysis	-	mAna<n><m><pl><nom><bmm_p3><bmm_emph> | mAna<n><m><sg><nom><bmm_p3><bmm_emph> | mAna<n><m><sg><obl><bmm_p3><bmm_emph> | mAne<bmm_avy> | mAne<n><m><pl><nom><bmm_p3> | mAne<n><m><pl><nom><bmm_p3><bmm_emph> | mAne<n><m><pl><obl><bmm_p3> | mAne<n><m><pl><obl><bmm_p3><bmm_emph> | mAne<n><m><sg><nom><bmm_p3> | mAne<n><m><sg><nom><bmm_p3><bmm_emph> | mAne<n><m><sg><obl><bmm_p3> | mAne<n><m><sg><obl><bmm_p3><bmm_emph>	mān<v><hab><obl> | mān<v><pres><inf>
+magahi	mAno	मानो	other analysis	-	mAnA<adj><bmm_emph1> | mAna<n><m><pl><nom><bmm_p3><bmm_emph1> | mAna<n><m><sg><nom><bmm_p3><bmm_emph1> | mAna<n><m><sg><obl><bmm_p3><bmm_emph1> | mAne<n><m><pl><nom><bmm_p3><bmm_emph1> | mAne<n><m><pl><obl><bmm_p3><bmm_emph1> | mAne<n><m><sg><nom><bmm_p3><bmm_emph1> | mAne<n><m><sg><obl><bmm_p3><bmm_emph1> | mAno<adv> | mAno<bmm_avy>	mān<v><pres><inf><o_p2><hi> | mān<v><pres><s_p3>
+magahi	mAnoM	मानों	other analysis	-	mAnoM<adv> | mAnoM<bmm_avy>	mān<v><pres><s_p3><o_p2><hi>
+magahi	mAragai	मारगइ	other analysis	-	mArage<adv><bmm_emph>	mār<v><fut><inf><o_p3><low>
+magahi	mAragayE	मारगयै	other analysis	-	mAragayA<adv><bmm_emph>	mār<v><fut><s_p1><o_p3><low>
+magahi	mAragayO	मारगयौ	other analysis	-	mAragayA<adv><bmm_emph1>	mār<v><fut><s_p1><o_p2><low>
+magahi	mAragayayo	मारगययो	other analysis	-	mAragayA<adv><bmm_emph1>	mār<v><fut><s_p1><o_p2><hi>
+magahi	mAragayo	मारगयो	other analysis	-	mAragayA<adv><bmm_emph1>	mār<v><fut><inf><o_p2><hi> | mār<v><fut><s_p1><o_p2><hi> | mār<v><fut><s_p2><o_p2><hi>
+magahi	mArage	मारगे	other analysis	-	mArage<adv>	mār<v><fut><inf> | mārge<v><pres><inf>
+magahi	mArago	मारगो	other analysis	-	mArage<adv><bmm_emph1>	mār<v><fut><inf><o_p2><hi> | mār<v><fut><s_p3> | mārgo<v><pres><inf>
+magahi	mAre	मारे	other analysis	-	mAra<n><f><pl><nom><bmm_p3><bmm_emph> | mAra<n><f><sg><nom><bmm_p3><bmm_emph> | mAra<n><f><sg><obl><bmm_p3><bmm_emph> | mAre<post>	mār<v><hab><obl> | mār<v><pres><inf>
+magahi	maMxa	मंद	other analysis	-	maMxa<adj> | maMxa<adv> | maMxa<n><m><pl><nom><bmm_p3> | maMxa<n><m><sg><nom><bmm_p3> | maMxa<n><m><sg><obl><bmm_p3>	maṃd<v><pres><inf> | maṃd<v><pres><s_p2>
+magahi	maMxai	मंदइ	other analysis	-	maMxA<n><m><sg><nom><bmm_p3><bmm_emph> | maMxA<n><m><sg><obl><bmm_p3><bmm_emph> | maMxI<n><f><sg><nom><bmm_p3><bmm_emph> | maMxI<n><f><sg><obl><bmm_p3><bmm_emph> | maMxa<adj><bmm_emph> | maMxa<adv><bmm_emph> | maMxa<n><m><pl><nom><bmm_p3><bmm_emph> | maMxa<n><m><sg><nom><bmm_p3><bmm_emph> | maMxa<n><m><sg><obl><bmm_p3><bmm_emph>	maṃd<v><pres><inf><o_p3><low>
+magahi	magara	मगर	other analysis	-	magara<adv> | magara<bmm_avy> | magara<n><m><pl><nom><bmm_p3> | magara<n><m><sg><nom><bmm_p3> | magara<n><m><sg><obl><bmm_p3>	magar<adj>
+magahi	mahA	महा	other analysis	-	mahA<adj> | mahA<adv> | mahA<bmm_v> | mahA<bmm_v><p2><pl><bmm_e><bmm_e> | maha<bmm_v><p2><pl><bmm_e><bmm_e>	maHā<adj>
+magahi	manasO	मनसौ	other analysis	-	manasA<adv><bmm_emph1> | manasA<n><f><pl><nom><bmm_p3><bmm_emph1> | manasA<n><f><sg><nom><bmm_p3><bmm_emph1> | manasA<n><f><sg><obl><bmm_p3><bmm_emph1> | manasa<n><m><pl><nom><bmm_p3><bmm_emph1> | manasa<n><m><sg><nom><bmm_p3><bmm_emph1> | manasa<n><m><sg><obl><bmm_p3><bmm_emph1>	mansau<n><nom> | mansau<n><obl>
+magahi	maramarakara	मरमरकर	other analysis	-	maramarakara<adv>	marmarkar<v><pres><inf> | marmarkar<v><pres><s_p2>
+magahi	maramarakarai	मरमरकरइ	other analysis	-	maramarakara<adv><bmm_emph>	marmarkar<v><pres><inf><o_p3><low>
+magahi	mawa	मत	other analysis	-	mawa<adv> | mawa<n><m><pl><nom><bmm_p3> | mawa<n><m><sg><nom><bmm_p3> | mawa<n><m><sg><obl><bmm_p3>	mat<v><pres><inf> | mat<v><pres><s_p2>
+magahi	meM	में	shared class	post	meM<post>	me<v><pres><inf><o_p2><hi> | meṃ<post>
+magahi	nA	ना	shared class	adv	nA<adv> | nA<bmm_avy>	nā<adv>
+magahi	nE	नै	other analysis	-	nA<adv><bmm_emph> | nE<adv> | nO<n><m><pl><nom><bmm_p3><bmm_emph> | nO<n><m><pl><obl><bmm_p3><bmm_emph> | nO<n><m><sg><nom><bmm_p3><bmm_emph> | nO<n><m><sg><obl><bmm_p3><bmm_emph> | nq<n><m><pl><nom><bmm_p3><bmm_emph> | nq<n><m><pl><obl><bmm_p3><bmm_emph> | nq<n><m><sg><nom><bmm_p3><bmm_emph> | nq<n><m><sg><obl><bmm_p3><bmm_emph>	nai<n><nom> | nai<n><obl>
+magahi	nIce	नीचे	shared class	adv	nIcA<adv><bmm_emph> | nIce<adv> | nIce<post>	nīce<adv>
+magahi	na	न	shared class	adv	na<adv> | na<bmm_avy>	na<adv>
+magahi	nahIM	नहीं	shared class	adv	nahIM<adv> | nahIM<bmm_avy> | nahIM<n><f><sg><nom><bmm_p3> | nahIM<n><f><sg><obl><bmm_p3> | naha<bmm_v><p1><pl><bmm_e><bmm_e> | naha<bmm_v><p1><sg><bmm_e><bmm_e> | naha<bmm_v><p2><sg><bmm_e><bmm_e><bmm_hon>	naHīṃ<adv>
+magahi	nai	नइ	other analysis	-	na<adv><bmm_emph>	nai<n><nom> | nai<n><obl>
+magahi	ne	ने	other analysis	-	nA<adv><bmm_emph> | nO<n><m><pl><nom><bmm_p3><bmm_emph> | nO<n><m><pl><obl><bmm_p3><bmm_emph> | nO<n><m><sg><nom><bmm_p3><bmm_emph> | nO<n><m><sg><obl><bmm_p3><bmm_emph> | ne<bmm_v> | nq<n><m><pl><nom><bmm_p3><bmm_emph> | nq<n><m><pl><obl><bmm_p3><bmm_emph> | nq<n><m><sg><nom><bmm_p3><bmm_emph> | nq<n><m><sg><obl><bmm_p3><bmm_emph>	ne<post>
+magahi	nekahI	नेकही	other analysis	-	neka<adv><bmm_emph>	nekaH<v><pres><s_p1>
+magahi	nekahe	नेकहे	other analysis	-	neka<adv><bmm_emph>	nekaH<v><hab><obl> | nekaH<v><pres><inf> | nekaHe<n><nom> | nekaHe<n><obl>
+magahi	nekahi	नेकहि	other analysis	-	neka<adv><bmm_emph>	nekaH<v><pres><s_p1>
+magahi	nekahio	नेकहिओ	other analysis	-	neka<adv><bmm_emph1>	nekaH<v><pres><s_p1><o_p2><hi>
+magahi	nekaho	नेकहो	other analysis	-	neka<adv><bmm_emph1>	nekaH<v><pres><inf><o_p2><hi> | nekaH<v><pres><s_p3>
+magahi	nekai	नेकइ	other analysis	-	nekI<n><f><sg><nom><bmm_p3><bmm_emph> | nekI<n><f><sg><obl><bmm_p3><bmm_emph> | neka<adj><bmm_emph> | neka<adv><bmm_emph>	nekai<v><pres><inf>
+magahi	nicalai	निचलइ	other analysis	-	nicale<adv><bmm_emph>	nica<v><past><inf><o_p3><low> | nical<v><pres><inf><o_p3><low> | nicalai<v><pres><inf>
+magahi	nicale	निचले	other analysis	-	nicale<adv>	nica<v><past><inf> | nical<v><hab><obl> | nical<v><pres><inf> | nicale<v><pres><inf>
+magahi	nicalo	निचलो	other analysis	-	nicale<adv><bmm_emph1>	nica<v><past><inf><o_p2><hi> | nica<v><past><s_p3> | nical<v><pres><inf><o_p2><hi> | nical<v><pres><s_p3>
+magahi	nirA	निरा	other analysis	-	nirA<adv> | nirA<bmm_v> | nirA<bmm_v><p2><pl><bmm_e><bmm_e>	nirā<v><pres><inf>
+magahi	nisavAsara	निसवासर	other analysis	-	nisavAsara<adv>	nisawāsar<v><pres><inf> | nisawāsar<v><pres><s_p2>
+magahi	nisavAsarai	निसवासरइ	other analysis	-	nisavAsara<adv><bmm_emph>	nisawāsar<v><pres><inf><o_p3><low>
+magahi	niwa	नित	other analysis	-	niwa<adv> | niwa<bmm_v> | niwa<bmm_v><p2><pl><bmm_e><bmm_e>	ni<v><pis><inf> | ni<v><pis><s_p2> | ni<v><pp> | ni<v><pres><inf><o_p3><hi>
+magahi	niwai	नितइ	other analysis	-	niwa<adv><bmm_emph> | niwa<bmm_v><p3><sg><bmm_e><bmm_e>	ni<v><pis><inf><o_p3><low>
+magahi	niyara	नियर	other analysis	-	niyara<post>	niyar<adj>
+magahi	ohI	ओही	other analysis	-	ohI<adv> | u<prn><p3><sg><nom><bmm_emph> | u<prn><p3><sg><obl><bmm_emph>	oHī<adj>
+magahi	okara	ओकर	shared class	prn	u<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl> | u<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg> | u<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl> | u<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg> | u<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl> | u<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg> | u<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl> | u<prn><p3><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg>	prn<prn><dem><gen><prx> | prpers<prn><p3><sg><gen>
+magahi	ora	ओर	other analysis	-	ora<adv> | ora<n><m><pl><nom><bmm_p3> | ora<n><m><sg><nom><bmm_p3> | ora<n><m><sg><obl><bmm_p3>	ora<adj>
+magahi	pAra	पार	other analysis	-	pAra<adv> | pAra<bmm_v> | pAra<bmm_v><p2><pl><bmm_e><bmm_e> | pAra<n><m><pl><nom><bmm_p3> | pAra<n><m><sg><nom><bmm_p3> | pAra<n><m><sg><obl><bmm_p3> | pAra<post>	pār<v><pres><inf> | pār<v><pres><s_p2>
+magahi	pAragawa	पारगत	other analysis	-	pAragawa<adv>	pār<v><fut><inf><o_p3><hi> | pār<v><fut><s_p2><o_p3><hi>
+magahi	pArai	पारइ	other analysis	-	pArA<n><m><sg><nom><bmm_p3><bmm_emph> | pArA<n><m><sg><obl><bmm_p3><bmm_emph> | pAra<adv><bmm_emph> | pAra<bmm_v><p3><sg><bmm_e><bmm_e> | pAra<n><m><pl><nom><bmm_p3><bmm_emph> | pAra<n><m><sg><nom><bmm_p3><bmm_emph> | pAra<n><m><sg><obl><bmm_p3><bmm_emph>	pār<v><pres><inf><o_p3><low>
+magahi	pAsa	पास	other analysis	-	pAsa<adj> | pAsa<adv> | pAsa<n><m><pl><nom><bmm_p3> | pAsa<n><m><sg><nom><bmm_p3> | pAsa<n><m><sg><obl><bmm_p3> | pAsa<post>	pās<n><nom> | pās<n><obl>
+magahi	pICe	पीछे	shared class	adv,post	pICA<adv><bmm_emph> | pICe<adv> | pICe<post>	pīche<adv> | pīche<post>
+magahi	pIXo	पीधो	other analysis	-	pIXe<adv><bmm_emph1>	pīdho<v><pres><inf>
+magahi	pUrA	पूरा	other analysis	-	pUrA<adj><m> | pUrA<adv> | pUra<bmm_v><p2><pl><bmm_e><bmm_e>	pūrā<adj>
+magahi	pahalA	पहला	other analysis	-	pahalA<adv> | pahalA<n><m><sg><nom><bmm_p3> | pahalA<n><m><sg><obl><bmm_p3> | pahaluA<n><m><pl><nom><bmm_p3> | pahaluA<n><m><sg><nom><bmm_p3> | pahaluA<n><m><sg><obl><bmm_p3>	paHalā<v><pres><inf>
+magahi	pahile	पहिले	other analysis	-	pahile<adv> | pahile<bmm_avy> | pahile<post>	paHile<adj>
+magahi	parAWama	पराथम	other analysis	-	parAWama<adv>	parā<v><pres><s_p3><o_p2><hi>
+magahi	parAbE	पराबै	other analysis	-	parAg<adv><bmm_emph> | parAk<adv><bmm_emph>	parā<v><fut><inf><o_p3><low> | parāba<v><pres><s_p1>
+magahi	parAbO	पराबौ	other analysis	-	parAg<adv><bmm_emph1> | parAk<adv><bmm_emph1>	parā<v><fut><inf><o_p2><low>
+magahi	parAbai	पराबइ	other analysis	-	parAg<adv><bmm_emph> | parAk<adv><bmm_emph>	parā<v><fut><inf><o_p3><low> | parāba<v><pres><s_p1>
+magahi	parAbau	पराबउ	other analysis	-	parAg<adv><bmm_emph1> | parAk<adv><bmm_emph1>	parā<v><fut><inf><o_p2><low>
+magahi	parAbo	पराबो	other analysis	-	parAg<adv><bmm_emph1> | parAk<adv><bmm_emph1>	parā<v><fut><inf><o_p2><hi> | parā<v><fut><s_p3> | parābo<v><pres><inf>
+magahi	parAgi	परागि	other analysis	-	parAg<adv><bmm_emph>	parā<v><fut><s_p1>
+magahi	parAki	पराकि	other analysis	-	parAk<adv><bmm_emph>	parā<v><pres><tv><s_p1>
+magahi	para	पर	shared class	post	para<bmm_avy> | para<n><m><pl><nom><bmm_p3> | para<n><m><sg><nom><bmm_p3> | para<n><m><sg><obl><bmm_p3> | para<post>	par<post> | par<v><pres><inf> | par<v><pres><s_p2>
+magahi	paraBAwa	परभात	other analysis	-	paraBAwa<adv>	parbhāt<n><nom> | parbhāt<n><obl>
+magahi	paraWama	परथम	other analysis	-	paraWama<adj> | paraWama<adv>	par<v><pres><s_p3><o_p2><hi>
+magahi	parabala	परबल	other analysis	-	parabala<adj> | parabala<adv> | parabala<n><m><pl><nom><bmm_p3> | parabala<n><m><sg><nom><bmm_p3> | parabala<n><m><sg><obl><bmm_p3>	parba<v><past><inf> | parba<v><past><s_p2>
+magahi	parabalai	परबलइ	other analysis	-	parabala<adj><bmm_emph> | parabala<adv><bmm_emph> | parabala<n><m><pl><nom><bmm_p3><bmm_emph> | parabala<n><m><sg><nom><bmm_p3><bmm_emph> | parabala<n><m><sg><obl><bmm_p3><bmm_emph>	parba<v><past><inf><o_p3><low> | parbalai<v><pres><inf>
+magahi	parai	परइ	other analysis	-	para<n><m><pl><nom><bmm_p3><bmm_emph> | para<n><m><sg><nom><bmm_p3><bmm_emph> | para<n><m><sg><obl><bmm_p3><bmm_emph> | pare<adv><bmm_emph>	par<v><pres><inf><o_p3><low>
+magahi	paramawabE	परमतबै	other analysis	-	paramawaH<adv><bmm_emph>	parmat<v><fut><inf><o_p3><low> | parmatba<v><pres><s_p1>
+magahi	paramawabO	परमतबौ	other analysis	-	paramawaH<adv><bmm_emph1>	parmat<v><fut><inf><o_p2><low>
+magahi	paramawabai	परमतबइ	other analysis	-	paramawaH<adv><bmm_emph>	parmat<v><fut><inf><o_p3><low> | parmatba<v><pres><s_p1>
+magahi	paramawabau	परमतबउ	other analysis	-	paramawaH<adv><bmm_emph1>	parmat<v><fut><inf><o_p2><low>
+magahi	paramawabo	परमतबो	other analysis	-	paramawaH<adv><bmm_emph1>	parmat<v><fut><inf><o_p2><hi> | parmat<v><fut><s_p3> | parmatbo<v><pres><inf>
+magahi	parasAla	परसाल	other analysis	-	parasA<bmm_v><bmm_ba><bmm_nA> | parasAla<adv>	parsāl<n><nom> | parsāl<n><obl>
+magahi	parasaparahe	परसपरहे	other analysis	-	parasapara<adv><bmm_emph>	parsapraHe<v><pres><inf>
+magahi	parawabE	परतबै	other analysis	-	parawaH<adv><bmm_emph>	partaba<v><pres><s_p1>
+magahi	parawabai	परतबइ	other analysis	-	parawaH<adv><bmm_emph>	partaba<v><pres><s_p1>
+magahi	parawabo	परतबो	other analysis	-	parawaH<adv><bmm_emph1>	partabo<v><pres><inf>
+magahi	parawara	परतर	other analysis	-	parawara<adv>	partar<n><nom> | partar<n><obl>
+magahi	parawarahe	परतरहे	other analysis	-	parawara<adv><bmm_emph>	partaraHe<v><pres><inf>
+magahi	parawi	परति	other analysis	-	parawi<adv>	par<v><pis><s_p1>
+magahi	parawiai	परतिअइ	other analysis	-	parawi<adv><bmm_emph> | parawiyA<n><m><pl><nom><bmm_p3><bmm_rednt_e> | parawiyA<n><m><sg><nom><bmm_p3><bmm_rednt_e> | parawiyA<n><m><sg><obl><bmm_p3><bmm_rednt_e>	par<v><pis><s_p1><o_p3><low>
+magahi	parawiau	परतिअउ	other analysis	-	parawI<n><m><pl><nom><bmm_p3><bmm_emph1> | parawI<n><m><sg><nom><bmm_p3><bmm_emph1> | parawI<n><m><sg><obl><bmm_p3><bmm_emph1> | parawi<adv><bmm_emph1>	par<v><pis><s_p1><o_p2><low>
+magahi	parawio	परतिओ	other analysis	-	parawI<n><m><pl><nom><bmm_p3><bmm_emph1> | parawI<n><m><sg><nom><bmm_p3><bmm_emph1> | parawI<n><m><sg><obl><bmm_p3><bmm_emph1> | parawi<adv><bmm_emph1>	par<v><pis><s_p1><o_p2><hi>
+magahi	parawiyo	परतियो	other analysis	-	parawi<adv><bmm_emph1> | parawiyA<n><m><pl><nom><bmm_p3><bmm_rednt_e1> | parawiyA<n><m><sg><nom><bmm_p3><bmm_rednt_e1> | parawiyA<n><m><sg><obl><bmm_p3><bmm_rednt_e1>	par<v><pis><s_p1><o_p2><hi>
+magahi	pare	परे	other analysis	-	para<n><m><pl><nom><bmm_p3><bmm_emph> | para<n><m><sg><nom><bmm_p3><bmm_emph> | para<n><m><sg><obl><bmm_p3><bmm_emph> | pare<adj> | pare<adv>	par<v><hab><obl> | par<v><pres><inf>
+magahi	paro	परो	other analysis	-	para<n><m><pl><nom><bmm_p3><bmm_emph1> | para<n><m><sg><nom><bmm_p3><bmm_emph1> | para<n><m><sg><obl><bmm_p3><bmm_emph1> | pare<adv><bmm_emph1>	par<v><pres><inf><o_p2><hi> | par<v><pres><s_p3>
+magahi	petaBara	पेटभर	other analysis	-	petaBara<adj> | petaBara<adv>	peṭbhar<v>
+magahi	rAwaxina	रातदिन	other analysis	-	rAwaxina<adv>	rātdin<n><nom> | rātdin<n><obl>
+magahi	re	रे	other analysis	-	re<bmm_avy>	re<post>
+magahi	roja	रोज	shared class	adv	roja<adv>	roj<adv>
+magahi	sABAra	साभार	shared class	adv	sABAra<adv>	sābhār<adv>
+magahi	sAPa	साफ	other analysis	-	sAPa<adj> | sAPa<adv>	sāph<adj>
+magahi	sAWa	साथ	shared class	post	sAWa<adv> | sAWa<post>	sāth<post>
+magahi	sAmane	सामने	other analysis	-	sAmane<adv> | sAmane<post>	sāmane<n><nom> | sāmane<n><obl>
+magahi	sAsA	सासा	other analysis	-	sAsA<adv>	sāsā<v>
+magahi	sAse	सासे	other analysis	-	sAsA<adv><bmm_emph>	sās<n><loc> | sās<n><obl>
+magahi	sAwaMka	सातंक	other analysis	-	sAwaMka<adv>	sātaṃk<n><nom> | sātaṃk<n><obl>
+magahi	sAyaxa	सायद	shared class	adv	sAyaxa<adv>	sāyad<adv>
+magahi	sO	सौ	other analysis	-	sA<adv><bmm_emph1> | sO<adj><pl><nom> | sO<adj><pl><obl> | sOIz<adj><f><bmm_emph1>	sau<n><nom> | sau<n><obl>
+magahi	saBI	सभी	other analysis	-	saBI<adv>	sabhī<adj>
+magahi	sabakarai	सबकरइ	other analysis	-	saba<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl><bmm_emph> | saba<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg><bmm_emph> | saba<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl><bmm_emph> | saba<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg><bmm_emph> | saba<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl><bmm_emph> | saba<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg><bmm_emph> | saba<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl><bmm_emph> | saba<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg><bmm_emph>	sabkar<v><pres><inf><o_p3><low>
+magahi	sabake	सबके	shared class	prn	saba<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl> | saba<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg> | saba<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl> | saba<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg> | saba<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl> | saba<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg> | saba<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl> | saba<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg> | saba<prn><p3><pl><obl><bmm_ko><bmm_ko>	prn<prn><all> | prn<prn><all><att>
+magahi	sabalawabE	सबलतबै	other analysis	-	sabalawaH<adv><bmm_emph>	sablataba<v><pres><s_p1>
+magahi	sabalawabai	सबलतबइ	other analysis	-	sabalawaH<adv><bmm_emph>	sablataba<v><pres><s_p1>
+magahi	sabalawabo	सबलतबो	other analysis	-	sabalawaH<adv><bmm_emph1>	sablatabo<v><pres><inf>
+magahi	sabameM	सबमें	other analysis	-	saba<prn><p3><pl><obl><bmm_meM><bmm_meM>	sabme<v><pres><inf><o_p2><hi>
+magahi	sabamilAkara	सबमिलाकर	other analysis	-	sabamilAkara<adv>	sabmilākar<v><pres><inf> | sabmilākar<v><pres><s_p2>
+magahi	sabamilAkarai	सबमिलाकरइ	other analysis	-	sabamilAkara<adv><bmm_emph>	sabmilākar<v><pres><inf><o_p3><low>
+magahi	sabanai	सबनइ	other analysis	-	saba<prn><p3><pl><nom><bmm_emph>	sabnai<n><nom> | sabnai<n><obl>
+magahi	sabapara	सबपर	other analysis	-	saba<prn><p3><pl><obl><bmm_para><bmm_para>	sabpar<v><pres><inf> | sabpar<v><pres><s_p2>
+magahi	sabase	सबसे	other analysis	-	saba<prn><p3><pl><obl><bmm_se><bmm_se> | sabase<adv>	sabase<det>
+magahi	saca	सच	other analysis	-	saca<adj> | saca<adv> | saca<bmm_avy>	sac<adj>
+magahi	sagarai	सगरइ	other analysis	-	sagare<adv><bmm_emph>	sagar<v><pres><inf><o_p3><low>
+magahi	sagare	सगरे	other analysis	-	sagare<adj> | sagare<adv>	sagar<v><hab><obl> | sagar<v><pres><inf>
+magahi	sagaro	सगरो	other analysis	-	sagare<adv><bmm_emph1> | sagaro<adj>	sagar<v><pres><inf><o_p2><hi> | sagar<v><pres><s_p3> | sagro<n><nom> | sagro<n><obl>
+magahi	saha	सह	other analysis	-	saha<adj> | saha<adv> | saha<bmm_v> | saha<bmm_v><p2><pl><bmm_e><bmm_e>	prn<prn><cor>
+magahi	sahiwa	सहित	other analysis	-	saha<bmm_v><bmm_wa1><bmm_wA_huA> | saha<bmm_v><bmm_wai1><bmm_wA_huA><bmm_rdp> | sahiwa<post>	saHit<n><nom> | saHit<n><obl>
+magahi	sakArai	सकारइ	other analysis	-	sakAra<adj><bmm_emph> | sakAra<bmm_v><p3><sg><bmm_e><bmm_e> | sakAre<adv><bmm_emph>	sakār<v><pres><inf><o_p3><low>
+magahi	sakArana	सकारन	other analysis	-	sakArana<adv>	sakār<v><pres><s_p3>
+magahi	sakAranai	सकारनइ	other analysis	-	sakArana<adv><bmm_emph>	sakār<v><pres><s_p3><o_p3><low>
+magahi	sakAre	सकारे	other analysis	-	sakAre<adv>	sakār<v><hab><obl> | sakār<v><pres><inf>
+magahi	sakAro	सकारो	other analysis	-	sakAra<adj><bmm_emph1> | sakAre<adv><bmm_emph1>	sakār<v><pres><inf><o_p2><hi> | sakār<v><pres><s_p3>
+magahi	samAna	समान	other analysis	-	samAna<adj> | samAna<post>	samān<adj>
+magahi	samarapiwa	समरपित	other analysis	-	samarapiwa<adv>	samarapi<v><pis><inf> | samarapi<v><pis><s_p2> | samarapi<v><pp> | samarapi<v><pres><inf><o_p3><hi>
+magahi	samarapiwai	समरपितइ	other analysis	-	samarapiwa<adv><bmm_emph>	samarapi<v><pis><inf><o_p3><low>
+magahi	sarApO	सरापौ	other analysis	-	sarApA<adv><bmm_emph1>	sarāpau<v><pres><inf>
+magahi	sarAsara	सरासर	other analysis	-	sarAsara<adv>	sarāsar<v><pres><inf> | sarāsar<v><pres><s_p2>
+magahi	sarAsarai	सरासरइ	other analysis	-	sarAsara<adv><bmm_emph>	sarāsar<v><pres><inf><o_p3><low>
+magahi	sarasarI	सरसरी	other analysis	-	sarasarI<adv>	sarasar<v><pres><s_p1> | sarsar<v><pres><s_p1>
+magahi	sarasara	सरसर	other analysis	-	sarasara<adv>	sarasar<v><pres><inf> | sarasar<v><pres><s_p2> | sarsar<v><pres><inf> | sarsar<v><pres><s_p2>
+magahi	sarasarahe	सरसरहे	other analysis	-	sarasara<adv><bmm_emph>	sarasraHe<v>
+magahi	sarasarai	सरसरइ	other analysis	-	sarasara<adv><bmm_emph>	sarasar<v><pres><inf><o_p3><low> | sarsar<v><pres><inf><o_p3><low>
+magahi	sarasariau	सरसरिअउ	other analysis	-	sarasarI<adv><bmm_emph1>	sarasar<v><pres><s_p1><o_p2><low> | sarsar<v><pres><s_p1><o_p2><low>
+magahi	sarasario	सरसरिओ	other analysis	-	sarasarI<adv><bmm_emph1>	sarasar<v><pres><s_p1><o_p2><hi> | sarsar<v><pres><s_p1><o_p2><hi>
+magahi	sarasariyo	सरसरियो	other analysis	-	sarasarI<adv><bmm_emph1>	sarasar<v><pres><s_p1><o_p2><hi> | sarsar<v><pres><s_p1><o_p2><hi>
+magahi	saxA	सदा	shared class	adv	saxA<adv>	sadā<adv>
+magahi	se	से	shared class	post	sA<adv><bmm_emph> | se<bmm_v> | se<post>	prn<prn><cor> | prn<prn><cor><att> | se<post>
+magahi	sunA	सुना	other analysis	-	sunA<bmm_avy> | sunA<bmm_v> | sunA<bmm_v><p2><pl><bmm_e><bmm_e> | suna<bmm_v><p2><pl><bmm_e><bmm_e>	sun<v><hab> | sun<v><pres><s_p2> | sunā<v><pres><inf>
+magahi	suwareM	सुतरें	other analysis	-	suwarAM<adv><bmm_emph>	sutar<n><inst>
+magahi	suwarez	सुतरेँ	other analysis	-	suwarAM<adv><bmm_emph>	sutar<n><inst>
+magahi	u	उ	shared class	prn	u<bmm_avy> | u<prn><p3><bmm_dexis> | u<prn><p3><pl><nom> | u<prn><p3><pl><obl> | u<prn><p3><sg><nom> | u<prn><p3><sg><obl>	prn<prn><dem><att><prx> | prn<prn><dem><prx> | prpers<prn><p3><sg><nom>
+magahi	unakara	उनकर	shared class	prn	u<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl> | u<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg> | u<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl> | u<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg> | u<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl> | u<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg> | u<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl> | u<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg>	prpers<prn><p3><sg><gen><hi>
+magahi	vAlA	वाला	shared class	post	vAlA<post><m><sg><nom><bmm_kA><bmm_kA>	wālā<post>
+magahi	va	व	shared class	bmm_avy	va<bmm_avy>	wa<cnj>
+magahi	wAki	ताकि	shared class	bmm_avy	wAka<bmm_v> | wAki<adv> | wAki<bmm_avy>	tāki<cnj>
+magahi	wEse	तैसे	other analysis	-	wEsA<adj><m><bmm_emph> | wEse<adv>	prn<prn><cor><man>
+magahi	wEyAra	तैयार	other analysis	-	wEyAra<adj> | wEyAra<adv>	taiyār<adj>
+magahi	wEyArahe	तैयारहे	other analysis	-	wEyAra<adv><bmm_emph>	taiyāraHe<v>
+magahi	wInabAra	तीनबार	other analysis	-	wInabAra<adv>	tīnbār<n><nom> | tīnbār<n><obl>
+magahi	wU	तू	shared class	prn	wU<prn><p2><pl><nom> | wU<prn><p2><sg><nom> | wU<prn><p2><sg><obl>	prpers<prn><p2><sg><nom>
+magahi	wUM	तूं	shared class	prn	wU<prn><p2><pl><nom> | wU<prn><p2><sg><nom>	prpers<prn><p2><sg><nom>
+magahi	wUz	तूँ	shared class	prn	wU<prn><p2><pl><nom> | wU<prn><p2><sg><nom>	prpers<prn><p2><sg><nom>
+magahi	waWe	तथे	other analysis	-	waWA<adv><bmm_emph>	tathe<v><pres><inf>
+magahi	waba	तब	shared class	adv	waba<adv> | waba<bmm_avy>	prn<prn><cor><time> | tab<adv> | taba<v><pres><inf>
+magahi	wabawaka	तबतक	other analysis	-	wabawaka<bmm_avy>	taba<v><pis><tv><inf> | taba<v><pis><tv><s_p2>
+magahi	waharA	तहरा	other analysis	-	wU<prn><p2><sg><obl>	taHarā<v>
+magahi	waharAmeM	तहरामें	other analysis	-	wU<prn><p2><sg><obl><bmm_meM><bmm_meM>	taHarām<n><inst>
+magahi	waiyo	तइयो	other analysis	-	waiyo<bmm_avy>	taiyo<n><nom> | taiyo<n><obl>
+magahi	waka	तक	other analysis	-	waka<adv> | waka<bmm_v> | waka<bmm_v><p2><pl><bmm_e><bmm_e> | waka<post>	tak<adj>
+magahi	wakahI	तकही	other analysis	-	waka<adv><bmm_emph> | waka<bmm_v><p1><f><pl><bmm_ilA><bmm_wA_hE> | waka<bmm_v><p1><f><sg><bmm_ilA><bmm_wA_hE> | waka<bmm_v><p1><m><pl><bmm_ilA><bmm_wA_hE> | waka<bmm_v><p1><m><sg><bmm_ilA><bmm_wA_hE> | waka<bmm_v><p2><f><pl><bmm_ilA><bmm_wA_hE> | waka<bmm_v><p2><f><sg><bmm_ilA><bmm_wA_hE> | waka<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | waka<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | waka<bmm_v><p3><f><pl><bmm_ilA><bmm_wA_hE> | waka<bmm_v><p3><f><sg><bmm_ilA><bmm_wA_hE> | waka<bmm_v><p3><m><pl><bmm_ilA><bmm_wA_hE> | waka<bmm_v><p3><m><sg><bmm_ilA><bmm_wA_hE>	takaH<v><pres><s_p1>
+magahi	wakahe	तकहे	other analysis	-	waka<adv><bmm_emph>	takaH<v><hab><obl> | takaH<v><pres><inf> | takaHe<n><nom> | takaHe<n><obl>
+magahi	wakahi	तकहि	other analysis	-	waka<adv><bmm_emph>	takaH<v><pres><s_p1>
+magahi	wakahio	तकहिओ	other analysis	-	waka<adv><bmm_emph1>	takaH<v><pres><s_p1><o_p2><hi>
+magahi	wakaho	तकहो	other analysis	-	waka<adv><bmm_emph1> | waka<bmm_v><fut><p2><f><pl><bmm_gA><bmm_gA> | waka<bmm_v><fut><p3><m><pl><bmm_gA><bmm_gA>	takaH<v><pres><inf><o_p2><hi> | takaH<v><pres><s_p3>
+magahi	wakai	तकइ	other analysis	-	waka<adv><bmm_emph> | waka<bmm_v><p3><sg><bmm_e><bmm_e>	takai<v><pres><inf>
+magahi	walE	तलै	other analysis	-	wa<bmm_v><p1><f><pl><bmm_ilA><bmm_wA_hE> | wa<bmm_v><p1><f><sg><bmm_ilA><bmm_wA_hE> | wa<bmm_v><p1><m><pl><bmm_ilA><bmm_wA_hE> | wa<bmm_v><p1><m><sg><bmm_ilA><bmm_wA_hE> | wa<bmm_v><p2><f><pl><bmm_ilA><bmm_wA_hE> | wa<bmm_v><p2><f><sg><bmm_ilA><bmm_wA_hE> | wa<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | wa<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | wa<bmm_v><p3><f><pl><bmm_ilA><bmm_wA_hE> | wa<bmm_v><p3><f><sg><bmm_ilA><bmm_wA_hE> | wa<bmm_v><p3><m><pl><bmm_ilA><bmm_wA_hE> | wa<bmm_v><p3><m><sg><bmm_ilA><bmm_wA_hE> | wala<bmm_v><p3><sg><bmm_e><bmm_e> | wale<adv><bmm_emph>	talai<v><pres><inf>
+magahi	walakahI	तलकही	other analysis	-	walaka<adv><bmm_emph>	talakaH<v><pres><s_p1>
+magahi	walakahe	तलकहे	other analysis	-	walaka<adv><bmm_emph>	talakaH<v><hab><obl> | talakaH<v><pres><inf> | talakaHe<n><nom> | talakaHe<n><obl>
+magahi	walakahi	तलकहि	other analysis	-	walaka<adv><bmm_emph>	talakaH<v><pres><s_p1>
+magahi	walakahio	तलकहिओ	other analysis	-	walaka<adv><bmm_emph1>	talakaH<v><pres><s_p1><o_p2><hi>
+magahi	walakaho	तलकहो	other analysis	-	walaka<adv><bmm_emph1>	talakaH<v><pres><inf><o_p2><hi> | talakaH<v><pres><s_p3>
+magahi	walakai	तलकइ	other analysis	-	wa<bmm_v><p3><m><pl><bmm_ila><bmm_yA> | wa<bmm_v><p3><m><sg><bmm_ila><bmm_yA> | walaka<adv><bmm_emph>	talakai<v><pres><inf>
+magahi	wale	तले	other analysis	-	walA<adj><m><bmm_emph> | wale<adv> | wale<post>	tale<v><pres><inf>
+magahi	wanika	तनिक	other analysis	-	wana<bmm_v><bmm_kara><bmm_kara> | wanika<adj> | wanika<adv>	tani<v><pres><tv><inf> | tani<v><pres><tv><s_p2>
+magahi	wanikahI	तनिकही	other analysis	-	wanika<adv><bmm_emph>	tanikaH<v><pres><s_p1>
+magahi	wanikahe	तनिकहे	other analysis	-	wanika<adv><bmm_emph>	tanikaH<v><hab><obl> | tanikaH<v><pres><inf>
+magahi	wanikahi	तनिकहि	other analysis	-	wanika<adv><bmm_emph>	tanikaH<v><pres><s_p1>
+magahi	wanikahio	तनिकहिओ	other analysis	-	wanika<adv><bmm_emph1>	tanikaH<v><pres><s_p1><o_p2><hi>
+magahi	wanikaho	तनिकहो	other analysis	-	wanika<adv><bmm_emph1>	tanikaH<v><pres><inf><o_p2><hi> | tanikaH<v><pres><s_p3>
+magahi	wanikai	तनिकइ	other analysis	-	wanika<adj><bmm_emph> | wanika<adv><bmm_emph>	tani<v><pres><tv><inf><o_p3><low> | tanikai<v><pres><inf>
+magahi	waraPa	तरफ	other analysis	-	waraPa<adv> | waraPa<post>	taraph<n><nom> | taraph<n><obl>
+magahi	waraha	तरह	other analysis	-	waraha<adj> | waraha<adv> | waraha<post>	taraHa<v><pres><inf>
+magahi	warahai	तरहइ	other analysis	-	waraha<adj><bmm_emph> | waraha<adv><bmm_emph>	taraHa<v><pres><s_p1>
+magahi	warasaoM	तरसओं	other analysis	-	warasoM<adv><bmm_emph1>	tarasa<v><pres><s_p3><o_p2><hi>
+magahi	waxA	तदा	other analysis	-	waxA<adv>	tadā<n><nom> | tadā<n><obl>
+magahi	waxApi	तदापि	other analysis	-	waxApi<adv>	tadāpi<v>
+magahi	waxa	तद	other analysis	-	waxa<adv>	tada<n><nom> | tada<n><obl>
+magahi	waxapi	तदपि	other analysis	-	waxapi<adv>	tadapi<v>
+magahi	weja	तेज	other analysis	-	weja<adj> | weja<adv>	tej<adj>
+magahi	wo	तो	other analysis	-	wU<prn><p2><sg><obl> | wo<bmm_avy>	to<adv>
+magahi	wohAra	तोहार	shared class	prn	wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg>	prpers<prn><p2><sg><gen><hi>
+magahi	woharA	तोहरा	shared class	prn	wU<prn><p2><sg><obl>	prpers<prn><p2><sg><obl><hi>
+magahi	wohara	तोहर	shared class	prn	wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg>	prpers<prn><p2><sg><gen><hi>
+magahi	wohare	तोहरे	shared class	prn	wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl><bmm_emph> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg><bmm_emph> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl><bmm_emph> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg><bmm_emph> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl><bmm_emph> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg><bmm_emph> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl><bmm_emph> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg><bmm_emph> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl><bmm_emph> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg><bmm_emph> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl><bmm_emph> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg><bmm_emph> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl><bmm_emph> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg><bmm_emph> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl><bmm_emph> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg><bmm_emph>	prpers<prn><p2><sg><obl><hi>
+magahi	worA	तोरा	shared class	prn	wU<prn><p2><sg><obl> | wora<bmm_v><p2><pl><bmm_e><bmm_e>	prpers<prn><p2><sg><obl>
+magahi	wora	तोर	shared class	prn	wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl> | wU<prn><p2><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl> | wU<prn><p2><sg><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg> | wora<bmm_v> | wora<bmm_v><p2><pl><bmm_e><bmm_e>	prpers<prn><p2><sg><gen>
+magahi	wu	तु	shared class	prn	wU<prn><p2><pl><nom> | wU<prn><p2><sg><nom>	prpers<prn><p2><sg><nom>
+magahi	xAez	दाएँ	other analysis	-	xAez<adv>	dā<n><inst>
+magahi	xUnA	दूना	other analysis	-	xUnA<adj><m> | xUnA<adj><m><sg> | xUnA<adv>	dū<v><pis><inf>
+magahi	xUra	दूर	other analysis	-	xUra<adj> | xUra<adv> | xUra<post>	dūr<adj>
+magahi	xUrahe	दूरहे	other analysis	-	xUra<adv><bmm_emph>	dūraHe<v><pres><inf>
+magahi	xane	दने	other analysis	-	xane<post>	dane<n><nom> | dane<n><obl>
+magahi	xarahe	दरहे	other analysis	-	xara<adv><bmm_emph>	daraHe<v>
+magahi	xaraxarahe	दरदरहे	other analysis	-	xaraxara<adv><bmm_emph>	daradraHe<v>
+magahi	xavArA	दवारा	other analysis	-	xavArA<post>	dwārā<n><nom> | dwārā<n><obl>
+magahi	xera	देर	other analysis	-	xera<adj> | xera<adv>	der<adj>
+magahi	xinaBara	दिनभर	other analysis	-	xinaBara<adv>	dinbhar<v>
+magahi	xinarAwa	दिनरात	other analysis	-	xinarAwa<adv>	dinrāt<n><nom> | dinrāt<n><obl>
+magahi	xinaxina	दिनदिन	other analysis	-	xinaxina<adv>	dindin<n><nom> | dindin<n><obl>
+magahi	yA	या	shared class	bmm_avy	yA<bmm_avy>	yā<cnj>
+magahi	yahAM	यहां	other analysis	-	yahAM<adv> | yahAM<post>	prn<prn><rel><pla>
+magahi	yahAz	यहाँ	other analysis	-	yahAz<adv> | yahAz<post>	prn<prn><rel><pla>
+magahi	ye	ये	shared class	prn	i<prn><p3><pl><nom> | i<prn><p3><sg><obl>	prn<prn><rel> | prn<prn><rel><att>
