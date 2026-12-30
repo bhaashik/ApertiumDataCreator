@@ -1,0 +1,14 @@
+surface	raw	POS_corpus	tags	baseline_analyses_in_corpus
+रहे	5714	1785	VM:886 VAUX:859 -:32 CC:6 PSP:1 NN:1	-
+रहले	558	236	VM:126 VAUX:102 -:5 NN:2 CC:1	raha<bmm_v><bmm_yale><bmm_yA> | rahala<bmm_v><p2><m><sg><bmm_WA><bmm_WA>
+रहल	1524	441	VM:280 VAUX:154 -:6 RDP:1	raha<bmm_v><bmm_ala><bmm_yA_asp> | raha<bmm_v><bmm_yala><bmm_yA_huA> | raha<bmm_v><bmm_yale><bmm_yA> | raha<bmm_v><p2><m><pl><bmm_ilA><bmm_wA_hE> | raha<bmm_v><p2><m><pl><bmm_ila><bmm_yA> | raha<bmm_v><p2><m><sg><bmm_ilA><bmm_wA_hE> | raha<bmm_v><p2><m><sg><bmm_ila><bmm_yA> | rahala<bmm_v><p2><m><pl><bmm_WA><bmm_WA> | rahala<bmm_v><p2><m><sg><bmm_WA><bmm_WA> | rahala<bmm_v><p3><m><sg><bmm_WA><bmm_WA>
+ई	3058	959	PRP:652 DEM:254 -:28 RP:8 NN:7 QF:7 SYM:1 NNP:1 PSP:1	-
+इ	910	144	PRP:89 DEM:47 -:4 RP:2 UNK:1 INJ:1	i<prn><p3><bmm_dexis> | i<prn><p3><sg><nom> | i<prn><p3><sg><obl>
+एगो	2454	876	QC:761 QO:50 -:37 QF:22 CL:2 JJ:2 PSP:1 NNP:1	-
+एकगो	0	0	-	-
+होखे	1192	469	VM:352 VAUX:98 -:17 NN:1 NST:1	-
+होखेला	36	17	VM:15 -:1 VAUX:1	-
+उनका	946	425	PRP:403 -:13 DEM:8 SYM:1	-
+उनकर	820	422	PRP:396 DEM:15 -:8 NN:3	u<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl> | u<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg> | u<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl> | u<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg> | u<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl> | u<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg> | u<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl> | u<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg>
+अइसन	1114	440	PRP:367 RB:31 DEM:19 -:15 PSP:4 NN:2 RDP:1 INTF:1	-
+ऐसन	4	0	-	-

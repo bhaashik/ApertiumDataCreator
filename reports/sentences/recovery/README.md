@@ -75,3 +75,5 @@ The base status and stderr statistics stay unchanged. The lookup tables
 cover the observed corpus spellings only. They do not generalize to unseen
 forms. When evaluating on held-out sentences, derive the supplement on
 training data alone to avoid vocabulary leakage.
+
+See the [provenance investigation and ranked review](investigation.md) for the upstream source, dialect evidence and Maithili trial.

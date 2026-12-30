@@ -1,0 +1,18 @@
+surface	raw	POS_corpus	tags	baseline_analyses_in_corpus
+आउ	5636	2141	CC:2065 -:43 QF:10 NN:9 VAUX:6 RB:3 VM:2 JJ:1 DEM:1 PRP:1	-
+अउ	336	22	CC:18 NST:2 PSP:1 RP:1	buI<adj><f><bmm_emph1>
+आउर	51	12	CC:12	Aura<bmm_avy>
+ई	2447	700	DEM:587 PRP:95 NN:5 RB:4 SYM:3 -:3 JJ:1 INTF:1 NST:1	-
+इ	244	346	DEM:298 PRP:25 -:21 CC:2	i<prn><p3><bmm_dexis> | i<prn><p3><sg><nom> | i<prn><p3><sg><obl>
+सब	1458	626	QF:406 INTF:93 NN:43 JJ:28 PRP:25 -:18 QO:5 NST:4 RB:2 INJ:1 PSP:1	-
+सभ	2	0	-	-
+अपन	887	492	PRP:487 DEM:2 -:2 NN:1	-
+अपना	81	43	PRP:41 -:1 NN:1	apanA<adj><m> | apanA<adj><m><sg> | apanA<bmm_v> | apanA<bmm_v><p2><pl><bmm_e><bmm_e>
+नञ्	2136	322	NEG:315 INJ:5 RP:1 NN:1	-
+नञ	145	99	NEG:98 RP:1	-
+नइ	241	205	NEG:201 INJ:2 NNP:1 VAUX:1	na<adv><bmm_emph>
+नय	91	51	NEG:51	-
+हथ	588	286	VAUX:226 VM:51 -:5 NN:3 RP:1	-
+हथिन	192	60	VAUX:48 VM:11 -:1	ha<bmm_v><p2><bmm_hE><bmm_hE><bmm_hon> | ha<bmm_v><p3><pl><bmm_hE><bmm_hE>
+शहर	215	124	NN:121 NST:2 -:1	-
+सहर	22	15	NN:14 -:1	sahara<bmm_v> | sahara<bmm_v><p2><pl><bmm_e><bmm_e>

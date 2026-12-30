@@ -1,0 +1,28 @@
+{
+  "matrix": {
+    "sha256": "c041d00202897628730c5084072e4f17f6ed133a5fa8aecc19b3559ece84d85e",
+    "headwords": 28657,
+    "also_primary": 13382,
+    "distinct_bindings": 35424,
+    "also_primary_bindings": 5426,
+    "supported_bindings": 19390
+  },
+  "bhojpuri": {
+    "remaining": 47508,
+    "top50": 11013,
+    "ud_hits": 41,
+    "apertium_hits": 19
+  },
+  "magahi": {
+    "remaining": 54614,
+    "top50": 12029,
+    "ud_hits": 34,
+    "apertium_hits": 22
+  },
+  "maithili": {
+    "remaining": 65983,
+    "top50": 12544,
+    "ud_hits": null,
+    "apertium_hits": null
+  }
+}

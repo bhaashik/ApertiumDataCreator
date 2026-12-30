@@ -1,0 +1,15 @@
+surface	raw	POS_corpus	tags	baseline_analyses_in_corpus
+छथि	997	879	VAUX:562 VM:251 -:42 JJ:22 SYM:1 NN:1	-
+छथिन्ह	1035	347	VAUX:259 VM:56 -:32	-
+छथिन	46	14	VAUX:12 VM:2	-
+अछि	7233	4575	VAUX:3070 VM:1299 -:184 NN:14 JJ:2 SYM:2 NST:2 NNP:1 CC:1	CE<bmm_v><p3><pl><bmm_hE><bmm_hE> | CE<bmm_v><p3><sg><bmm_hE><bmm_hE>
+टा	1120	599	RP:358 CL:196 -:41 QF:3 PSP:1	-
+एकटा	243	332	QC:308 NN:11 QF:6 -:3 CL:3 QO:1	-
+हुनका	909	568	PRP:561 DEM:4 -:3	-
+हुनकर	407	234	PRP:220 -:9 NNP:2 NN:2 DEM:1	o<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_pl> | o<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_d><bmm_agr_num_sg> | o<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_pl> | o<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_f><bmm_agr_cas_o><bmm_agr_num_sg> | o<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_pl> | o<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_d><bmm_agr_num_sg> | o<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_pl> | o<prn><p3><pl><obl><bmm_kA><bmm_kA><bmm_agr_gen_m><bmm_agr_cas_o><bmm_agr_num_sg>
+स	11	526	PSP:478 -:25 RB:18 VAUX:2 UNK:2 NN:1	-
+सँ	1736	1868	PSP:1788 RB:45 -:12 VAUX:11 RP:7 NN:3 PRP:2	saz<post>
+सऽ	0	40	PSP:35 RP:5	-
+भ	55	389	VM:354 VAUX:30 -:5	-
+भए	146	42	VM:23 VAUX:17 PSP:1 CC:1	-
+भऽ	1209	507	VM:409 VAUX:71 -:25 PSP:2	-
