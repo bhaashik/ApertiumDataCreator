@@ -1,0 +1,70 @@
+{
+  "bhojpuri": {
+    "original_sha256": "5945606c2b22185389860ba8bf75b2cce27d78ef1575c2f1464aeb3faae6aa85",
+    "restored_sha256": "5945606c2b22185389860ba8bf75b2cce27d78ef1575c2f1464aeb3faae6aa85",
+    "extended_sha256": "f85b57e3face43dd16944a406520a1139a7bc14dc7ea39d4ccffd7606d0ccb81",
+    "audit_sha256": "e212c79c138f1e2113dce536e844c3917b9676022caca4ac736bd14a2c4027cf",
+    "counts": {
+      "blank": 8,
+      "dialect_forms": 12692,
+      "files": 121,
+      "incomplete": 0,
+      "lr_ambiguous": 1155071,
+      "lr_inputs": 2184723,
+      "model_only": 11,
+      "repaired": 324,
+      "rl_ambiguous": 1167249,
+      "rl_inputs": 1543616,
+      "source": 571550,
+      "templates": 682,
+      "unresolved": 7142,
+      "xml": 564419
+    },
+    "errors": {}
+  },
+  "magahi": {
+    "original_sha256": "17eda8095f6cc93566155a614aa0ae41b123bf1498c589edb45476f7ee83bbe1",
+    "restored_sha256": "17eda8095f6cc93566155a614aa0ae41b123bf1498c589edb45476f7ee83bbe1",
+    "extended_sha256": "fddd8326c6d352ce564df168634dd738e7d0d4cb4a4496b01ec34f572a24a22c",
+    "audit_sha256": "89a0aee6ae3d4cc7345a958614563005957194c21bbb4fd3a016f065ff7dbe68",
+    "counts": {
+      "blank": 3,
+      "dialect_forms": 10219,
+      "files": 120,
+      "incomplete": 0,
+      "lr_ambiguous": 843132,
+      "lr_inputs": 1759120,
+      "model_only": 17,
+      "repaired": 75,
+      "rl_ambiguous": 1006593,
+      "rl_inputs": 1244202,
+      "source": 488780,
+      "templates": 682,
+      "unresolved": 8701,
+      "xml": 480096
+    },
+    "errors": {}
+  },
+  "maithili": {
+    "original_sha256": "9cd3b04f8736a4f64f37790fcb9f6e2132c66ab853ca199880227e29f95f7634",
+    "restored_sha256": "9cd3b04f8736a4f64f37790fcb9f6e2132c66ab853ca199880227e29f95f7634",
+    "extended_sha256": "4abea400048a4b68e23eb1660272fb24e050193cc0d8749fc210fa07d664960d",
+    "audit_sha256": "d472aa970ec7aa179c1f827039b172f864e1adbddc99cfb0c21607cf614d9e95",
+    "counts": {
+      "dialect_forms": 14867,
+      "files": 120,
+      "incomplete": 1,
+      "lr_ambiguous": 4495031,
+      "lr_inputs": 5320699,
+      "model_only": 15,
+      "repaired": 740,
+      "rl_ambiguous": 1446273,
+      "rl_inputs": 1687511,
+      "source": 625668,
+      "templates": 646,
+      "unresolved": 28964,
+      "xml": 596719
+    },
+    "errors": {}
+  }
+}

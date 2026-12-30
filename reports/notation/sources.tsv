@@ -1,0 +1,1486 @@
+language	category	possible_slots	legacy	extended
+bhojpuri	Adj_All	1	adj	adj
+magahi	Adj_All	1	adj	adj
+maithili	Adj_All	1	adj	adj
+bhojpuri	Adj_All_e	1	adj emph	adj bmm_emph
+magahi	Adj_All_e	1	adj emph	adj bmm_emph
+maithili	Adj_All_e	1	adj emph	adj bmm_emph
+bhojpuri	Adj_All_e1	1	adj emph1	adj bmm_emph1
+magahi	Adj_All_e1	1	adj emph1	adj bmm_emph1
+maithili	Adj_All_e1	1	adj emph1	adj bmm_emph1
+bhojpuri	Adj_f_vAlI	1	adj f	adj f
+magahi	Adj_f_vAlI	1	adj f	adj f
+maithili	Adj_f_vAlI	1	adj f	adj f
+bhojpuri	Adj_f_e_vAlI	1	adj f emph	adj f bmm_emph
+magahi	Adj_f_e_vAlI	1	adj f emph	adj f bmm_emph
+maithili	Adj_f_e_vAlI	1	adj f emph	adj f bmm_emph
+bhojpuri	Adj_f_e1_vAlI	1	adj f emph1	adj f bmm_emph1
+magahi	Adj_f_e1_vAlI	1	adj f emph1	adj f bmm_emph1
+maithili	Adj_f_e1_vAlI	1	adj f emph1	adj f bmm_emph1
+bhojpuri	Adj_f_s	1	adj f sg	adj f sg
+magahi	Adj_f_s	1	adj f sg	adj f sg
+maithili	Adj_f_s	1	adj f sg	adj f sg
+bhojpuri	Adj_m_vAlA	1	adj m	adj m
+magahi	Adj_m_vAlA	1	adj m	adj m
+maithili	Adj_m_vAlA	1	adj m	adj m
+bhojpuri	Adj_m_e_vAlA	1	adj m emph	adj m bmm_emph
+magahi	Adj_m_e_vAlA	1	adj m emph	adj m bmm_emph
+maithili	Adj_m_e_vAlA	1	adj m emph	adj m bmm_emph
+bhojpuri	Adj_m_e1_vAlA	1	adj m emph1	adj m bmm_emph1
+magahi	Adj_m_e1_vAlA	1	adj m emph1	adj m bmm_emph1
+maithili	Adj_m_e1_vAlA	1	adj m emph1	adj m bmm_emph1
+bhojpuri	Adj_m_s	1	adj m sg	adj m sg
+magahi	Adj_m_s	1	adj m sg	adj m sg
+maithili	Adj_m_s	1	adj m sg	adj m sg
+bhojpuri	Adj_case	1	adj pl d	adj pl nom
+magahi	Adj_case	1	adj pl d	adj pl nom
+maithili	Adj_case	1	adj pl d	adj pl nom
+bhojpuri	Adj_case_e	1	adj pl d emph	adj pl nom bmm_emph
+magahi	Adj_case_e	1	adj pl d emph	adj pl nom bmm_emph
+maithili	Adj_case_e	1	adj pl d emph	adj pl nom bmm_emph
+bhojpuri	Adj_case_e1	1	adj pl d emph1	adj pl nom bmm_emph1
+magahi	Adj_case_e1	1	adj pl d emph1	adj pl nom bmm_emph1
+maithili	Adj_case_e1	1	adj pl d emph1	adj pl nom bmm_emph1
+bhojpuri	Adj_case	2	adj pl o	adj pl obl
+magahi	Adj_case	2	adj pl o	adj pl obl
+maithili	Adj_case	2	adj pl o	adj pl obl
+bhojpuri	Adj_case_e	2	adj pl o emph	adj pl obl bmm_emph
+magahi	Adj_case_e	2	adj pl o emph	adj pl obl bmm_emph
+maithili	Adj_case_e	2	adj pl o emph	adj pl obl bmm_emph
+bhojpuri	Adj_case_e1	2	adj pl o emph1	adj pl obl bmm_emph1
+magahi	Adj_case_e1	2	adj pl o emph1	adj pl obl bmm_emph1
+maithili	Adj_case_e1	2	adj pl o emph1	adj pl obl bmm_emph1
+bhojpuri	Advrb	1	adv	adv
+magahi	Advrb	1	adv	adv
+maithili	Advrb	1	adv	adv
+bhojpuri	Advrb_e	1	adv emph	adv bmm_emph
+magahi	Advrb_e	1	adv emph	adv bmm_emph
+maithili	Advrb_e	1	adv emph	adv bmm_emph
+bhojpuri	Advrb_e1	1	adv emph1	adv bmm_emph1
+magahi	Advrb_e1	1	adv emph1	adv bmm_emph1
+maithili	Advrb_e1	1	adv emph1	adv bmm_emph1
+bhojpuri	Conjctn	1	avy	bmm_avy
+bhojpuri	Intrjctn	1	avy	bmm_avy
+magahi	Conjctn	1	avy	bmm_avy
+magahi	Intrjctn	1	avy	bmm_avy
+maithili	Conjctn	1	avy	bmm_avy
+maithili	Intrjctn	1	avy	bmm_avy
+bhojpuri	Noun_f	2	n f pl 3 d	n f pl nom bmm_p3
+bhojpuri	Noun_f_rednt	2	n f pl 3 d	n f pl nom bmm_p3
+magahi	Noun_f	2	n f pl 3 d	n f pl nom bmm_p3
+magahi	Noun_f_rednt	2	n f pl 3 d	n f pl nom bmm_p3
+maithili	Noun_f	2	n f pl 3 d	n f pl nom bmm_p3
+maithili	Noun_f_rednt	2	n f pl 3 d	n f pl nom bmm_p3
+bhojpuri	Noun_f_e	2	n f pl 3 d emph	n f pl nom bmm_p3 bmm_emph
+magahi	Noun_f_e	2	n f pl 3 d emph	n f pl nom bmm_p3 bmm_emph
+maithili	Noun_f_e	2	n f pl 3 d emph	n f pl nom bmm_p3 bmm_emph
+bhojpuri	Noun_f_e1	2	n f pl 3 d emph1	n f pl nom bmm_p3 bmm_emph1
+magahi	Noun_f_e1	2	n f pl 3 d emph1	n f pl nom bmm_p3 bmm_emph1
+maithili	Noun_f_e1	2	n f pl 3 d emph1	n f pl nom bmm_p3 bmm_emph1
+bhojpuri	Noun_f_rednt_e	2	n f pl 3 d rednt_e	n f pl nom bmm_p3 bmm_rednt_e
+magahi	Noun_f_rednt_e	2	n f pl 3 d rednt_e	n f pl nom bmm_p3 bmm_rednt_e
+maithili	Noun_f_rednt_e	2	n f pl 3 d rednt_e	n f pl nom bmm_p3 bmm_rednt_e
+bhojpuri	Noun_f_rednt_e1	2	n f pl 3 d rednt_e1	n f pl nom bmm_p3 bmm_rednt_e1
+magahi	Noun_f_rednt_e1	2	n f pl 3 d rednt_e1	n f pl nom bmm_p3 bmm_rednt_e1
+maithili	Noun_f_rednt_e1	2	n f pl 3 d rednt_e1	n f pl nom bmm_p3 bmm_rednt_e1
+bhojpuri	Noun_f	4	n f pl 3 o	n f pl obl bmm_p3
+bhojpuri	Noun_f_rednt	4	n f pl 3 o	n f pl obl bmm_p3
+magahi	Noun_f	4	n f pl 3 o	n f pl obl bmm_p3
+magahi	Noun_f_rednt	4	n f pl 3 o	n f pl obl bmm_p3
+maithili	Noun_f	4	n f pl 3 o	n f pl obl bmm_p3
+maithili	Noun_f_rednt	4	n f pl 3 o	n f pl obl bmm_p3
+bhojpuri	Noun_f_e	4	n f pl 3 o emph	n f pl obl bmm_p3 bmm_emph
+magahi	Noun_f_e	4	n f pl 3 o emph	n f pl obl bmm_p3 bmm_emph
+maithili	Noun_f_e	4	n f pl 3 o emph	n f pl obl bmm_p3 bmm_emph
+bhojpuri	Noun_f_e1	4	n f pl 3 o emph1	n f pl obl bmm_p3 bmm_emph1
+magahi	Noun_f_e1	4	n f pl 3 o emph1	n f pl obl bmm_p3 bmm_emph1
+bhojpuri	Noun_f_rednt_e	4	n f pl 3 o rednt emph	n f pl obl bmm_p3 bmm_rednt bmm_emph
+magahi	Noun_f_rednt_e	4	n f pl 3 o rednt emph	n f pl obl bmm_p3 bmm_rednt bmm_emph
+maithili	Noun_f_rednt_e	4	n f pl 3 o rednt emph	n f pl obl bmm_p3 bmm_rednt bmm_emph
+bhojpuri	Noun_f_rednt_e1	4	n f pl 3 o rednt_e1	n f pl obl bmm_p3 bmm_rednt_e1
+magahi	Noun_f_rednt_e1	4	n f pl 3 o rednt_e1	n f pl obl bmm_p3 bmm_rednt_e1
+maithili	Noun_f_rednt_e1	4	n f pl 3 o rednt_e1	n f pl obl bmm_p3 bmm_rednt_e1
+bhojpuri	Noun_f	1	n f sg 3 d	n f sg nom bmm_p3
+bhojpuri	Noun_f_rednt	1	n f sg 3 d	n f sg nom bmm_p3
+magahi	Noun_f	1	n f sg 3 d	n f sg nom bmm_p3
+magahi	Noun_f_rednt	1	n f sg 3 d	n f sg nom bmm_p3
+maithili	Noun_f	1	n f sg 3 d	n f sg nom bmm_p3
+maithili	Noun_f_rednt	1	n f sg 3 d	n f sg nom bmm_p3
+bhojpuri	Noun_f_e	1	n f sg 3 d emph	n f sg nom bmm_p3 bmm_emph
+magahi	Noun_f_e	1	n f sg 3 d emph	n f sg nom bmm_p3 bmm_emph
+maithili	Noun_f_e	1	n f sg 3 d emph	n f sg nom bmm_p3 bmm_emph
+bhojpuri	Noun_f_e1	1	n f sg 3 d emph1	n f sg nom bmm_p3 bmm_emph1
+magahi	Noun_f_e1	1	n f sg 3 d emph1	n f sg nom bmm_p3 bmm_emph1
+maithili	Noun_f_e1	1	n f sg 3 d emph1	n f sg nom bmm_p3 bmm_emph1
+bhojpuri	Noun_f_rednt_e	1	n f sg 3 d rednt_e	n f sg nom bmm_p3 bmm_rednt_e
+magahi	Noun_f_rednt_e	1	n f sg 3 d rednt_e	n f sg nom bmm_p3 bmm_rednt_e
+maithili	Noun_f_rednt_e	1	n f sg 3 d rednt_e	n f sg nom bmm_p3 bmm_rednt_e
+bhojpuri	Noun_f_rednt_e1	1	n f sg 3 d rednt_e1	n f sg nom bmm_p3 bmm_rednt_e1
+magahi	Noun_f_rednt_e1	1	n f sg 3 d rednt_e1	n f sg nom bmm_p3 bmm_rednt_e1
+maithili	Noun_f_rednt_e1	1	n f sg 3 d rednt_e1	n f sg nom bmm_p3 bmm_rednt_e1
+bhojpuri	Noun_f	3	n f sg 3 o	n f sg obl bmm_p3
+bhojpuri	Noun_f_rednt	3	n f sg 3 o	n f sg obl bmm_p3
+magahi	Noun_f	3	n f sg 3 o	n f sg obl bmm_p3
+magahi	Noun_f_rednt	3	n f sg 3 o	n f sg obl bmm_p3
+maithili	Noun_f	3	n f sg 3 o	n f sg obl bmm_p3
+maithili	Noun_f_rednt	3	n f sg 3 o	n f sg obl bmm_p3
+bhojpuri	Noun_f_e	3	n f sg 3 o emph	n f sg obl bmm_p3 bmm_emph
+magahi	Noun_f_e	3	n f sg 3 o emph	n f sg obl bmm_p3 bmm_emph
+maithili	Noun_f_e	3	n f sg 3 o emph	n f sg obl bmm_p3 bmm_emph
+bhojpuri	Noun_f_e1	3	n f sg 3 o emph1	n f sg obl bmm_p3 bmm_emph1
+magahi	Noun_f_e1	3	n f sg 3 o emph1	n f sg obl bmm_p3 bmm_emph1
+maithili	Noun_f_e1	3	n f sg 3 o emph1	n f sg obl bmm_p3 bmm_emph1
+bhojpuri	Noun_f_rednt_e	3	n f sg 3 o rednt_e	n f sg obl bmm_p3 bmm_rednt_e
+magahi	Noun_f_rednt_e	3	n f sg 3 o rednt_e	n f sg obl bmm_p3 bmm_rednt_e
+maithili	Noun_f_rednt_e	3	n f sg 3 o rednt_e	n f sg obl bmm_p3 bmm_rednt_e
+bhojpuri	Noun_f_rednt_e1	3	n f sg 3 o rednt_e1	n f sg obl bmm_p3 bmm_rednt_e1
+magahi	Noun_f_rednt_e1	3	n f sg 3 o rednt_e1	n f sg obl bmm_p3 bmm_rednt_e1
+maithili	Noun_f_rednt_e1	3	n f sg 3 o rednt_e1	n f sg obl bmm_p3 bmm_rednt_e1
+bhojpuri	Noun_m	2	n m pl 3 d	n m pl nom bmm_p3
+bhojpuri	Noun_m_rednt	2	n m pl 3 d	n m pl nom bmm_p3
+magahi	Noun_m	2	n m pl 3 d	n m pl nom bmm_p3
+magahi	Noun_m_rednt	2	n m pl 3 d	n m pl nom bmm_p3
+maithili	Noun_m	2	n m pl 3 d	n m pl nom bmm_p3
+maithili	Noun_m_rednt	2	n m pl 3 d	n m pl nom bmm_p3
+bhojpuri	Noun_m_e	2	n m pl 3 d emph	n m pl nom bmm_p3 bmm_emph
+magahi	Noun_m_e	2	n m pl 3 d emph	n m pl nom bmm_p3 bmm_emph
+maithili	Noun_m_e	2	n m pl 3 d emph	n m pl nom bmm_p3 bmm_emph
+bhojpuri	Noun_m_e1	2	n m pl 3 d emph1	n m pl nom bmm_p3 bmm_emph1
+magahi	Noun_m_e1	2	n m pl 3 d emph1	n m pl nom bmm_p3 bmm_emph1
+maithili	Noun_m_e1	2	n m pl 3 d emph1	n m pl nom bmm_p3 bmm_emph1
+bhojpuri	Noun_m_rednt_e	2	n m pl 3 d rednt_e	n m pl nom bmm_p3 bmm_rednt_e
+magahi	Noun_m_rednt_e	2	n m pl 3 d rednt_e	n m pl nom bmm_p3 bmm_rednt_e
+maithili	Noun_m_rednt_e	2	n m pl 3 d rednt_e	n m pl nom bmm_p3 bmm_rednt_e
+bhojpuri	Noun_m_rednt_e1	2	n m pl 3 d rednt_e1	n m pl nom bmm_p3 bmm_rednt_e1
+magahi	Noun_m_rednt_e1	2	n m pl 3 d rednt_e1	n m pl nom bmm_p3 bmm_rednt_e1
+maithili	Noun_m_rednt_e1	2	n m pl 3 d rednt_e1	n m pl nom bmm_p3 bmm_rednt_e1
+bhojpuri	Noun_m	4	n m pl 3 o	n m pl obl bmm_p3
+bhojpuri	Noun_m_rednt	4	n m pl 3 o	n m pl obl bmm_p3
+magahi	Noun_m	4	n m pl 3 o	n m pl obl bmm_p3
+magahi	Noun_m_rednt	4	n m pl 3 o	n m pl obl bmm_p3
+maithili	Noun_m	4	n m pl 3 o	n m pl obl bmm_p3
+maithili	Noun_m_rednt	4	n m pl 3 o	n m pl obl bmm_p3
+bhojpuri	Noun_m_e	4	n m pl 3 o emph	n m pl obl bmm_p3 bmm_emph
+magahi	Noun_m_e	4	n m pl 3 o emph	n m pl obl bmm_p3 bmm_emph
+maithili	Noun_m_e	4	n m pl 3 o emph	n m pl obl bmm_p3 bmm_emph
+bhojpuri	Noun_m_e1	4	n m pl 3 o emph1	n m pl obl bmm_p3 bmm_emph1
+magahi	Noun_m_e1	4	n m pl 3 o emph1	n m pl obl bmm_p3 bmm_emph1
+maithili	Noun_m_e1	4	n m pl 3 o emph1	n m pl obl bmm_p3 bmm_emph1
+bhojpuri	Noun_m_rednt_e	4	n m pl 3 o rednt_e	n m pl obl bmm_p3 bmm_rednt_e
+magahi	Noun_m_rednt_e	4	n m pl 3 o rednt_e	n m pl obl bmm_p3 bmm_rednt_e
+maithili	Noun_m_rednt_e	4	n m pl 3 o rednt_e	n m pl obl bmm_p3 bmm_rednt_e
+bhojpuri	Noun_m_rednt_e1	4	n m pl 3 o rednt_e1	n m pl obl bmm_p3 bmm_rednt_e1
+magahi	Noun_m_rednt_e1	4	n m pl 3 o rednt_e1	n m pl obl bmm_p3 bmm_rednt_e1
+maithili	Noun_m_rednt_e1	4	n m pl 3 o rednt_e1	n m pl obl bmm_p3 bmm_rednt_e1
+bhojpuri	Noun_m	1	n m sg 3 d	n m sg nom bmm_p3
+bhojpuri	Noun_m_rednt	1	n m sg 3 d	n m sg nom bmm_p3
+magahi	Noun_m	1	n m sg 3 d	n m sg nom bmm_p3
+magahi	Noun_m_rednt	1	n m sg 3 d	n m sg nom bmm_p3
+maithili	Noun_m	1	n m sg 3 d	n m sg nom bmm_p3
+maithili	Noun_m_rednt	1	n m sg 3 d	n m sg nom bmm_p3
+bhojpuri	Noun_m_e	1	n m sg 3 d emph	n m sg nom bmm_p3 bmm_emph
+magahi	Noun_m_e	1	n m sg 3 d emph	n m sg nom bmm_p3 bmm_emph
+maithili	Noun_m_e	1	n m sg 3 d emph	n m sg nom bmm_p3 bmm_emph
+bhojpuri	Noun_m_e1	1	n m sg 3 d emph1	n m sg nom bmm_p3 bmm_emph1
+magahi	Noun_m_e1	1	n m sg 3 d emph1	n m sg nom bmm_p3 bmm_emph1
+maithili	Noun_m_e1	1	n m sg 3 d emph1	n m sg nom bmm_p3 bmm_emph1
+bhojpuri	Noun_m_rednt_e	1	n m sg 3 d rednt_e	n m sg nom bmm_p3 bmm_rednt_e
+magahi	Noun_m_rednt_e	1	n m sg 3 d rednt_e	n m sg nom bmm_p3 bmm_rednt_e
+maithili	Noun_m_rednt_e	1	n m sg 3 d rednt_e	n m sg nom bmm_p3 bmm_rednt_e
+bhojpuri	Noun_m_rednt_e1	1	n m sg 3 d rednt_e1	n m sg nom bmm_p3 bmm_rednt_e1
+magahi	Noun_m_rednt_e1	1	n m sg 3 d rednt_e1	n m sg nom bmm_p3 bmm_rednt_e1
+maithili	Noun_m_rednt_e1	1	n m sg 3 d rednt_e1	n m sg nom bmm_p3 bmm_rednt_e1
+bhojpuri	Noun_m	3	n m sg 3 o	n m sg obl bmm_p3
+bhojpuri	Noun_m_rednt	3	n m sg 3 o	n m sg obl bmm_p3
+magahi	Noun_m	3	n m sg 3 o	n m sg obl bmm_p3
+magahi	Noun_m_rednt	3	n m sg 3 o	n m sg obl bmm_p3
+maithili	Noun_m	3	n m sg 3 o	n m sg obl bmm_p3
+maithili	Noun_m_rednt	3	n m sg 3 o	n m sg obl bmm_p3
+bhojpuri	Noun_m_e	3	n m sg 3 o emph	n m sg obl bmm_p3 bmm_emph
+magahi	Noun_m_e	3	n m sg 3 o emph	n m sg obl bmm_p3 bmm_emph
+maithili	Noun_m_e	3	n m sg 3 o emph	n m sg obl bmm_p3 bmm_emph
+bhojpuri	Noun_m_e1	3	n m sg 3 o emph1	n m sg obl bmm_p3 bmm_emph1
+magahi	Noun_m_e1	3	n m sg 3 o emph1	n m sg obl bmm_p3 bmm_emph1
+maithili	Noun_m_e1	3	n m sg 3 o emph1	n m sg obl bmm_p3 bmm_emph1
+bhojpuri	Noun_m_rednt_e	3	n m sg 3 o rednt_e	n m sg obl bmm_p3 bmm_rednt_e
+magahi	Noun_m_rednt_e	3	n m sg 3 o rednt_e	n m sg obl bmm_p3 bmm_rednt_e
+maithili	Noun_m_rednt_e	3	n m sg 3 o rednt_e	n m sg obl bmm_p3 bmm_rednt_e
+bhojpuri	Noun_m_rednt_e1	3	n m sg 3 o rednt_e1	n m sg obl bmm_p3 bmm_rednt_e1
+magahi	Noun_m_rednt_e1	3	n m sg 3 o rednt_e1	n m sg obl bmm_p3 bmm_rednt_e1
+maithili	Noun_m_rednt_e1	3	n m sg 3 o rednt_e1	n m sg obl bmm_p3 bmm_rednt_e1
+bhojpuri	Pro_self_e_h	1	pn 2 d emph hon	prn p2 nom bmm_emph bmm_hon
+magahi	Pro_self_e_h	1	pn 2 d emph hon	prn p2 nom bmm_emph bmm_hon
+maithili	Pro_self_e_h	1	pn 2 d emph hon	prn p2 nom bmm_emph bmm_hon
+bhojpuri	Pro_self_e1_h	1	pn 2 d emph1 hon	prn p2 nom bmm_emph1 bmm_hon
+magahi	Pro_self_e1_h	1	pn 2 d emph1 hon	prn p2 nom bmm_emph1 bmm_hon
+maithili	Pro_self_e1_h	1	pn 2 d emph1 hon	prn p2 nom bmm_emph1 bmm_hon
+bhojpuri	Pro_self_h	1	pn 2 d hon	prn p2 nom bmm_hon
+magahi	Pro_self_h	1	pn 2 d hon	prn p2 nom bmm_hon
+maithili	Pro_self_h	1	pn 2 d hon	prn p2 nom bmm_hon
+bhojpuri	Pro_self_e_h	2	pn 2 o emph hon	prn p2 obl bmm_emph bmm_hon
+magahi	Pro_self_e_h	2	pn 2 o emph hon	prn p2 obl bmm_emph bmm_hon
+maithili	Pro_self_e_h	2	pn 2 o emph hon	prn p2 obl bmm_emph bmm_hon
+bhojpuri	Pro_self_e1_h	2	pn 2 o emph1 hon	prn p2 obl bmm_emph1 bmm_hon
+magahi	Pro_self_e1_h	2	pn 2 o emph1 hon	prn p2 obl bmm_emph1 bmm_hon
+maithili	Pro_self_e1_h	2	pn 2 o emph1 hon	prn p2 obl bmm_emph1 bmm_hon
+bhojpuri	Pro_self	1	pn 2 o hon	prn p2 obl bmm_hon
+magahi	Pro_self	1	pn 2 o hon	prn p2 obl bmm_hon
+maithili	Pro_self	1	pn 2 o hon	prn p2 obl bmm_hon
+bhojpuri	RaRTI_self	6	pn 2 o kA kA agr_gen_f agr_cas_d agr_num_pl hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_hon
+magahi	RaRTI_self	6	pn 2 o kA kA agr_gen_f agr_cas_d agr_num_pl hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_hon
+maithili	RaRTI_self	6	pn 2 o kA kA agr_gen_f agr_cas_d agr_num_pl hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_hon
+bhojpuri	RaRTI_self	5	pn 2 o kA kA agr_gen_f agr_cas_d agr_num_sg hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_hon
+magahi	RaRTI_self	5	pn 2 o kA kA agr_gen_f agr_cas_d agr_num_sg hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_hon
+maithili	RaRTI_self	5	pn 2 o kA kA agr_gen_f agr_cas_d agr_num_sg hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_hon
+bhojpuri	RaRTI_self	8	pn 2 o kA kA agr_gen_f agr_cas_o agr_num_pl hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_hon
+magahi	RaRTI_self	8	pn 2 o kA kA agr_gen_f agr_cas_o agr_num_pl hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_hon
+maithili	RaRTI_self	8	pn 2 o kA kA agr_gen_f agr_cas_o agr_num_pl hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_hon
+bhojpuri	RaRTI_self	7	pn 2 o kA kA agr_gen_f agr_cas_o agr_num_sg hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_hon
+magahi	RaRTI_self	7	pn 2 o kA kA agr_gen_f agr_cas_o agr_num_sg hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_hon
+maithili	RaRTI_self	7	pn 2 o kA kA agr_gen_f agr_cas_o agr_num_sg hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_hon
+bhojpuri	RaRTI_self	2	pn 2 o kA kA agr_gen_m agr_cas_d agr_num_pl hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_hon
+magahi	RaRTI_self	2	pn 2 o kA kA agr_gen_m agr_cas_d agr_num_pl hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_hon
+maithili	RaRTI_self	2	pn 2 o kA kA agr_gen_m agr_cas_d agr_num_pl hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_hon
+bhojpuri	RaRTI_self	1	pn 2 o kA kA agr_gen_m agr_cas_d agr_num_sg hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_hon
+magahi	RaRTI_self	1	pn 2 o kA kA agr_gen_m agr_cas_d agr_num_sg hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_hon
+maithili	RaRTI_self	1	pn 2 o kA kA agr_gen_m agr_cas_d agr_num_sg hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_hon
+bhojpuri	RaRTI_self	4	pn 2 o kA kA agr_gen_m agr_cas_o agr_num_pl hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_hon
+magahi	RaRTI_self	4	pn 2 o kA kA agr_gen_m agr_cas_o agr_num_pl hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_hon
+maithili	RaRTI_self	4	pn 2 o kA kA agr_gen_m agr_cas_o agr_num_pl hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_hon
+bhojpuri	RaRTI_self	3	pn 2 o kA kA agr_gen_m agr_cas_o agr_num_sg hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_hon
+magahi	RaRTI_self	3	pn 2 o kA kA agr_gen_m agr_cas_o agr_num_sg hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_hon
+maithili	RaRTI_self	3	pn 2 o kA kA agr_gen_m agr_cas_o agr_num_sg hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_hon
+bhojpuri	Pro_self	3	pn 2 o ko ko hon	prn p2 obl bmm_ko bmm_ko bmm_hon
+magahi	Pro_self	3	pn 2 o ko ko hon	prn p2 obl bmm_ko bmm_ko bmm_hon
+maithili	Pro_self	3	pn 2 o ko ko hon	prn p2 obl bmm_ko bmm_ko bmm_hon
+bhojpuri	Pro_self	5	pn 2 o meM meM hon	prn p2 obl bmm_meM bmm_meM bmm_hon
+magahi	Pro_self	5	pn 2 o meM meM hon	prn p2 obl bmm_meM bmm_meM bmm_hon
+maithili	Pro_self	5	pn 2 o meM meM hon	prn p2 obl bmm_meM bmm_meM bmm_hon
+bhojpuri	Pro_self	6	pn 2 o para para hon	prn p2 obl bmm_para bmm_para bmm_hon
+magahi	Pro_self	6	pn 2 o para para hon	prn p2 obl bmm_para bmm_para bmm_hon
+maithili	Pro_self	6	pn 2 o para para hon	prn p2 obl bmm_para bmm_para bmm_hon
+bhojpuri	Pro_self	4	pn 2 o se se hon	prn p2 obl bmm_se bmm_se bmm_hon
+magahi	Pro_self	4	pn 2 o se se hon	prn p2 obl bmm_se bmm_se bmm_hon
+maithili	Pro_self	4	pn 2 o se se hon	prn p2 obl bmm_se bmm_se bmm_hon
+bhojpuri	Dexis_Pro	1	pn 3 dexis	prn p3 bmm_dexis
+magahi	Dexis_Pro	1	pn 3 dexis	prn p3 bmm_dexis
+maithili	Dexis_Pro	1	pn 3 dexis	prn p3 bmm_dexis
+bhojpuri	Dexis_Pro_e	1	pn 3 dexis emph	prn p3 bmm_dexis bmm_emph
+magahi	Dexis_Pro_e	1	pn 3 dexis emph	prn p3 bmm_dexis bmm_emph
+maithili	Dexis_Pro_e	1	pn 3 dexis emph	prn p3 bmm_dexis bmm_emph
+bhojpuri	Dexis_Pro_e1	1	pn 3 dexis emph1	prn p3 bmm_dexis bmm_emph1
+magahi	Dexis_Pro_e1	1	pn 3 dexis emph1	prn p3 bmm_dexis bmm_emph1
+maithili	Dexis_Pro_e1	1	pn 3 dexis emph1	prn p3 bmm_dexis bmm_emph1
+bhojpuri	Dexis_Oblq_Pro	1	pn 3 o dexis	prn p3 obl bmm_dexis
+magahi	Dexis_Oblq_Pro	1	pn 3 o dexis	prn p3 obl bmm_dexis
+maithili	Dexis_Oblq_Pro	1	pn 3 o dexis	prn p3 obl bmm_dexis
+bhojpuri	Dexis_Oblq_Pro_e	1	pn 3 o dexis emph	prn p3 obl bmm_dexis bmm_emph
+magahi	Dexis_Oblq_Pro_e	1	pn 3 o dexis emph	prn p3 obl bmm_dexis bmm_emph
+maithili	Dexis_Oblq_Pro_e	1	pn 3 o dexis emph	prn p3 obl bmm_dexis bmm_emph
+bhojpuri	Dexis_Oblq_Pro_e1	1	pn 3 o dexis emph1	prn p3 obl bmm_dexis bmm_emph1
+magahi	Dexis_Oblq_Pro_e1	1	pn 3 o dexis emph1	prn p3 obl bmm_dexis bmm_emph1
+maithili	Dexis_Oblq_Pro_e1	1	pn 3 o dexis emph1	prn p3 obl bmm_dexis bmm_emph1
+bhojpuri	Pro_d_u	2	pn pl 1 d	prn p1 pl nom
+magahi	Pro_d_u	2	pn pl 1 d	prn p1 pl nom
+maithili	Pro_d_u	2	pn pl 1 d	prn p1 pl nom
+bhojpuri	Pro_d_u_e	2	pn pl 1 d emph	prn p1 pl nom bmm_emph
+magahi	Pro_d_u_e	2	pn pl 1 d emph	prn p1 pl nom bmm_emph
+maithili	Pro_d_u_e	2	pn pl 1 d emph	prn p1 pl nom bmm_emph
+bhojpuri	Pro_d_u_e1	2	pn pl 1 d emph1	prn p1 pl nom bmm_emph1
+magahi	Pro_d_u_e1	2	pn pl 1 d emph1	prn p1 pl nom bmm_emph1
+maithili	Pro_d_u_e1	2	pn pl 1 d emph1	prn p1 pl nom bmm_emph1
+bhojpuri	Pro_o_u	2	pn pl 1 o	prn p1 pl obl
+bhojpuri	Pro_u	7	pn pl 1 o	prn p1 pl obl
+magahi	Pro_o_u	2	pn pl 1 o	prn p1 pl obl
+magahi	Pro_u	7	pn pl 1 o	prn p1 pl obl
+maithili	Pro_o_u	2	pn pl 1 o	prn p1 pl obl
+maithili	Pro_u	7	pn pl 1 o	prn p1 pl obl
+bhojpuri	Pro_u_e	7	pn pl 1 o emph	prn p1 pl obl bmm_emph
+magahi	Pro_u_e	7	pn pl 1 o emph	prn p1 pl obl bmm_emph
+maithili	Pro_u_e	7	pn pl 1 o emph	prn p1 pl obl bmm_emph
+bhojpuri	Pro_u_e1	7	pn pl 1 o emph1	prn p1 pl obl bmm_emph1
+magahi	Pro_u_e1	7	pn pl 1 o emph1	prn p1 pl obl bmm_emph1
+maithili	Pro_u_e1	7	pn pl 1 o emph1	prn p1 pl obl bmm_emph1
+bhojpuri	RaRTI_u	14	pn pl 1 o kA kA agr_gen_f agr_cas_d agr_num_pl	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl
+magahi	RaRTI_u	14	pn pl 1 o kA kA agr_gen_f agr_cas_d agr_num_pl	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl
+maithili	RaRTI_u	14	pn pl 1 o kA kA agr_gen_f agr_cas_d agr_num_pl	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl
+bhojpuri	RaRTI_u_e	14	pn pl 1 o kA kA agr_gen_f agr_cas_d agr_num_pl emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+magahi	RaRTI_u_e	14	pn pl 1 o kA kA agr_gen_f agr_cas_d agr_num_pl emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+maithili	RaRTI_u_e	14	pn pl 1 o kA kA agr_gen_f agr_cas_d agr_num_pl emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+bhojpuri	RaRTI_u_e1	14	pn pl 1 o kA kA agr_gen_f agr_cas_d agr_num_pl emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+magahi	RaRTI_u_e1	14	pn pl 1 o kA kA agr_gen_f agr_cas_d agr_num_pl emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+maithili	RaRTI_u_e1	14	pn pl 1 o kA kA agr_gen_f agr_cas_d agr_num_pl emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+bhojpuri	RaRTI_u	13	pn pl 1 o kA kA agr_gen_f agr_cas_d agr_num_sg	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg
+magahi	RaRTI_u	13	pn pl 1 o kA kA agr_gen_f agr_cas_d agr_num_sg	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg
+maithili	RaRTI_u	13	pn pl 1 o kA kA agr_gen_f agr_cas_d agr_num_sg	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg
+bhojpuri	RaRTI_u_e	13	pn pl 1 o kA kA agr_gen_f agr_cas_d agr_num_sg emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+magahi	RaRTI_u_e	13	pn pl 1 o kA kA agr_gen_f agr_cas_d agr_num_sg emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+maithili	RaRTI_u_e	13	pn pl 1 o kA kA agr_gen_f agr_cas_d agr_num_sg emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+bhojpuri	RaRTI_u_e1	13	pn pl 1 o kA kA agr_gen_f agr_cas_d agr_num_sg emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+magahi	RaRTI_u_e1	13	pn pl 1 o kA kA agr_gen_f agr_cas_d agr_num_sg emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+maithili	RaRTI_u_e1	13	pn pl 1 o kA kA agr_gen_f agr_cas_d agr_num_sg emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+bhojpuri	RaRTI_u	16	pn pl 1 o kA kA agr_gen_f agr_cas_o agr_num_pl	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl
+magahi	RaRTI_u	16	pn pl 1 o kA kA agr_gen_f agr_cas_o agr_num_pl	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl
+maithili	RaRTI_u	16	pn pl 1 o kA kA agr_gen_f agr_cas_o agr_num_pl	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl
+bhojpuri	RaRTI_u_e	16	pn pl 1 o kA kA agr_gen_f agr_cas_o agr_num_pl emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+magahi	RaRTI_u_e	16	pn pl 1 o kA kA agr_gen_f agr_cas_o agr_num_pl emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+maithili	RaRTI_u_e	16	pn pl 1 o kA kA agr_gen_f agr_cas_o agr_num_pl emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+bhojpuri	RaRTI_u_e1	16	pn pl 1 o kA kA agr_gen_f agr_cas_o agr_num_pl emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+magahi	RaRTI_u_e1	16	pn pl 1 o kA kA agr_gen_f agr_cas_o agr_num_pl emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+maithili	RaRTI_u_e1	16	pn pl 1 o kA kA agr_gen_f agr_cas_o agr_num_pl emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+bhojpuri	RaRTI_u	15	pn pl 1 o kA kA agr_gen_f agr_cas_o agr_num_sg	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg
+magahi	RaRTI_u	15	pn pl 1 o kA kA agr_gen_f agr_cas_o agr_num_sg	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg
+maithili	RaRTI_u	15	pn pl 1 o kA kA agr_gen_f agr_cas_o agr_num_sg	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg
+bhojpuri	RaRTI_u_e	15	pn pl 1 o kA kA agr_gen_f agr_cas_o agr_num_sg emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+magahi	RaRTI_u_e	15	pn pl 1 o kA kA agr_gen_f agr_cas_o agr_num_sg emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+maithili	RaRTI_u_e	15	pn pl 1 o kA kA agr_gen_f agr_cas_o agr_num_sg emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+bhojpuri	RaRTI_u_e1	15	pn pl 1 o kA kA agr_gen_f agr_cas_o agr_num_sg emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+magahi	RaRTI_u_e1	15	pn pl 1 o kA kA agr_gen_f agr_cas_o agr_num_sg emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+maithili	RaRTI_u_e1	15	pn pl 1 o kA kA agr_gen_f agr_cas_o agr_num_sg emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+bhojpuri	RaRTI_u	10	pn pl 1 o kA kA agr_gen_m agr_cas_d agr_num_pl	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl
+magahi	RaRTI_u	10	pn pl 1 o kA kA agr_gen_m agr_cas_d agr_num_pl	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl
+maithili	RaRTI_u	10	pn pl 1 o kA kA agr_gen_m agr_cas_d agr_num_pl	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl
+bhojpuri	RaRTI_u_e	10	pn pl 1 o kA kA agr_gen_m agr_cas_d agr_num_pl emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+magahi	RaRTI_u_e	10	pn pl 1 o kA kA agr_gen_m agr_cas_d agr_num_pl emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+maithili	RaRTI_u_e	10	pn pl 1 o kA kA agr_gen_m agr_cas_d agr_num_pl emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+bhojpuri	RaRTI_u_e1	10	pn pl 1 o kA kA agr_gen_m agr_cas_d agr_num_pl emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+magahi	RaRTI_u_e1	10	pn pl 1 o kA kA agr_gen_m agr_cas_d agr_num_pl emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+maithili	RaRTI_u_e1	10	pn pl 1 o kA kA agr_gen_m agr_cas_d agr_num_pl emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+bhojpuri	RaRTI_u	9	pn pl 1 o kA kA agr_gen_m agr_cas_d agr_num_sg	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg
+magahi	RaRTI_u	9	pn pl 1 o kA kA agr_gen_m agr_cas_d agr_num_sg	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg
+maithili	RaRTI_u	9	pn pl 1 o kA kA agr_gen_m agr_cas_d agr_num_sg	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg
+bhojpuri	RaRTI_u_e	9	pn pl 1 o kA kA agr_gen_m agr_cas_d agr_num_sg emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+magahi	RaRTI_u_e	9	pn pl 1 o kA kA agr_gen_m agr_cas_d agr_num_sg emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+maithili	RaRTI_u_e	9	pn pl 1 o kA kA agr_gen_m agr_cas_d agr_num_sg emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+bhojpuri	RaRTI_u_e1	9	pn pl 1 o kA kA agr_gen_m agr_cas_d agr_num_sg emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+magahi	RaRTI_u_e1	9	pn pl 1 o kA kA agr_gen_m agr_cas_d agr_num_sg emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+maithili	RaRTI_u_e1	9	pn pl 1 o kA kA agr_gen_m agr_cas_d agr_num_sg emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+bhojpuri	RaRTI_u	12	pn pl 1 o kA kA agr_gen_m agr_cas_o agr_num_pl	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl
+magahi	RaRTI_u	12	pn pl 1 o kA kA agr_gen_m agr_cas_o agr_num_pl	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl
+maithili	RaRTI_u	12	pn pl 1 o kA kA agr_gen_m agr_cas_o agr_num_pl	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl
+bhojpuri	RaRTI_u_e	12	pn pl 1 o kA kA agr_gen_m agr_cas_o agr_num_pl emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+magahi	RaRTI_u_e	12	pn pl 1 o kA kA agr_gen_m agr_cas_o agr_num_pl emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+maithili	RaRTI_u_e	12	pn pl 1 o kA kA agr_gen_m agr_cas_o agr_num_pl emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+bhojpuri	RaRTI_u_e1	12	pn pl 1 o kA kA agr_gen_m agr_cas_o agr_num_pl emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+magahi	RaRTI_u_e1	12	pn pl 1 o kA kA agr_gen_m agr_cas_o agr_num_pl emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+maithili	RaRTI_u_e1	12	pn pl 1 o kA kA agr_gen_m agr_cas_o agr_num_pl emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+bhojpuri	RaRTI_u	11	pn pl 1 o kA kA agr_gen_m agr_cas_o agr_num_sg	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg
+magahi	RaRTI_u	11	pn pl 1 o kA kA agr_gen_m agr_cas_o agr_num_sg	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg
+maithili	RaRTI_u	11	pn pl 1 o kA kA agr_gen_m agr_cas_o agr_num_sg	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg
+bhojpuri	RaRTI_u_e	11	pn pl 1 o kA kA agr_gen_m agr_cas_o agr_num_sg emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+magahi	RaRTI_u_e	11	pn pl 1 o kA kA agr_gen_m agr_cas_o agr_num_sg emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+maithili	RaRTI_u_e	11	pn pl 1 o kA kA agr_gen_m agr_cas_o agr_num_sg emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+bhojpuri	RaRTI_u_e1	11	pn pl 1 o kA kA agr_gen_m agr_cas_o agr_num_sg emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+magahi	RaRTI_u_e1	11	pn pl 1 o kA kA agr_gen_m agr_cas_o agr_num_sg emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+maithili	RaRTI_u_e1	11	pn pl 1 o kA kA agr_gen_m agr_cas_o agr_num_sg emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+bhojpuri	Pro_u	9	pn pl 1 o ko ko	prn p1 pl obl bmm_ko bmm_ko
+magahi	Pro_u	9	pn pl 1 o ko ko	prn p1 pl obl bmm_ko bmm_ko
+maithili	Pro_u	9	pn pl 1 o ko ko	prn p1 pl obl bmm_ko bmm_ko
+bhojpuri	Pro_u_e	9	pn pl 1 o ko ko emph	prn p1 pl obl bmm_ko bmm_ko bmm_emph
+magahi	Pro_u_e	9	pn pl 1 o ko ko emph	prn p1 pl obl bmm_ko bmm_ko bmm_emph
+maithili	Pro_u_e	9	pn pl 1 o ko ko emph	prn p1 pl obl bmm_ko bmm_ko bmm_emph
+bhojpuri	Pro_u_e1	9	pn pl 1 o ko ko emph1	prn p1 pl obl bmm_ko bmm_ko bmm_emph1
+magahi	Pro_u_e1	9	pn pl 1 o ko ko emph1	prn p1 pl obl bmm_ko bmm_ko bmm_emph1
+maithili	Pro_u_e1	9	pn pl 1 o ko ko emph1	prn p1 pl obl bmm_ko bmm_ko bmm_emph1
+bhojpuri	Pro_u	11	pn pl 1 o meM meM	prn p1 pl obl bmm_meM bmm_meM
+magahi	Pro_u	11	pn pl 1 o meM meM	prn p1 pl obl bmm_meM bmm_meM
+maithili	Pro_u	11	pn pl 1 o meM meM	prn p1 pl obl bmm_meM bmm_meM
+bhojpuri	Pro_u_e	11	pn pl 1 o meM meM emph	prn p1 pl obl bmm_meM bmm_meM bmm_emph
+magahi	Pro_u_e	11	pn pl 1 o meM meM emph	prn p1 pl obl bmm_meM bmm_meM bmm_emph
+maithili	Pro_u_e	11	pn pl 1 o meM meM emph	prn p1 pl obl bmm_meM bmm_meM bmm_emph
+bhojpuri	Pro_u_e1	11	pn pl 1 o meM meM emph1	prn p1 pl obl bmm_meM bmm_meM bmm_emph1
+magahi	Pro_u_e1	11	pn pl 1 o meM meM emph1	prn p1 pl obl bmm_meM bmm_meM bmm_emph1
+maithili	Pro_u_e1	11	pn pl 1 o meM meM emph1	prn p1 pl obl bmm_meM bmm_meM bmm_emph1
+bhojpuri	Pro_u	12	pn pl 1 o para para	prn p1 pl obl bmm_para bmm_para
+magahi	Pro_u	12	pn pl 1 o para para	prn p1 pl obl bmm_para bmm_para
+maithili	Pro_u	12	pn pl 1 o para para	prn p1 pl obl bmm_para bmm_para
+bhojpuri	Pro_u_e	12	pn pl 1 o para para emph	prn p1 pl obl bmm_para bmm_para bmm_emph
+magahi	Pro_u_e	12	pn pl 1 o para para emph	prn p1 pl obl bmm_para bmm_para bmm_emph
+maithili	Pro_u_e	12	pn pl 1 o para para emph	prn p1 pl obl bmm_para bmm_para bmm_emph
+bhojpuri	Pro_u_e1	12	pn pl 1 o para para emph1	prn p1 pl obl bmm_para bmm_para bmm_emph1
+magahi	Pro_u_e1	12	pn pl 1 o para para emph1	prn p1 pl obl bmm_para bmm_para bmm_emph1
+maithili	Pro_u_e1	12	pn pl 1 o para para emph1	prn p1 pl obl bmm_para bmm_para bmm_emph1
+bhojpuri	Pro_u	10	pn pl 1 o se se	prn p1 pl obl bmm_se bmm_se
+magahi	Pro_u	10	pn pl 1 o se se	prn p1 pl obl bmm_se bmm_se
+maithili	Pro_u	10	pn pl 1 o se se	prn p1 pl obl bmm_se bmm_se
+bhojpuri	Pro_u_e	10	pn pl 1 o se se emph	prn p1 pl obl bmm_se bmm_se bmm_emph
+magahi	Pro_u_e	10	pn pl 1 o se se emph	prn p1 pl obl bmm_se bmm_se bmm_emph
+maithili	Pro_u_e	10	pn pl 1 o se se emph	prn p1 pl obl bmm_se bmm_se bmm_emph
+bhojpuri	Pro_u_e1	10	pn pl 1 o se se emph1	prn p1 pl obl bmm_se bmm_se bmm_emph1
+magahi	Pro_u_e1	10	pn pl 1 o se se emph1	prn p1 pl obl bmm_se bmm_se bmm_emph1
+maithili	Pro_u_e1	10	pn pl 1 o se se emph1	prn p1 pl obl bmm_se bmm_se bmm_emph1
+bhojpuri	Pro_d_m	2	pn pl 2 d	prn p2 pl nom
+magahi	Pro_d_m	2	pn pl 2 d	prn p2 pl nom
+maithili	Pro_d_m	2	pn pl 2 d	prn p2 pl nom
+bhojpuri	Pro_d_m_e	2	pn pl 2 d emph	prn p2 pl nom bmm_emph
+magahi	Pro_d_m_e	2	pn pl 2 d emph	prn p2 pl nom bmm_emph
+maithili	Pro_d_m_e	2	pn pl 2 d emph	prn p2 pl nom bmm_emph
+bhojpuri	Pro_d_m_e1	2	pn pl 2 d emph1	prn p2 pl nom bmm_emph1
+magahi	Pro_d_m_e1	2	pn pl 2 d emph1	prn p2 pl nom bmm_emph1
+maithili	Pro_d_m_e1	2	pn pl 2 d emph1	prn p2 pl nom bmm_emph1
+bhojpuri	Pro_m	7	pn pl 2 o	prn p2 pl obl
+magahi	Pro_m	7	pn pl 2 o	prn p2 pl obl
+maithili	Pro_m	7	pn pl 2 o	prn p2 pl obl
+bhojpuri	Pro_m_e	7	pn pl 2 o emph	prn p2 pl obl bmm_emph
+magahi	Pro_m_e	7	pn pl 2 o emph	prn p2 pl obl bmm_emph
+maithili	Pro_m_e	7	pn pl 2 o emph	prn p2 pl obl bmm_emph
+bhojpuri	Pro_m_e1	7	pn pl 2 o emph1	prn p2 pl obl bmm_emph1
+magahi	Pro_m_e1	7	pn pl 2 o emph1	prn p2 pl obl bmm_emph1
+maithili	Pro_m_e1	7	pn pl 2 o emph1	prn p2 pl obl bmm_emph1
+bhojpuri	RaRTI_m	14	pn pl 2 o kA kA agr_gen_f agr_cas_d agr_num_pl	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl
+magahi	RaRTI_m	14	pn pl 2 o kA kA agr_gen_f agr_cas_d agr_num_pl	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl
+maithili	RaRTI_m	14	pn pl 2 o kA kA agr_gen_f agr_cas_d agr_num_pl	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl
+bhojpuri	RaRTI_m_e	14	pn pl 2 o kA kA agr_gen_f agr_cas_d agr_num_pl emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+magahi	RaRTI_m_e	14	pn pl 2 o kA kA agr_gen_f agr_cas_d agr_num_pl emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+maithili	RaRTI_m_e	14	pn pl 2 o kA kA agr_gen_f agr_cas_d agr_num_pl emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+bhojpuri	RaRTI_m_e1	14	pn pl 2 o kA kA agr_gen_f agr_cas_d agr_num_pl emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+magahi	RaRTI_m_e1	14	pn pl 2 o kA kA agr_gen_f agr_cas_d agr_num_pl emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+maithili	RaRTI_m_e1	14	pn pl 2 o kA kA agr_gen_f agr_cas_d agr_num_pl emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+bhojpuri	RaRTI_m	13	pn pl 2 o kA kA agr_gen_f agr_cas_d agr_num_sg	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg
+magahi	RaRTI_m	13	pn pl 2 o kA kA agr_gen_f agr_cas_d agr_num_sg	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg
+maithili	RaRTI_m	13	pn pl 2 o kA kA agr_gen_f agr_cas_d agr_num_sg	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg
+bhojpuri	RaRTI_m_e	13	pn pl 2 o kA kA agr_gen_f agr_cas_d agr_num_sg emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+magahi	RaRTI_m_e	13	pn pl 2 o kA kA agr_gen_f agr_cas_d agr_num_sg emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+maithili	RaRTI_m_e	13	pn pl 2 o kA kA agr_gen_f agr_cas_d agr_num_sg emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+bhojpuri	RaRTI_m_e1	13	pn pl 2 o kA kA agr_gen_f agr_cas_d agr_num_sg emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+magahi	RaRTI_m_e1	13	pn pl 2 o kA kA agr_gen_f agr_cas_d agr_num_sg emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+maithili	RaRTI_m_e1	13	pn pl 2 o kA kA agr_gen_f agr_cas_d agr_num_sg emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+bhojpuri	RaRTI_m	16	pn pl 2 o kA kA agr_gen_f agr_cas_o agr_num_pl	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl
+magahi	RaRTI_m	16	pn pl 2 o kA kA agr_gen_f agr_cas_o agr_num_pl	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl
+maithili	RaRTI_m	16	pn pl 2 o kA kA agr_gen_f agr_cas_o agr_num_pl	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl
+bhojpuri	RaRTI_m_e	16	pn pl 2 o kA kA agr_gen_f agr_cas_o agr_num_pl emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+magahi	RaRTI_m_e	16	pn pl 2 o kA kA agr_gen_f agr_cas_o agr_num_pl emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+maithili	RaRTI_m_e	16	pn pl 2 o kA kA agr_gen_f agr_cas_o agr_num_pl emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+bhojpuri	RaRTI_m_e1	16	pn pl 2 o kA kA agr_gen_f agr_cas_o agr_num_pl emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+magahi	RaRTI_m_e1	16	pn pl 2 o kA kA agr_gen_f agr_cas_o agr_num_pl emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+maithili	RaRTI_m_e1	16	pn pl 2 o kA kA agr_gen_f agr_cas_o agr_num_pl emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+bhojpuri	RaRTI_m	15	pn pl 2 o kA kA agr_gen_f agr_cas_o agr_num_sg	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg
+magahi	RaRTI_m	15	pn pl 2 o kA kA agr_gen_f agr_cas_o agr_num_sg	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg
+maithili	RaRTI_m	15	pn pl 2 o kA kA agr_gen_f agr_cas_o agr_num_sg	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg
+bhojpuri	RaRTI_m_e	15	pn pl 2 o kA kA agr_gen_f agr_cas_o agr_num_sg emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+magahi	RaRTI_m_e	15	pn pl 2 o kA kA agr_gen_f agr_cas_o agr_num_sg emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+maithili	RaRTI_m_e	15	pn pl 2 o kA kA agr_gen_f agr_cas_o agr_num_sg emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+bhojpuri	RaRTI_m_e1	15	pn pl 2 o kA kA agr_gen_f agr_cas_o agr_num_sg emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+magahi	RaRTI_m_e1	15	pn pl 2 o kA kA agr_gen_f agr_cas_o agr_num_sg emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+maithili	RaRTI_m_e1	15	pn pl 2 o kA kA agr_gen_f agr_cas_o agr_num_sg emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+bhojpuri	RaRTI_m	10	pn pl 2 o kA kA agr_gen_m agr_cas_d agr_num_pl	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl
+magahi	RaRTI_m	10	pn pl 2 o kA kA agr_gen_m agr_cas_d agr_num_pl	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl
+maithili	RaRTI_m	10	pn pl 2 o kA kA agr_gen_m agr_cas_d agr_num_pl	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl
+bhojpuri	RaRTI_m_e	10	pn pl 2 o kA kA agr_gen_m agr_cas_d agr_num_pl emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+magahi	RaRTI_m_e	10	pn pl 2 o kA kA agr_gen_m agr_cas_d agr_num_pl emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+maithili	RaRTI_m_e	10	pn pl 2 o kA kA agr_gen_m agr_cas_d agr_num_pl emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+bhojpuri	RaRTI_m_e1	10	pn pl 2 o kA kA agr_gen_m agr_cas_d agr_num_pl emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+magahi	RaRTI_m_e1	10	pn pl 2 o kA kA agr_gen_m agr_cas_d agr_num_pl emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+maithili	RaRTI_m_e1	10	pn pl 2 o kA kA agr_gen_m agr_cas_d agr_num_pl emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+bhojpuri	RaRTI_m	9	pn pl 2 o kA kA agr_gen_m agr_cas_d agr_num_sg	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg
+magahi	RaRTI_m	9	pn pl 2 o kA kA agr_gen_m agr_cas_d agr_num_sg	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg
+maithili	RaRTI_m	9	pn pl 2 o kA kA agr_gen_m agr_cas_d agr_num_sg	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg
+bhojpuri	RaRTI_m_e	9	pn pl 2 o kA kA agr_gen_m agr_cas_d agr_num_sg emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+magahi	RaRTI_m_e	9	pn pl 2 o kA kA agr_gen_m agr_cas_d agr_num_sg emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+maithili	RaRTI_m_e	9	pn pl 2 o kA kA agr_gen_m agr_cas_d agr_num_sg emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+bhojpuri	RaRTI_m_e1	9	pn pl 2 o kA kA agr_gen_m agr_cas_d agr_num_sg emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+magahi	RaRTI_m_e1	9	pn pl 2 o kA kA agr_gen_m agr_cas_d agr_num_sg emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+maithili	RaRTI_m_e1	9	pn pl 2 o kA kA agr_gen_m agr_cas_d agr_num_sg emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+bhojpuri	RaRTI_m	12	pn pl 2 o kA kA agr_gen_m agr_cas_o agr_num_pl	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl
+magahi	RaRTI_m	12	pn pl 2 o kA kA agr_gen_m agr_cas_o agr_num_pl	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl
+maithili	RaRTI_m	12	pn pl 2 o kA kA agr_gen_m agr_cas_o agr_num_pl	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl
+bhojpuri	RaRTI_m_e	12	pn pl 2 o kA kA agr_gen_m agr_cas_o agr_num_pl emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+magahi	RaRTI_m_e	12	pn pl 2 o kA kA agr_gen_m agr_cas_o agr_num_pl emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+maithili	RaRTI_m_e	12	pn pl 2 o kA kA agr_gen_m agr_cas_o agr_num_pl emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+bhojpuri	RaRTI_m_e1	12	pn pl 2 o kA kA agr_gen_m agr_cas_o agr_num_pl emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+magahi	RaRTI_m_e1	12	pn pl 2 o kA kA agr_gen_m agr_cas_o agr_num_pl emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+maithili	RaRTI_m_e1	12	pn pl 2 o kA kA agr_gen_m agr_cas_o agr_num_pl emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+bhojpuri	RaRTI_m	11	pn pl 2 o kA kA agr_gen_m agr_cas_o agr_num_sg	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg
+magahi	RaRTI_m	11	pn pl 2 o kA kA agr_gen_m agr_cas_o agr_num_sg	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg
+maithili	RaRTI_m	11	pn pl 2 o kA kA agr_gen_m agr_cas_o agr_num_sg	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg
+bhojpuri	RaRTI_m_e	11	pn pl 2 o kA kA agr_gen_m agr_cas_o agr_num_sg emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+magahi	RaRTI_m_e	11	pn pl 2 o kA kA agr_gen_m agr_cas_o agr_num_sg emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+maithili	RaRTI_m_e	11	pn pl 2 o kA kA agr_gen_m agr_cas_o agr_num_sg emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+bhojpuri	RaRTI_m_e1	11	pn pl 2 o kA kA agr_gen_m agr_cas_o agr_num_sg emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+magahi	RaRTI_m_e1	11	pn pl 2 o kA kA agr_gen_m agr_cas_o agr_num_sg emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+maithili	RaRTI_m_e1	11	pn pl 2 o kA kA agr_gen_m agr_cas_o agr_num_sg emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+bhojpuri	Pro_m	9	pn pl 2 o ko ko	prn p2 pl obl bmm_ko bmm_ko
+magahi	Pro_m	9	pn pl 2 o ko ko	prn p2 pl obl bmm_ko bmm_ko
+maithili	Pro_m	9	pn pl 2 o ko ko	prn p2 pl obl bmm_ko bmm_ko
+bhojpuri	Pro_m_e	9	pn pl 2 o ko ko emph	prn p2 pl obl bmm_ko bmm_ko bmm_emph
+magahi	Pro_m_e	9	pn pl 2 o ko ko emph	prn p2 pl obl bmm_ko bmm_ko bmm_emph
+maithili	Pro_m_e	9	pn pl 2 o ko ko emph	prn p2 pl obl bmm_ko bmm_ko bmm_emph
+bhojpuri	Pro_m_e1	9	pn pl 2 o ko ko emph1	prn p2 pl obl bmm_ko bmm_ko bmm_emph1
+magahi	Pro_m_e1	9	pn pl 2 o ko ko emph1	prn p2 pl obl bmm_ko bmm_ko bmm_emph1
+maithili	Pro_m_e1	9	pn pl 2 o ko ko emph1	prn p2 pl obl bmm_ko bmm_ko bmm_emph1
+bhojpuri	Pro_m	11	pn pl 2 o meM meM	prn p2 pl obl bmm_meM bmm_meM
+magahi	Pro_m	11	pn pl 2 o meM meM	prn p2 pl obl bmm_meM bmm_meM
+maithili	Pro_m	11	pn pl 2 o meM meM	prn p2 pl obl bmm_meM bmm_meM
+bhojpuri	Pro_m_e	11	pn pl 2 o meM meM emph	prn p2 pl obl bmm_meM bmm_meM bmm_emph
+magahi	Pro_m_e	11	pn pl 2 o meM meM emph	prn p2 pl obl bmm_meM bmm_meM bmm_emph
+maithili	Pro_m_e	11	pn pl 2 o meM meM emph	prn p2 pl obl bmm_meM bmm_meM bmm_emph
+bhojpuri	Pro_m_e1	11	pn pl 2 o meM meM emph1	prn p2 pl obl bmm_meM bmm_meM bmm_emph1
+magahi	Pro_m_e1	11	pn pl 2 o meM meM emph1	prn p2 pl obl bmm_meM bmm_meM bmm_emph1
+maithili	Pro_m_e1	11	pn pl 2 o meM meM emph1	prn p2 pl obl bmm_meM bmm_meM bmm_emph1
+bhojpuri	Pro_m	12	pn pl 2 o para para	prn p2 pl obl bmm_para bmm_para
+magahi	Pro_m	12	pn pl 2 o para para	prn p2 pl obl bmm_para bmm_para
+maithili	Pro_m	12	pn pl 2 o para para	prn p2 pl obl bmm_para bmm_para
+bhojpuri	Pro_m_e	12	pn pl 2 o para para emph	prn p2 pl obl bmm_para bmm_para bmm_emph
+magahi	Pro_m_e	12	pn pl 2 o para para emph	prn p2 pl obl bmm_para bmm_para bmm_emph
+maithili	Pro_m_e	12	pn pl 2 o para para emph	prn p2 pl obl bmm_para bmm_para bmm_emph
+bhojpuri	Pro_m_e1	12	pn pl 2 o para para emph1	prn p2 pl obl bmm_para bmm_para bmm_emph1
+magahi	Pro_m_e1	12	pn pl 2 o para para emph1	prn p2 pl obl bmm_para bmm_para bmm_emph1
+maithili	Pro_m_e1	12	pn pl 2 o para para emph1	prn p2 pl obl bmm_para bmm_para bmm_emph1
+bhojpuri	Pro_m	10	pn pl 2 o se se	prn p2 pl obl bmm_se bmm_se
+magahi	Pro_m	10	pn pl 2 o se se	prn p2 pl obl bmm_se bmm_se
+maithili	Pro_m	10	pn pl 2 o se se	prn p2 pl obl bmm_se bmm_se
+bhojpuri	Pro_m_e	10	pn pl 2 o se se emph	prn p2 pl obl bmm_se bmm_se bmm_emph
+magahi	Pro_m_e	10	pn pl 2 o se se emph	prn p2 pl obl bmm_se bmm_se bmm_emph
+maithili	Pro_m_e	10	pn pl 2 o se se emph	prn p2 pl obl bmm_se bmm_se bmm_emph
+bhojpuri	Pro_m_e1	10	pn pl 2 o se se emph1	prn p2 pl obl bmm_se bmm_se bmm_emph1
+magahi	Pro_m_e1	10	pn pl 2 o se se emph1	prn p2 pl obl bmm_se bmm_se bmm_emph1
+maithili	Pro_m_e1	10	pn pl 2 o se se emph1	prn p2 pl obl bmm_se bmm_se bmm_emph1
+bhojpuri	Pro_spl_a	1	pn pl 3	prn p3 pl
+magahi	Pro_spl_a	1	pn pl 3	prn p3 pl
+maithili	Pro_spl_a	1	pn pl 3	prn p3 pl
+bhojpuri	Pro_d_a	2	pn pl 3 d	prn p3 pl nom
+magahi	Pro_d_a	2	pn pl 3 d	prn p3 pl nom
+maithili	Pro_d_a	2	pn pl 3 d	prn p3 pl nom
+bhojpuri	Pro_spl_a_e	1	pn pl 3 d emph	prn p3 pl nom bmm_emph
+magahi	Pro_spl_a_e	1	pn pl 3 d emph	prn p3 pl nom bmm_emph
+maithili	Pro_spl_a_e	1	pn pl 3 d emph	prn p3 pl nom bmm_emph
+bhojpuri	Pro_spl_a_e1	1	pn pl 3 d emph1	prn p3 pl nom bmm_emph1
+magahi	Pro_d_a_e1	2	pn pl 3 d emph1	prn p3 pl nom bmm_emph1
+magahi	Pro_spl_a_e1	1	pn pl 3 d emph1	prn p3 pl nom bmm_emph1
+maithili	Pro_spl_a_e1	1	pn pl 3 d emph1	prn p3 pl nom bmm_emph1
+bhojpuri	Pro_a	7	pn pl 3 o	prn p3 pl obl
+bhojpuri	Pro_o_a	2	pn pl 3 o	prn p3 pl obl
+magahi	Pro_a	7	pn pl 3 o	prn p3 pl obl
+magahi	Pro_o_a	2	pn pl 3 o	prn p3 pl obl
+maithili	Pro_a	7	pn pl 3 o	prn p3 pl obl
+maithili	Pro_o_a	2	pn pl 3 o	prn p3 pl obl
+bhojpuri	Pro_a_e	7	pn pl 3 o emph	prn p3 pl obl bmm_emph
+magahi	Pro_a_e	7	pn pl 3 o emph	prn p3 pl obl bmm_emph
+maithili	Pro_a_e	7	pn pl 3 o emph	prn p3 pl obl bmm_emph
+bhojpuri	Pro_a_e1	7	pn pl 3 o emph1	prn p3 pl obl bmm_emph1
+magahi	Pro_a_e1	7	pn pl 3 o emph1	prn p3 pl obl bmm_emph1
+maithili	Pro_a_e1	7	pn pl 3 o emph1	prn p3 pl obl bmm_emph1
+bhojpuri	RaRTI_a	14	pn pl 3 o kA kA agr_gen_f agr_cas_d agr_num_pl	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl
+magahi	RaRTI_a	14	pn pl 3 o kA kA agr_gen_f agr_cas_d agr_num_pl	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl
+maithili	RaRTI_a	14	pn pl 3 o kA kA agr_gen_f agr_cas_d agr_num_pl	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl
+bhojpuri	RaRTI_a_e	14	pn pl 3 o kA kA agr_gen_f agr_cas_d agr_num_pl emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+magahi	RaRTI_a_e	14	pn pl 3 o kA kA agr_gen_f agr_cas_d agr_num_pl emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+maithili	RaRTI_a_e	14	pn pl 3 o kA kA agr_gen_f agr_cas_d agr_num_pl emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+bhojpuri	RaRTI_a_e1	14	pn pl 3 o kA kA agr_gen_f agr_cas_d agr_num_pl emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+magahi	RaRTI_a_e1	14	pn pl 3 o kA kA agr_gen_f agr_cas_d agr_num_pl emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+maithili	RaRTI_a_e1	14	pn pl 3 o kA kA agr_gen_f agr_cas_d agr_num_pl emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+bhojpuri	RaRTI_a	13	pn pl 3 o kA kA agr_gen_f agr_cas_d agr_num_sg	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg
+magahi	RaRTI_a	13	pn pl 3 o kA kA agr_gen_f agr_cas_d agr_num_sg	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg
+maithili	RaRTI_a	13	pn pl 3 o kA kA agr_gen_f agr_cas_d agr_num_sg	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg
+bhojpuri	RaRTI_a_e	13	pn pl 3 o kA kA agr_gen_f agr_cas_d agr_num_sg emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+magahi	RaRTI_a_e	13	pn pl 3 o kA kA agr_gen_f agr_cas_d agr_num_sg emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+maithili	RaRTI_a_e	13	pn pl 3 o kA kA agr_gen_f agr_cas_d agr_num_sg emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+bhojpuri	RaRTI_a_e1	13	pn pl 3 o kA kA agr_gen_f agr_cas_d agr_num_sg emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+magahi	RaRTI_a_e1	13	pn pl 3 o kA kA agr_gen_f agr_cas_d agr_num_sg emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+maithili	RaRTI_a_e1	13	pn pl 3 o kA kA agr_gen_f agr_cas_d agr_num_sg emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+bhojpuri	RaRTI_a	16	pn pl 3 o kA kA agr_gen_f agr_cas_o agr_num_pl	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl
+magahi	RaRTI_a	16	pn pl 3 o kA kA agr_gen_f agr_cas_o agr_num_pl	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl
+maithili	RaRTI_a	16	pn pl 3 o kA kA agr_gen_f agr_cas_o agr_num_pl	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl
+bhojpuri	RaRTI_a_e	16	pn pl 3 o kA kA agr_gen_f agr_cas_o agr_num_pl emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+magahi	RaRTI_a_e	16	pn pl 3 o kA kA agr_gen_f agr_cas_o agr_num_pl emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+maithili	RaRTI_a_e	16	pn pl 3 o kA kA agr_gen_f agr_cas_o agr_num_pl emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+bhojpuri	RaRTI_a_e1	16	pn pl 3 o kA kA agr_gen_f agr_cas_o agr_num_pl emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+magahi	RaRTI_a_e1	16	pn pl 3 o kA kA agr_gen_f agr_cas_o agr_num_pl emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+maithili	RaRTI_a_e1	16	pn pl 3 o kA kA agr_gen_f agr_cas_o agr_num_pl emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+bhojpuri	RaRTI_a	15	pn pl 3 o kA kA agr_gen_f agr_cas_o agr_num_sg	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg
+magahi	RaRTI_a	15	pn pl 3 o kA kA agr_gen_f agr_cas_o agr_num_sg	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg
+maithili	RaRTI_a	15	pn pl 3 o kA kA agr_gen_f agr_cas_o agr_num_sg	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg
+bhojpuri	RaRTI_a_e	15	pn pl 3 o kA kA agr_gen_f agr_cas_o agr_num_sg emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+magahi	RaRTI_a_e	15	pn pl 3 o kA kA agr_gen_f agr_cas_o agr_num_sg emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+maithili	RaRTI_a_e	15	pn pl 3 o kA kA agr_gen_f agr_cas_o agr_num_sg emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+bhojpuri	RaRTI_a_e1	15	pn pl 3 o kA kA agr_gen_f agr_cas_o agr_num_sg emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+magahi	RaRTI_a_e1	15	pn pl 3 o kA kA agr_gen_f agr_cas_o agr_num_sg emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+maithili	RaRTI_a_e1	15	pn pl 3 o kA kA agr_gen_f agr_cas_o agr_num_sg emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+bhojpuri	RaRTI_a	10	pn pl 3 o kA kA agr_gen_m agr_cas_d agr_num_pl	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl
+magahi	RaRTI_a	10	pn pl 3 o kA kA agr_gen_m agr_cas_d agr_num_pl	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl
+maithili	RaRTI_a	10	pn pl 3 o kA kA agr_gen_m agr_cas_d agr_num_pl	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl
+bhojpuri	RaRTI_a_e	10	pn pl 3 o kA kA agr_gen_m agr_cas_d agr_num_pl emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+magahi	RaRTI_a_e	10	pn pl 3 o kA kA agr_gen_m agr_cas_d agr_num_pl emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+maithili	RaRTI_a_e	10	pn pl 3 o kA kA agr_gen_m agr_cas_d agr_num_pl emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+bhojpuri	RaRTI_a_e1	10	pn pl 3 o kA kA agr_gen_m agr_cas_d agr_num_pl emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+magahi	RaRTI_a_e1	10	pn pl 3 o kA kA agr_gen_m agr_cas_d agr_num_pl emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+maithili	RaRTI_a_e1	10	pn pl 3 o kA kA agr_gen_m agr_cas_d agr_num_pl emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+bhojpuri	RaRTI_a	9	pn pl 3 o kA kA agr_gen_m agr_cas_d agr_num_sg	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg
+magahi	RaRTI_a	9	pn pl 3 o kA kA agr_gen_m agr_cas_d agr_num_sg	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg
+maithili	RaRTI_a	9	pn pl 3 o kA kA agr_gen_m agr_cas_d agr_num_sg	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg
+bhojpuri	RaRTI_a_e	9	pn pl 3 o kA kA agr_gen_m agr_cas_d agr_num_sg emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+magahi	RaRTI_a_e	9	pn pl 3 o kA kA agr_gen_m agr_cas_d agr_num_sg emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+maithili	RaRTI_a_e	9	pn pl 3 o kA kA agr_gen_m agr_cas_d agr_num_sg emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+bhojpuri	RaRTI_a_e1	9	pn pl 3 o kA kA agr_gen_m agr_cas_d agr_num_sg emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+magahi	RaRTI_a_e1	9	pn pl 3 o kA kA agr_gen_m agr_cas_d agr_num_sg emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+maithili	RaRTI_a_e1	9	pn pl 3 o kA kA agr_gen_m agr_cas_d agr_num_sg emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+bhojpuri	RaRTI_a	12	pn pl 3 o kA kA agr_gen_m agr_cas_o agr_num_pl	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl
+magahi	RaRTI_a	12	pn pl 3 o kA kA agr_gen_m agr_cas_o agr_num_pl	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl
+maithili	RaRTI_a	12	pn pl 3 o kA kA agr_gen_m agr_cas_o agr_num_pl	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl
+bhojpuri	RaRTI_a_e	12	pn pl 3 o kA kA agr_gen_m agr_cas_o agr_num_pl emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+magahi	RaRTI_a_e	12	pn pl 3 o kA kA agr_gen_m agr_cas_o agr_num_pl emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+maithili	RaRTI_a_e	12	pn pl 3 o kA kA agr_gen_m agr_cas_o agr_num_pl emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+bhojpuri	RaRTI_a_e1	12	pn pl 3 o kA kA agr_gen_m agr_cas_o agr_num_pl emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+magahi	RaRTI_a_e1	12	pn pl 3 o kA kA agr_gen_m agr_cas_o agr_num_pl emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+maithili	RaRTI_a_e1	12	pn pl 3 o kA kA agr_gen_m agr_cas_o agr_num_pl emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+bhojpuri	RaRTI_a	11	pn pl 3 o kA kA agr_gen_m agr_cas_o agr_num_sg	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg
+magahi	RaRTI_a	11	pn pl 3 o kA kA agr_gen_m agr_cas_o agr_num_sg	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg
+maithili	RaRTI_a	11	pn pl 3 o kA kA agr_gen_m agr_cas_o agr_num_sg	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg
+bhojpuri	RaRTI_a_e	11	pn pl 3 o kA kA agr_gen_m agr_cas_o agr_num_sg emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+magahi	RaRTI_a_e	11	pn pl 3 o kA kA agr_gen_m agr_cas_o agr_num_sg emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+maithili	RaRTI_a_e	11	pn pl 3 o kA kA agr_gen_m agr_cas_o agr_num_sg emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+bhojpuri	RaRTI_a_e1	11	pn pl 3 o kA kA agr_gen_m agr_cas_o agr_num_sg emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+magahi	RaRTI_a_e1	11	pn pl 3 o kA kA agr_gen_m agr_cas_o agr_num_sg emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+maithili	RaRTI_a_e1	11	pn pl 3 o kA kA agr_gen_m agr_cas_o agr_num_sg emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+bhojpuri	Pro_a	9	pn pl 3 o ko ko	prn p3 pl obl bmm_ko bmm_ko
+magahi	Pro_a	9	pn pl 3 o ko ko	prn p3 pl obl bmm_ko bmm_ko
+maithili	Pro_a	9	pn pl 3 o ko ko	prn p3 pl obl bmm_ko bmm_ko
+bhojpuri	Pro_a_e	9	pn pl 3 o ko ko emph	prn p3 pl obl bmm_ko bmm_ko bmm_emph
+magahi	Pro_a_e	9	pn pl 3 o ko ko emph	prn p3 pl obl bmm_ko bmm_ko bmm_emph
+maithili	Pro_a_e	9	pn pl 3 o ko ko emph	prn p3 pl obl bmm_ko bmm_ko bmm_emph
+bhojpuri	Pro_a_e1	9	pn pl 3 o ko ko emph1	prn p3 pl obl bmm_ko bmm_ko bmm_emph1
+magahi	Pro_a_e1	9	pn pl 3 o ko ko emph1	prn p3 pl obl bmm_ko bmm_ko bmm_emph1
+maithili	Pro_a_e1	9	pn pl 3 o ko ko emph1	prn p3 pl obl bmm_ko bmm_ko bmm_emph1
+bhojpuri	Pro_a	11	pn pl 3 o meM meM	prn p3 pl obl bmm_meM bmm_meM
+magahi	Pro_a	11	pn pl 3 o meM meM	prn p3 pl obl bmm_meM bmm_meM
+maithili	Pro_a	11	pn pl 3 o meM meM	prn p3 pl obl bmm_meM bmm_meM
+bhojpuri	Pro_a_e	11	pn pl 3 o meM meM emph	prn p3 pl obl bmm_meM bmm_meM bmm_emph
+magahi	Pro_a_e	11	pn pl 3 o meM meM emph	prn p3 pl obl bmm_meM bmm_meM bmm_emph
+maithili	Pro_a_e	11	pn pl 3 o meM meM emph	prn p3 pl obl bmm_meM bmm_meM bmm_emph
+bhojpuri	Pro_a_e1	11	pn pl 3 o meM meM emph1	prn p3 pl obl bmm_meM bmm_meM bmm_emph1
+magahi	Pro_a_e1	11	pn pl 3 o meM meM emph1	prn p3 pl obl bmm_meM bmm_meM bmm_emph1
+maithili	Pro_a_e1	11	pn pl 3 o meM meM emph1	prn p3 pl obl bmm_meM bmm_meM bmm_emph1
+bhojpuri	Pro_a	12	pn pl 3 o para para	prn p3 pl obl bmm_para bmm_para
+magahi	Pro_a	12	pn pl 3 o para para	prn p3 pl obl bmm_para bmm_para
+maithili	Pro_a	12	pn pl 3 o para para	prn p3 pl obl bmm_para bmm_para
+bhojpuri	Pro_a_e	12	pn pl 3 o para para emph	prn p3 pl obl bmm_para bmm_para bmm_emph
+magahi	Pro_a_e	12	pn pl 3 o para para emph	prn p3 pl obl bmm_para bmm_para bmm_emph
+maithili	Pro_a_e	12	pn pl 3 o para para emph	prn p3 pl obl bmm_para bmm_para bmm_emph
+bhojpuri	Pro_a_e1	12	pn pl 3 o para para emph1	prn p3 pl obl bmm_para bmm_para bmm_emph1
+magahi	Pro_a_e1	12	pn pl 3 o para para emph1	prn p3 pl obl bmm_para bmm_para bmm_emph1
+maithili	Pro_a_e1	12	pn pl 3 o para para emph1	prn p3 pl obl bmm_para bmm_para bmm_emph1
+bhojpuri	Pro_a	10	pn pl 3 o se se	prn p3 pl obl bmm_se bmm_se
+magahi	Pro_a	10	pn pl 3 o se se	prn p3 pl obl bmm_se bmm_se
+maithili	Pro_a	10	pn pl 3 o se se	prn p3 pl obl bmm_se bmm_se
+bhojpuri	Pro_a_e	10	pn pl 3 o se se emph	prn p3 pl obl bmm_se bmm_se bmm_emph
+magahi	Pro_a_e	10	pn pl 3 o se se emph	prn p3 pl obl bmm_se bmm_se bmm_emph
+maithili	Pro_a_e	10	pn pl 3 o se se emph	prn p3 pl obl bmm_se bmm_se bmm_emph
+bhojpuri	Pro_a_e1	10	pn pl 3 o se se emph1	prn p3 pl obl bmm_se bmm_se bmm_emph1
+magahi	Pro_a_e1	10	pn pl 3 o se se emph1	prn p3 pl obl bmm_se bmm_se bmm_emph1
+maithili	Pro_a_e1	10	pn pl 3 o se se emph1	prn p3 pl obl bmm_se bmm_se bmm_emph1
+bhojpuri	Pro_d_u	1	pn sg 1 d	prn p1 sg nom
+magahi	Pro_d_u	1	pn sg 1 d	prn p1 sg nom
+maithili	Pro_d_u	1	pn sg 1 d	prn p1 sg nom
+bhojpuri	Pro_d_u_e	1	pn sg 1 d emph	prn p1 sg nom bmm_emph
+maithili	Pro_d_u_e	1	pn sg 1 d emph	prn p1 sg nom bmm_emph
+bhojpuri	Pro_d_u_e1	1	pn sg 1 d emph1	prn p1 sg nom bmm_emph1
+magahi	Pro_d_u_e1	1	pn sg 1 d emph1	prn p1 sg nom bmm_emph1
+bhojpuri	Pro_u	1	pn sg 1 o	prn p1 sg obl
+magahi	Pro_u	1	pn sg 1 o	prn p1 sg obl
+maithili	Pro_u	1	pn sg 1 o	prn p1 sg obl
+bhojpuri	Pro_u_e	1	pn sg 1 o emph	prn p1 sg obl bmm_emph
+magahi	Pro_u_e	1	pn sg 1 o emph	prn p1 sg obl bmm_emph
+maithili	Pro_u_e	1	pn sg 1 o emph	prn p1 sg obl bmm_emph
+bhojpuri	Pro_u_e1	1	pn sg 1 o emph1	prn p1 sg obl bmm_emph1
+magahi	Pro_u_e1	1	pn sg 1 o emph1	prn p1 sg obl bmm_emph1
+maithili	Pro_u_e1	1	pn sg 1 o emph1	prn p1 sg obl bmm_emph1
+bhojpuri	RaRTI_u	6	pn sg 1 o kA kA agr_gen_f agr_cas_d agr_num_pl	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl
+magahi	RaRTI_u	6	pn sg 1 o kA kA agr_gen_f agr_cas_d agr_num_pl	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl
+maithili	RaRTI_u	6	pn sg 1 o kA kA agr_gen_f agr_cas_d agr_num_pl	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl
+bhojpuri	RaRTI_u_e	6	pn sg 1 o kA kA agr_gen_f agr_cas_d agr_num_pl emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+magahi	RaRTI_u_e	6	pn sg 1 o kA kA agr_gen_f agr_cas_d agr_num_pl emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+maithili	RaRTI_u_e	6	pn sg 1 o kA kA agr_gen_f agr_cas_d agr_num_pl emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+bhojpuri	RaRTI_u_e1	6	pn sg 1 o kA kA agr_gen_f agr_cas_d agr_num_pl emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+magahi	RaRTI_u_e1	6	pn sg 1 o kA kA agr_gen_f agr_cas_d agr_num_pl emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+maithili	RaRTI_u_e1	6	pn sg 1 o kA kA agr_gen_f agr_cas_d agr_num_pl emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+bhojpuri	RaRTI_u	5	pn sg 1 o kA kA agr_gen_f agr_cas_d agr_num_sg	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg
+magahi	RaRTI_u	5	pn sg 1 o kA kA agr_gen_f agr_cas_d agr_num_sg	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg
+maithili	RaRTI_u	5	pn sg 1 o kA kA agr_gen_f agr_cas_d agr_num_sg	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg
+bhojpuri	RaRTI_u_e	5	pn sg 1 o kA kA agr_gen_f agr_cas_d agr_num_sg emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+magahi	RaRTI_u_e	5	pn sg 1 o kA kA agr_gen_f agr_cas_d agr_num_sg emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+maithili	RaRTI_u_e	5	pn sg 1 o kA kA agr_gen_f agr_cas_d agr_num_sg emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+bhojpuri	RaRTI_u_e1	5	pn sg 1 o kA kA agr_gen_f agr_cas_d agr_num_sg emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+magahi	RaRTI_u_e1	5	pn sg 1 o kA kA agr_gen_f agr_cas_d agr_num_sg emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+maithili	RaRTI_u_e1	5	pn sg 1 o kA kA agr_gen_f agr_cas_d agr_num_sg emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+bhojpuri	RaRTI_u	8	pn sg 1 o kA kA agr_gen_f agr_cas_o agr_num_pl	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl
+magahi	RaRTI_u	8	pn sg 1 o kA kA agr_gen_f agr_cas_o agr_num_pl	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl
+maithili	RaRTI_u	8	pn sg 1 o kA kA agr_gen_f agr_cas_o agr_num_pl	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl
+bhojpuri	RaRTI_u_e	8	pn sg 1 o kA kA agr_gen_f agr_cas_o agr_num_pl emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+magahi	RaRTI_u_e	8	pn sg 1 o kA kA agr_gen_f agr_cas_o agr_num_pl emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+maithili	RaRTI_u_e	8	pn sg 1 o kA kA agr_gen_f agr_cas_o agr_num_pl emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+bhojpuri	RaRTI_u_e1	8	pn sg 1 o kA kA agr_gen_f agr_cas_o agr_num_pl emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+magahi	RaRTI_u_e1	8	pn sg 1 o kA kA agr_gen_f agr_cas_o agr_num_pl emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+maithili	RaRTI_u_e1	8	pn sg 1 o kA kA agr_gen_f agr_cas_o agr_num_pl emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+bhojpuri	RaRTI_u	7	pn sg 1 o kA kA agr_gen_f agr_cas_o agr_num_sg	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg
+magahi	RaRTI_u	7	pn sg 1 o kA kA agr_gen_f agr_cas_o agr_num_sg	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg
+maithili	RaRTI_u	7	pn sg 1 o kA kA agr_gen_f agr_cas_o agr_num_sg	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg
+bhojpuri	RaRTI_u_e	7	pn sg 1 o kA kA agr_gen_f agr_cas_o agr_num_sg emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+magahi	RaRTI_u_e	7	pn sg 1 o kA kA agr_gen_f agr_cas_o agr_num_sg emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+maithili	RaRTI_u_e	7	pn sg 1 o kA kA agr_gen_f agr_cas_o agr_num_sg emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+bhojpuri	RaRTI_u_e1	7	pn sg 1 o kA kA agr_gen_f agr_cas_o agr_num_sg emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+magahi	RaRTI_u_e1	7	pn sg 1 o kA kA agr_gen_f agr_cas_o agr_num_sg emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+maithili	RaRTI_u_e1	7	pn sg 1 o kA kA agr_gen_f agr_cas_o agr_num_sg emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+bhojpuri	RaRTI_u	2	pn sg 1 o kA kA agr_gen_m agr_cas_d agr_num_pl	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl
+magahi	RaRTI_u	2	pn sg 1 o kA kA agr_gen_m agr_cas_d agr_num_pl	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl
+maithili	RaRTI_u	2	pn sg 1 o kA kA agr_gen_m agr_cas_d agr_num_pl	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl
+bhojpuri	RaRTI_u_e	2	pn sg 1 o kA kA agr_gen_m agr_cas_d agr_num_pl emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+magahi	RaRTI_u_e	2	pn sg 1 o kA kA agr_gen_m agr_cas_d agr_num_pl emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+maithili	RaRTI_u_e	2	pn sg 1 o kA kA agr_gen_m agr_cas_d agr_num_pl emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+bhojpuri	RaRTI_u_e1	2	pn sg 1 o kA kA agr_gen_m agr_cas_d agr_num_pl emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+magahi	RaRTI_u_e1	2	pn sg 1 o kA kA agr_gen_m agr_cas_d agr_num_pl emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+maithili	RaRTI_u_e1	2	pn sg 1 o kA kA agr_gen_m agr_cas_d agr_num_pl emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+bhojpuri	RaRTI_u	1	pn sg 1 o kA kA agr_gen_m agr_cas_d agr_num_sg	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg
+magahi	RaRTI_u	1	pn sg 1 o kA kA agr_gen_m agr_cas_d agr_num_sg	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg
+maithili	RaRTI_u	1	pn sg 1 o kA kA agr_gen_m agr_cas_d agr_num_sg	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg
+bhojpuri	RaRTI_u_e	1	pn sg 1 o kA kA agr_gen_m agr_cas_d agr_num_sg emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+magahi	RaRTI_u_e	1	pn sg 1 o kA kA agr_gen_m agr_cas_d agr_num_sg emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+maithili	RaRTI_u_e	1	pn sg 1 o kA kA agr_gen_m agr_cas_d agr_num_sg emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+bhojpuri	RaRTI_u_e1	1	pn sg 1 o kA kA agr_gen_m agr_cas_d agr_num_sg emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+magahi	RaRTI_u_e1	1	pn sg 1 o kA kA agr_gen_m agr_cas_d agr_num_sg emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+maithili	RaRTI_u_e1	1	pn sg 1 o kA kA agr_gen_m agr_cas_d agr_num_sg emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+bhojpuri	RaRTI_u	4	pn sg 1 o kA kA agr_gen_m agr_cas_o agr_num_pl	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl
+magahi	RaRTI_u	4	pn sg 1 o kA kA agr_gen_m agr_cas_o agr_num_pl	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl
+maithili	RaRTI_u	4	pn sg 1 o kA kA agr_gen_m agr_cas_o agr_num_pl	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl
+bhojpuri	RaRTI_u_e	4	pn sg 1 o kA kA agr_gen_m agr_cas_o agr_num_pl emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+magahi	RaRTI_u_e	4	pn sg 1 o kA kA agr_gen_m agr_cas_o agr_num_pl emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+maithili	RaRTI_u_e	4	pn sg 1 o kA kA agr_gen_m agr_cas_o agr_num_pl emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+bhojpuri	RaRTI_u_e1	4	pn sg 1 o kA kA agr_gen_m agr_cas_o agr_num_pl emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+magahi	RaRTI_u_e1	4	pn sg 1 o kA kA agr_gen_m agr_cas_o agr_num_pl emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+maithili	RaRTI_u_e1	4	pn sg 1 o kA kA agr_gen_m agr_cas_o agr_num_pl emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+bhojpuri	RaRTI_u	3	pn sg 1 o kA kA agr_gen_m agr_cas_o agr_num_sg	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg
+magahi	RaRTI_u	3	pn sg 1 o kA kA agr_gen_m agr_cas_o agr_num_sg	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg
+maithili	RaRTI_u	3	pn sg 1 o kA kA agr_gen_m agr_cas_o agr_num_sg	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg
+bhojpuri	RaRTI_u_e	3	pn sg 1 o kA kA agr_gen_m agr_cas_o agr_num_sg emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+magahi	RaRTI_u_e	3	pn sg 1 o kA kA agr_gen_m agr_cas_o agr_num_sg emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+maithili	RaRTI_u_e	3	pn sg 1 o kA kA agr_gen_m agr_cas_o agr_num_sg emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+bhojpuri	RaRTI_u_e1	3	pn sg 1 o kA kA agr_gen_m agr_cas_o agr_num_sg emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+magahi	RaRTI_u_e1	3	pn sg 1 o kA kA agr_gen_m agr_cas_o agr_num_sg emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+maithili	RaRTI_u_e1	3	pn sg 1 o kA kA agr_gen_m agr_cas_o agr_num_sg emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+bhojpuri	Pro_u	3	pn sg 1 o ko ko	prn p1 sg obl bmm_ko bmm_ko
+magahi	Pro_u	3	pn sg 1 o ko ko	prn p1 sg obl bmm_ko bmm_ko
+maithili	Pro_u	3	pn sg 1 o ko ko	prn p1 sg obl bmm_ko bmm_ko
+bhojpuri	Pro_u_e	3	pn sg 1 o ko ko emph	prn p1 sg obl bmm_ko bmm_ko bmm_emph
+magahi	Pro_u_e	3	pn sg 1 o ko ko emph	prn p1 sg obl bmm_ko bmm_ko bmm_emph
+maithili	Pro_u_e	3	pn sg 1 o ko ko emph	prn p1 sg obl bmm_ko bmm_ko bmm_emph
+bhojpuri	Pro_u_e1	3	pn sg 1 o ko ko emph1	prn p1 sg obl bmm_ko bmm_ko bmm_emph1
+magahi	Pro_u_e1	3	pn sg 1 o ko ko emph1	prn p1 sg obl bmm_ko bmm_ko bmm_emph1
+maithili	Pro_u_e1	3	pn sg 1 o ko ko emph1	prn p1 sg obl bmm_ko bmm_ko bmm_emph1
+bhojpuri	Pro_u	5	pn sg 1 o meM meM	prn p1 sg obl bmm_meM bmm_meM
+magahi	Pro_u	5	pn sg 1 o meM meM	prn p1 sg obl bmm_meM bmm_meM
+maithili	Pro_u	5	pn sg 1 o meM meM	prn p1 sg obl bmm_meM bmm_meM
+bhojpuri	Pro_u_e	5	pn sg 1 o meM meM emph	prn p1 sg obl bmm_meM bmm_meM bmm_emph
+magahi	Pro_u_e	5	pn sg 1 o meM meM emph	prn p1 sg obl bmm_meM bmm_meM bmm_emph
+maithili	Pro_u_e	5	pn sg 1 o meM meM emph	prn p1 sg obl bmm_meM bmm_meM bmm_emph
+bhojpuri	Pro_u_e1	5	pn sg 1 o meM meM emph1	prn p1 sg obl bmm_meM bmm_meM bmm_emph1
+magahi	Pro_u_e1	5	pn sg 1 o meM meM emph1	prn p1 sg obl bmm_meM bmm_meM bmm_emph1
+maithili	Pro_u_e1	5	pn sg 1 o meM meM emph1	prn p1 sg obl bmm_meM bmm_meM bmm_emph1
+bhojpuri	Pro_u	6	pn sg 1 o para para	prn p1 sg obl bmm_para bmm_para
+magahi	Pro_u	6	pn sg 1 o para para	prn p1 sg obl bmm_para bmm_para
+maithili	Pro_u	6	pn sg 1 o para para	prn p1 sg obl bmm_para bmm_para
+bhojpuri	Pro_u_e	6	pn sg 1 o para para emph	prn p1 sg obl bmm_para bmm_para bmm_emph
+magahi	Pro_u_e	6	pn sg 1 o para para emph	prn p1 sg obl bmm_para bmm_para bmm_emph
+maithili	Pro_u_e	6	pn sg 1 o para para emph	prn p1 sg obl bmm_para bmm_para bmm_emph
+bhojpuri	Pro_u_e1	6	pn sg 1 o para para emph1	prn p1 sg obl bmm_para bmm_para bmm_emph1
+magahi	Pro_u_e1	6	pn sg 1 o para para emph1	prn p1 sg obl bmm_para bmm_para bmm_emph1
+maithili	Pro_u_e1	6	pn sg 1 o para para emph1	prn p1 sg obl bmm_para bmm_para bmm_emph1
+bhojpuri	Pro_u	4	pn sg 1 o se se	prn p1 sg obl bmm_se bmm_se
+magahi	Pro_u	4	pn sg 1 o se se	prn p1 sg obl bmm_se bmm_se
+maithili	Pro_u	4	pn sg 1 o se se	prn p1 sg obl bmm_se bmm_se
+bhojpuri	Pro_u_e	4	pn sg 1 o se se emph	prn p1 sg obl bmm_se bmm_se bmm_emph
+magahi	Pro_u_e	4	pn sg 1 o se se emph	prn p1 sg obl bmm_se bmm_se bmm_emph
+maithili	Pro_u_e	4	pn sg 1 o se se emph	prn p1 sg obl bmm_se bmm_se bmm_emph
+bhojpuri	Pro_u_e1	4	pn sg 1 o se se emph1	prn p1 sg obl bmm_se bmm_se bmm_emph1
+magahi	Pro_u_e1	4	pn sg 1 o se se emph1	prn p1 sg obl bmm_se bmm_se bmm_emph1
+maithili	Pro_u_e1	4	pn sg 1 o se se emph1	prn p1 sg obl bmm_se bmm_se bmm_emph1
+bhojpuri	Pro_d_m	1	pn sg 2 d	prn p2 sg nom
+magahi	Pro_d_m	1	pn sg 2 d	prn p2 sg nom
+maithili	Pro_d_m	1	pn sg 2 d	prn p2 sg nom
+bhojpuri	Pro_d_m_e	1	pn sg 2 d emph	prn p2 sg nom bmm_emph
+magahi	Pro_d_m_e	1	pn sg 2 d emph	prn p2 sg nom bmm_emph
+maithili	Pro_d_m_e	1	pn sg 2 d emph	prn p2 sg nom bmm_emph
+bhojpuri	Pro_d_m_e1	1	pn sg 2 d emph1	prn p2 sg nom bmm_emph1
+magahi	Pro_d_m_e1	1	pn sg 2 d emph1	prn p2 sg nom bmm_emph1
+maithili	Pro_d_m_e1	1	pn sg 2 d emph1	prn p2 sg nom bmm_emph1
+bhojpuri	Pro_m	1	pn sg 2 o	prn p2 sg obl
+magahi	Pro_m	1	pn sg 2 o	prn p2 sg obl
+maithili	Pro_m	1	pn sg 2 o	prn p2 sg obl
+bhojpuri	Pro_m_e	1	pn sg 2 o emph	prn p2 sg obl bmm_emph
+magahi	Pro_m_e	1	pn sg 2 o emph	prn p2 sg obl bmm_emph
+maithili	Pro_m_e	1	pn sg 2 o emph	prn p2 sg obl bmm_emph
+bhojpuri	Pro_m_e1	1	pn sg 2 o emph1	prn p2 sg obl bmm_emph1
+magahi	Pro_m_e1	1	pn sg 2 o emph1	prn p2 sg obl bmm_emph1
+maithili	Pro_m_e1	1	pn sg 2 o emph1	prn p2 sg obl bmm_emph1
+bhojpuri	RaRTI_m	6	pn sg 2 o kA kA agr_gen_f agr_cas_d agr_num_pl	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl
+magahi	RaRTI_m	6	pn sg 2 o kA kA agr_gen_f agr_cas_d agr_num_pl	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl
+maithili	RaRTI_m	6	pn sg 2 o kA kA agr_gen_f agr_cas_d agr_num_pl	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl
+bhojpuri	RaRTI_m_e	6	pn sg 2 o kA kA agr_gen_f agr_cas_d agr_num_pl emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+magahi	RaRTI_m_e	6	pn sg 2 o kA kA agr_gen_f agr_cas_d agr_num_pl emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+maithili	RaRTI_m_e	6	pn sg 2 o kA kA agr_gen_f agr_cas_d agr_num_pl emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+bhojpuri	RaRTI_m_e1	6	pn sg 2 o kA kA agr_gen_f agr_cas_d agr_num_pl emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+magahi	RaRTI_m_e1	6	pn sg 2 o kA kA agr_gen_f agr_cas_d agr_num_pl emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+maithili	RaRTI_m_e1	6	pn sg 2 o kA kA agr_gen_f agr_cas_d agr_num_pl emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+bhojpuri	RaRTI_m	5	pn sg 2 o kA kA agr_gen_f agr_cas_d agr_num_sg	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg
+magahi	RaRTI_m	5	pn sg 2 o kA kA agr_gen_f agr_cas_d agr_num_sg	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg
+maithili	RaRTI_m	5	pn sg 2 o kA kA agr_gen_f agr_cas_d agr_num_sg	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg
+bhojpuri	RaRTI_m_e	5	pn sg 2 o kA kA agr_gen_f agr_cas_d agr_num_sg emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+magahi	RaRTI_m_e	5	pn sg 2 o kA kA agr_gen_f agr_cas_d agr_num_sg emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+maithili	RaRTI_m_e	5	pn sg 2 o kA kA agr_gen_f agr_cas_d agr_num_sg emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+bhojpuri	RaRTI_m_e1	5	pn sg 2 o kA kA agr_gen_f agr_cas_d agr_num_sg emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+magahi	RaRTI_m_e1	5	pn sg 2 o kA kA agr_gen_f agr_cas_d agr_num_sg emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+maithili	RaRTI_m_e1	5	pn sg 2 o kA kA agr_gen_f agr_cas_d agr_num_sg emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+bhojpuri	RaRTI_m	8	pn sg 2 o kA kA agr_gen_f agr_cas_o agr_num_pl	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl
+magahi	RaRTI_m	8	pn sg 2 o kA kA agr_gen_f agr_cas_o agr_num_pl	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl
+maithili	RaRTI_m	8	pn sg 2 o kA kA agr_gen_f agr_cas_o agr_num_pl	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl
+bhojpuri	RaRTI_m_e	8	pn sg 2 o kA kA agr_gen_f agr_cas_o agr_num_pl emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+magahi	RaRTI_m_e	8	pn sg 2 o kA kA agr_gen_f agr_cas_o agr_num_pl emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+maithili	RaRTI_m_e	8	pn sg 2 o kA kA agr_gen_f agr_cas_o agr_num_pl emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+bhojpuri	RaRTI_m_e1	8	pn sg 2 o kA kA agr_gen_f agr_cas_o agr_num_pl emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+magahi	RaRTI_m_e1	8	pn sg 2 o kA kA agr_gen_f agr_cas_o agr_num_pl emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+maithili	RaRTI_m_e1	8	pn sg 2 o kA kA agr_gen_f agr_cas_o agr_num_pl emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+bhojpuri	RaRTI_m	7	pn sg 2 o kA kA agr_gen_f agr_cas_o agr_num_sg	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg
+magahi	RaRTI_m	7	pn sg 2 o kA kA agr_gen_f agr_cas_o agr_num_sg	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg
+maithili	RaRTI_m	7	pn sg 2 o kA kA agr_gen_f agr_cas_o agr_num_sg	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg
+bhojpuri	RaRTI_m_e	7	pn sg 2 o kA kA agr_gen_f agr_cas_o agr_num_sg emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+magahi	RaRTI_m_e	7	pn sg 2 o kA kA agr_gen_f agr_cas_o agr_num_sg emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+maithili	RaRTI_m_e	7	pn sg 2 o kA kA agr_gen_f agr_cas_o agr_num_sg emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+bhojpuri	RaRTI_m_e1	7	pn sg 2 o kA kA agr_gen_f agr_cas_o agr_num_sg emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+magahi	RaRTI_m_e1	7	pn sg 2 o kA kA agr_gen_f agr_cas_o agr_num_sg emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+maithili	RaRTI_m_e1	7	pn sg 2 o kA kA agr_gen_f agr_cas_o agr_num_sg emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+bhojpuri	RaRTI_m	2	pn sg 2 o kA kA agr_gen_m agr_cas_d agr_num_pl	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl
+magahi	RaRTI_m	2	pn sg 2 o kA kA agr_gen_m agr_cas_d agr_num_pl	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl
+maithili	RaRTI_m	2	pn sg 2 o kA kA agr_gen_m agr_cas_d agr_num_pl	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl
+bhojpuri	RaRTI_m_e	2	pn sg 2 o kA kA agr_gen_m agr_cas_d agr_num_pl emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+magahi	RaRTI_m_e	2	pn sg 2 o kA kA agr_gen_m agr_cas_d agr_num_pl emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+maithili	RaRTI_m_e	2	pn sg 2 o kA kA agr_gen_m agr_cas_d agr_num_pl emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+bhojpuri	RaRTI_m_e1	2	pn sg 2 o kA kA agr_gen_m agr_cas_d agr_num_pl emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+magahi	RaRTI_m_e1	2	pn sg 2 o kA kA agr_gen_m agr_cas_d agr_num_pl emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+maithili	RaRTI_m_e1	2	pn sg 2 o kA kA agr_gen_m agr_cas_d agr_num_pl emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+bhojpuri	RaRTI_m	1	pn sg 2 o kA kA agr_gen_m agr_cas_d agr_num_sg	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg
+magahi	RaRTI_m	1	pn sg 2 o kA kA agr_gen_m agr_cas_d agr_num_sg	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg
+maithili	RaRTI_m	1	pn sg 2 o kA kA agr_gen_m agr_cas_d agr_num_sg	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg
+bhojpuri	RaRTI_m_e	1	pn sg 2 o kA kA agr_gen_m agr_cas_d agr_num_sg emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+magahi	RaRTI_m_e	1	pn sg 2 o kA kA agr_gen_m agr_cas_d agr_num_sg emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+maithili	RaRTI_m_e	1	pn sg 2 o kA kA agr_gen_m agr_cas_d agr_num_sg emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+bhojpuri	RaRTI_m_e1	1	pn sg 2 o kA kA agr_gen_m agr_cas_d agr_num_sg emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+magahi	RaRTI_m_e1	1	pn sg 2 o kA kA agr_gen_m agr_cas_d agr_num_sg emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+maithili	RaRTI_m_e1	1	pn sg 2 o kA kA agr_gen_m agr_cas_d agr_num_sg emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+bhojpuri	RaRTI_m	4	pn sg 2 o kA kA agr_gen_m agr_cas_o agr_num_pl	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl
+magahi	RaRTI_m	4	pn sg 2 o kA kA agr_gen_m agr_cas_o agr_num_pl	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl
+maithili	RaRTI_m	4	pn sg 2 o kA kA agr_gen_m agr_cas_o agr_num_pl	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl
+bhojpuri	RaRTI_m_e	4	pn sg 2 o kA kA agr_gen_m agr_cas_o agr_num_pl emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+magahi	RaRTI_m_e	4	pn sg 2 o kA kA agr_gen_m agr_cas_o agr_num_pl emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+maithili	RaRTI_m_e	4	pn sg 2 o kA kA agr_gen_m agr_cas_o agr_num_pl emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+bhojpuri	RaRTI_m_e1	4	pn sg 2 o kA kA agr_gen_m agr_cas_o agr_num_pl emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+magahi	RaRTI_m_e1	4	pn sg 2 o kA kA agr_gen_m agr_cas_o agr_num_pl emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+maithili	RaRTI_m_e1	4	pn sg 2 o kA kA agr_gen_m agr_cas_o agr_num_pl emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+bhojpuri	RaRTI_m	3	pn sg 2 o kA kA agr_gen_m agr_cas_o agr_num_sg	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg
+magahi	RaRTI_m	3	pn sg 2 o kA kA agr_gen_m agr_cas_o agr_num_sg	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg
+maithili	RaRTI_m	3	pn sg 2 o kA kA agr_gen_m agr_cas_o agr_num_sg	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg
+bhojpuri	RaRTI_m_e	3	pn sg 2 o kA kA agr_gen_m agr_cas_o agr_num_sg emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+magahi	RaRTI_m_e	3	pn sg 2 o kA kA agr_gen_m agr_cas_o agr_num_sg emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+maithili	RaRTI_m_e	3	pn sg 2 o kA kA agr_gen_m agr_cas_o agr_num_sg emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+bhojpuri	RaRTI_m_e1	3	pn sg 2 o kA kA agr_gen_m agr_cas_o agr_num_sg emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+magahi	RaRTI_m_e1	3	pn sg 2 o kA kA agr_gen_m agr_cas_o agr_num_sg emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+maithili	RaRTI_m_e1	3	pn sg 2 o kA kA agr_gen_m agr_cas_o agr_num_sg emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+bhojpuri	Pro_m	3	pn sg 2 o ko ko	prn p2 sg obl bmm_ko bmm_ko
+magahi	Pro_m	3	pn sg 2 o ko ko	prn p2 sg obl bmm_ko bmm_ko
+maithili	Pro_m	3	pn sg 2 o ko ko	prn p2 sg obl bmm_ko bmm_ko
+bhojpuri	Pro_m_e	3	pn sg 2 o ko ko emph	prn p2 sg obl bmm_ko bmm_ko bmm_emph
+magahi	Pro_m_e	3	pn sg 2 o ko ko emph	prn p2 sg obl bmm_ko bmm_ko bmm_emph
+maithili	Pro_m_e	3	pn sg 2 o ko ko emph	prn p2 sg obl bmm_ko bmm_ko bmm_emph
+bhojpuri	Pro_m_e1	3	pn sg 2 o ko ko emph1	prn p2 sg obl bmm_ko bmm_ko bmm_emph1
+magahi	Pro_m_e1	3	pn sg 2 o ko ko emph1	prn p2 sg obl bmm_ko bmm_ko bmm_emph1
+maithili	Pro_m_e1	3	pn sg 2 o ko ko emph1	prn p2 sg obl bmm_ko bmm_ko bmm_emph1
+bhojpuri	Pro_m	5	pn sg 2 o meM meM	prn p2 sg obl bmm_meM bmm_meM
+magahi	Pro_m	5	pn sg 2 o meM meM	prn p2 sg obl bmm_meM bmm_meM
+maithili	Pro_m	5	pn sg 2 o meM meM	prn p2 sg obl bmm_meM bmm_meM
+bhojpuri	Pro_m_e	5	pn sg 2 o meM meM emph	prn p2 sg obl bmm_meM bmm_meM bmm_emph
+magahi	Pro_m_e	5	pn sg 2 o meM meM emph	prn p2 sg obl bmm_meM bmm_meM bmm_emph
+maithili	Pro_m_e	5	pn sg 2 o meM meM emph	prn p2 sg obl bmm_meM bmm_meM bmm_emph
+bhojpuri	Pro_m_e1	5	pn sg 2 o meM meM emph1	prn p2 sg obl bmm_meM bmm_meM bmm_emph1
+magahi	Pro_m_e1	5	pn sg 2 o meM meM emph1	prn p2 sg obl bmm_meM bmm_meM bmm_emph1
+maithili	Pro_m_e1	5	pn sg 2 o meM meM emph1	prn p2 sg obl bmm_meM bmm_meM bmm_emph1
+bhojpuri	Pro_m	6	pn sg 2 o para para	prn p2 sg obl bmm_para bmm_para
+magahi	Pro_m	6	pn sg 2 o para para	prn p2 sg obl bmm_para bmm_para
+maithili	Pro_m	6	pn sg 2 o para para	prn p2 sg obl bmm_para bmm_para
+bhojpuri	Pro_m_e	6	pn sg 2 o para para emph	prn p2 sg obl bmm_para bmm_para bmm_emph
+magahi	Pro_m_e	6	pn sg 2 o para para emph	prn p2 sg obl bmm_para bmm_para bmm_emph
+maithili	Pro_m_e	6	pn sg 2 o para para emph	prn p2 sg obl bmm_para bmm_para bmm_emph
+bhojpuri	Pro_m_e1	6	pn sg 2 o para para emph1	prn p2 sg obl bmm_para bmm_para bmm_emph1
+magahi	Pro_m_e1	6	pn sg 2 o para para emph1	prn p2 sg obl bmm_para bmm_para bmm_emph1
+maithili	Pro_m_e1	6	pn sg 2 o para para emph1	prn p2 sg obl bmm_para bmm_para bmm_emph1
+bhojpuri	Pro_m	4	pn sg 2 o se se	prn p2 sg obl bmm_se bmm_se
+magahi	Pro_m	4	pn sg 2 o se se	prn p2 sg obl bmm_se bmm_se
+maithili	Pro_m	4	pn sg 2 o se se	prn p2 sg obl bmm_se bmm_se
+bhojpuri	Pro_m_e	4	pn sg 2 o se se emph	prn p2 sg obl bmm_se bmm_se bmm_emph
+magahi	Pro_m_e	4	pn sg 2 o se se emph	prn p2 sg obl bmm_se bmm_se bmm_emph
+maithili	Pro_m_e	4	pn sg 2 o se se emph	prn p2 sg obl bmm_se bmm_se bmm_emph
+bhojpuri	Pro_m_e1	4	pn sg 2 o se se emph1	prn p2 sg obl bmm_se bmm_se bmm_emph1
+magahi	Pro_m_e1	4	pn sg 2 o se se emph1	prn p2 sg obl bmm_se bmm_se bmm_emph1
+maithili	Pro_m_e1	4	pn sg 2 o se se emph1	prn p2 sg obl bmm_se bmm_se bmm_emph1
+bhojpuri	Pro_d_a	1	pn sg 3 d	prn p3 sg nom
+magahi	Pro_d_a	1	pn sg 3 d	prn p3 sg nom
+maithili	Pro_d_a	1	pn sg 3 d	prn p3 sg nom
+bhojpuri	Pro_d_a_e	1	pn sg 3 d emph	prn p3 sg nom bmm_emph
+magahi	Pro_d_a_e	1	pn sg 3 d emph	prn p3 sg nom bmm_emph
+maithili	Pro_d_a_e	1	pn sg 3 d emph	prn p3 sg nom bmm_emph
+bhojpuri	Pro_d_a_e1	1	pn sg 3 d emph1	prn p3 sg nom bmm_emph1
+magahi	Pro_d_a_e1	1	pn sg 3 d emph1	prn p3 sg nom bmm_emph1
+maithili	Pro_d_a_e1	1	pn sg 3 d emph1	prn p3 sg nom bmm_emph1
+bhojpuri	Pro_a	1	pn sg 3 o	prn p3 sg obl
+magahi	Pro_a	1	pn sg 3 o	prn p3 sg obl
+maithili	Pro_a	1	pn sg 3 o	prn p3 sg obl
+bhojpuri	Pro_a_e	1	pn sg 3 o emph	prn p3 sg obl bmm_emph
+magahi	Pro_a_e	1	pn sg 3 o emph	prn p3 sg obl bmm_emph
+maithili	Pro_a_e	1	pn sg 3 o emph	prn p3 sg obl bmm_emph
+bhojpuri	Pro_a_e1	1	pn sg 3 o emph1	prn p3 sg obl bmm_emph1
+magahi	Pro_a_e1	1	pn sg 3 o emph1	prn p3 sg obl bmm_emph1
+maithili	Pro_a_e1	1	pn sg 3 o emph1	prn p3 sg obl bmm_emph1
+bhojpuri	RaRTI_a	6	pn sg 3 o kA kA agr_gen_f agr_cas_d agr_num_pl	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl
+magahi	RaRTI_a	6	pn sg 3 o kA kA agr_gen_f agr_cas_d agr_num_pl	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl
+maithili	RaRTI_a	6	pn sg 3 o kA kA agr_gen_f agr_cas_d agr_num_pl	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl
+bhojpuri	RaRTI_a_e	6	pn sg 3 o kA kA agr_gen_f agr_cas_d agr_num_pl emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+magahi	RaRTI_a_e	6	pn sg 3 o kA kA agr_gen_f agr_cas_d agr_num_pl emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+maithili	RaRTI_a_e	6	pn sg 3 o kA kA agr_gen_f agr_cas_d agr_num_pl emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+bhojpuri	RaRTI_a_e1	6	pn sg 3 o kA kA agr_gen_f agr_cas_d agr_num_pl emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+magahi	RaRTI_a_e1	6	pn sg 3 o kA kA agr_gen_f agr_cas_d agr_num_pl emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+maithili	RaRTI_a_e1	6	pn sg 3 o kA kA agr_gen_f agr_cas_d agr_num_pl emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+bhojpuri	RaRTI_a	5	pn sg 3 o kA kA agr_gen_f agr_cas_d agr_num_sg	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg
+magahi	RaRTI_a	5	pn sg 3 o kA kA agr_gen_f agr_cas_d agr_num_sg	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg
+maithili	RaRTI_a	5	pn sg 3 o kA kA agr_gen_f agr_cas_d agr_num_sg	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg
+bhojpuri	RaRTI_a_e	5	pn sg 3 o kA kA agr_gen_f agr_cas_d agr_num_sg emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+magahi	RaRTI_a_e	5	pn sg 3 o kA kA agr_gen_f agr_cas_d agr_num_sg emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+maithili	RaRTI_a_e	5	pn sg 3 o kA kA agr_gen_f agr_cas_d agr_num_sg emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+bhojpuri	RaRTI_a_e1	5	pn sg 3 o kA kA agr_gen_f agr_cas_d agr_num_sg emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+magahi	RaRTI_a_e1	5	pn sg 3 o kA kA agr_gen_f agr_cas_d agr_num_sg emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+maithili	RaRTI_a_e1	5	pn sg 3 o kA kA agr_gen_f agr_cas_d agr_num_sg emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+bhojpuri	RaRTI_a	8	pn sg 3 o kA kA agr_gen_f agr_cas_o agr_num_pl	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl
+magahi	RaRTI_a	8	pn sg 3 o kA kA agr_gen_f agr_cas_o agr_num_pl	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl
+maithili	RaRTI_a	8	pn sg 3 o kA kA agr_gen_f agr_cas_o agr_num_pl	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl
+bhojpuri	RaRTI_a_e	8	pn sg 3 o kA kA agr_gen_f agr_cas_o agr_num_pl emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+magahi	RaRTI_a_e	8	pn sg 3 o kA kA agr_gen_f agr_cas_o agr_num_pl emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+maithili	RaRTI_a_e	8	pn sg 3 o kA kA agr_gen_f agr_cas_o agr_num_pl emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+bhojpuri	RaRTI_a_e1	8	pn sg 3 o kA kA agr_gen_f agr_cas_o agr_num_pl emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+magahi	RaRTI_a_e1	8	pn sg 3 o kA kA agr_gen_f agr_cas_o agr_num_pl emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+maithili	RaRTI_a_e1	8	pn sg 3 o kA kA agr_gen_f agr_cas_o agr_num_pl emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+bhojpuri	RaRTI_a	7	pn sg 3 o kA kA agr_gen_f agr_cas_o agr_num_sg	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg
+magahi	RaRTI_a	7	pn sg 3 o kA kA agr_gen_f agr_cas_o agr_num_sg	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg
+maithili	RaRTI_a	7	pn sg 3 o kA kA agr_gen_f agr_cas_o agr_num_sg	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg
+bhojpuri	RaRTI_a_e	7	pn sg 3 o kA kA agr_gen_f agr_cas_o agr_num_sg emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+magahi	RaRTI_a_e	7	pn sg 3 o kA kA agr_gen_f agr_cas_o agr_num_sg emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+maithili	RaRTI_a_e	7	pn sg 3 o kA kA agr_gen_f agr_cas_o agr_num_sg emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+bhojpuri	RaRTI_a_e1	7	pn sg 3 o kA kA agr_gen_f agr_cas_o agr_num_sg emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+magahi	RaRTI_a_e1	7	pn sg 3 o kA kA agr_gen_f agr_cas_o agr_num_sg emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+maithili	RaRTI_a_e1	7	pn sg 3 o kA kA agr_gen_f agr_cas_o agr_num_sg emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+bhojpuri	RaRTI_a	2	pn sg 3 o kA kA agr_gen_m agr_cas_d agr_num_pl	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl
+magahi	RaRTI_a	2	pn sg 3 o kA kA agr_gen_m agr_cas_d agr_num_pl	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl
+maithili	RaRTI_a	2	pn sg 3 o kA kA agr_gen_m agr_cas_d agr_num_pl	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl
+bhojpuri	RaRTI_a_e	2	pn sg 3 o kA kA agr_gen_m agr_cas_d agr_num_pl emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+magahi	RaRTI_a_e	2	pn sg 3 o kA kA agr_gen_m agr_cas_d agr_num_pl emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+maithili	RaRTI_a_e	2	pn sg 3 o kA kA agr_gen_m agr_cas_d agr_num_pl emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+bhojpuri	RaRTI_a_e1	2	pn sg 3 o kA kA agr_gen_m agr_cas_d agr_num_pl emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+magahi	RaRTI_a_e1	2	pn sg 3 o kA kA agr_gen_m agr_cas_d agr_num_pl emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+maithili	RaRTI_a_e1	2	pn sg 3 o kA kA agr_gen_m agr_cas_d agr_num_pl emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+bhojpuri	RaRTI_a	1	pn sg 3 o kA kA agr_gen_m agr_cas_d agr_num_sg	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg
+magahi	RaRTI_a	1	pn sg 3 o kA kA agr_gen_m agr_cas_d agr_num_sg	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg
+maithili	RaRTI_a	1	pn sg 3 o kA kA agr_gen_m agr_cas_d agr_num_sg	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg
+bhojpuri	RaRTI_a_e	1	pn sg 3 o kA kA agr_gen_m agr_cas_d agr_num_sg emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+magahi	RaRTI_a_e	1	pn sg 3 o kA kA agr_gen_m agr_cas_d agr_num_sg emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+maithili	RaRTI_a_e	1	pn sg 3 o kA kA agr_gen_m agr_cas_d agr_num_sg emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+bhojpuri	RaRTI_a_e1	1	pn sg 3 o kA kA agr_gen_m agr_cas_d agr_num_sg emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+magahi	RaRTI_a_e1	1	pn sg 3 o kA kA agr_gen_m agr_cas_d agr_num_sg emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+maithili	RaRTI_a_e1	1	pn sg 3 o kA kA agr_gen_m agr_cas_d agr_num_sg emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+bhojpuri	RaRTI_a	4	pn sg 3 o kA kA agr_gen_m agr_cas_o agr_num_pl	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl
+magahi	RaRTI_a	4	pn sg 3 o kA kA agr_gen_m agr_cas_o agr_num_pl	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl
+maithili	RaRTI_a	4	pn sg 3 o kA kA agr_gen_m agr_cas_o agr_num_pl	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl
+bhojpuri	RaRTI_a_e	4	pn sg 3 o kA kA agr_gen_m agr_cas_o agr_num_pl emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+magahi	RaRTI_a_e	4	pn sg 3 o kA kA agr_gen_m agr_cas_o agr_num_pl emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+maithili	RaRTI_a_e	4	pn sg 3 o kA kA agr_gen_m agr_cas_o agr_num_pl emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+bhojpuri	RaRTI_a_e1	4	pn sg 3 o kA kA agr_gen_m agr_cas_o agr_num_pl emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+magahi	RaRTI_a_e1	4	pn sg 3 o kA kA agr_gen_m agr_cas_o agr_num_pl emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+maithili	RaRTI_a_e1	4	pn sg 3 o kA kA agr_gen_m agr_cas_o agr_num_pl emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+bhojpuri	RaRTI_a	3	pn sg 3 o kA kA agr_gen_m agr_cas_o agr_num_sg	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg
+magahi	RaRTI_a	3	pn sg 3 o kA kA agr_gen_m agr_cas_o agr_num_sg	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg
+maithili	RaRTI_a	3	pn sg 3 o kA kA agr_gen_m agr_cas_o agr_num_sg	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg
+bhojpuri	RaRTI_a_e	3	pn sg 3 o kA kA agr_gen_m agr_cas_o agr_num_sg emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+magahi	RaRTI_a_e	3	pn sg 3 o kA kA agr_gen_m agr_cas_o agr_num_sg emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+maithili	RaRTI_a_e	3	pn sg 3 o kA kA agr_gen_m agr_cas_o agr_num_sg emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+bhojpuri	RaRTI_a_e1	3	pn sg 3 o kA kA agr_gen_m agr_cas_o agr_num_sg emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+magahi	RaRTI_a_e1	3	pn sg 3 o kA kA agr_gen_m agr_cas_o agr_num_sg emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+maithili	RaRTI_a_e1	3	pn sg 3 o kA kA agr_gen_m agr_cas_o agr_num_sg emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+bhojpuri	Pro_a	3	pn sg 3 o ko ko	prn p3 sg obl bmm_ko bmm_ko
+magahi	Pro_a	3	pn sg 3 o ko ko	prn p3 sg obl bmm_ko bmm_ko
+maithili	Pro_a	3	pn sg 3 o ko ko	prn p3 sg obl bmm_ko bmm_ko
+bhojpuri	Pro_a_e	3	pn sg 3 o ko ko emph	prn p3 sg obl bmm_ko bmm_ko bmm_emph
+magahi	Pro_a_e	3	pn sg 3 o ko ko emph	prn p3 sg obl bmm_ko bmm_ko bmm_emph
+maithili	Pro_a_e	3	pn sg 3 o ko ko emph	prn p3 sg obl bmm_ko bmm_ko bmm_emph
+bhojpuri	Pro_a_e1	3	pn sg 3 o ko ko emph1	prn p3 sg obl bmm_ko bmm_ko bmm_emph1
+magahi	Pro_a_e1	3	pn sg 3 o ko ko emph1	prn p3 sg obl bmm_ko bmm_ko bmm_emph1
+maithili	Pro_a_e1	3	pn sg 3 o ko ko emph1	prn p3 sg obl bmm_ko bmm_ko bmm_emph1
+bhojpuri	Pro_a	5	pn sg 3 o meM meM	prn p3 sg obl bmm_meM bmm_meM
+magahi	Pro_a	5	pn sg 3 o meM meM	prn p3 sg obl bmm_meM bmm_meM
+maithili	Pro_a	5	pn sg 3 o meM meM	prn p3 sg obl bmm_meM bmm_meM
+bhojpuri	Pro_a_e	5	pn sg 3 o meM meM emph	prn p3 sg obl bmm_meM bmm_meM bmm_emph
+magahi	Pro_a_e	5	pn sg 3 o meM meM emph	prn p3 sg obl bmm_meM bmm_meM bmm_emph
+maithili	Pro_a_e	5	pn sg 3 o meM meM emph	prn p3 sg obl bmm_meM bmm_meM bmm_emph
+bhojpuri	Pro_a_e1	5	pn sg 3 o meM meM emph1	prn p3 sg obl bmm_meM bmm_meM bmm_emph1
+magahi	Pro_a_e1	5	pn sg 3 o meM meM emph1	prn p3 sg obl bmm_meM bmm_meM bmm_emph1
+maithili	Pro_a_e1	5	pn sg 3 o meM meM emph1	prn p3 sg obl bmm_meM bmm_meM bmm_emph1
+bhojpuri	Pro_a	6	pn sg 3 o para para	prn p3 sg obl bmm_para bmm_para
+magahi	Pro_a	6	pn sg 3 o para para	prn p3 sg obl bmm_para bmm_para
+maithili	Pro_a	6	pn sg 3 o para para	prn p3 sg obl bmm_para bmm_para
+bhojpuri	Pro_a_e	6	pn sg 3 o para para emph	prn p3 sg obl bmm_para bmm_para bmm_emph
+magahi	Pro_a_e	6	pn sg 3 o para para emph	prn p3 sg obl bmm_para bmm_para bmm_emph
+maithili	Pro_a_e	6	pn sg 3 o para para emph	prn p3 sg obl bmm_para bmm_para bmm_emph
+bhojpuri	Pro_a_e1	6	pn sg 3 o para para emph1	prn p3 sg obl bmm_para bmm_para bmm_emph1
+magahi	Pro_a_e1	6	pn sg 3 o para para emph1	prn p3 sg obl bmm_para bmm_para bmm_emph1
+maithili	Pro_a_e1	6	pn sg 3 o para para emph1	prn p3 sg obl bmm_para bmm_para bmm_emph1
+bhojpuri	Pro_a	4	pn sg 3 o se se	prn p3 sg obl bmm_se bmm_se
+magahi	Pro_a	4	pn sg 3 o se se	prn p3 sg obl bmm_se bmm_se
+maithili	Pro_a	4	pn sg 3 o se se	prn p3 sg obl bmm_se bmm_se
+bhojpuri	Pro_a_e	4	pn sg 3 o se se emph	prn p3 sg obl bmm_se bmm_se bmm_emph
+magahi	Pro_a_e	4	pn sg 3 o se se emph	prn p3 sg obl bmm_se bmm_se bmm_emph
+maithili	Pro_a_e	4	pn sg 3 o se se emph	prn p3 sg obl bmm_se bmm_se bmm_emph
+bhojpuri	Pro_a_e1	4	pn sg 3 o se se emph1	prn p3 sg obl bmm_se bmm_se bmm_emph1
+magahi	Pro_a_e1	4	pn sg 3 o se se emph1	prn p3 sg obl bmm_se bmm_se bmm_emph1
+maithili	Pro_a_e1	4	pn sg 3 o se se emph1	prn p3 sg obl bmm_se bmm_se bmm_emph1
+bhojpuri	Parsarg	1	psp	post
+bhojpuri	Post_ptn	1	psp	post
+magahi	Parsarg	1	psp	post
+magahi	Post_ptn	1	psp	post
+maithili	Parsarg	1	psp	post
+maithili	Post_ptn	1	psp	post
+bhojpuri	Noun_sh	7	psp f pl d kA kA	post f pl nom bmm_kA bmm_kA
+magahi	Noun_sh	7	psp f pl d kA kA	post f pl nom bmm_kA bmm_kA
+maithili	Noun_sh	7	psp f pl d kA kA	post f pl nom bmm_kA bmm_kA
+bhojpuri	Noun_sh	8	psp f pl o kA kA	post f pl obl bmm_kA bmm_kA
+magahi	Noun_sh	8	psp f pl o kA kA	post f pl obl bmm_kA bmm_kA
+maithili	Noun_sh	8	psp f pl o kA kA	post f pl obl bmm_kA bmm_kA
+bhojpuri	Noun_sh	5	psp f sg d kA kA	post f sg nom bmm_kA bmm_kA
+magahi	Noun_sh	5	psp f sg d kA kA	post f sg nom bmm_kA bmm_kA
+maithili	Noun_sh	5	psp f sg d kA kA	post f sg nom bmm_kA bmm_kA
+bhojpuri	Noun_sh	6	psp f sg o kA kA	post f sg obl bmm_kA bmm_kA
+magahi	Noun_sh	6	psp f sg o kA kA	post f sg obl bmm_kA bmm_kA
+maithili	Noun_sh	6	psp f sg o kA kA	post f sg obl bmm_kA bmm_kA
+bhojpuri	Noun_sh	3	psp m pl d kA kA	post m pl nom bmm_kA bmm_kA
+magahi	Noun_sh	3	psp m pl d kA kA	post m pl nom bmm_kA bmm_kA
+maithili	Noun_sh	3	psp m pl d kA kA	post m pl nom bmm_kA bmm_kA
+bhojpuri	Noun_sh	4	psp m pl o kA kA	post m pl obl bmm_kA bmm_kA
+magahi	Noun_sh	4	psp m pl o kA kA	post m pl obl bmm_kA bmm_kA
+maithili	Noun_sh	4	psp m pl o kA kA	post m pl obl bmm_kA bmm_kA
+bhojpuri	Noun_sh	1	psp m sg d kA kA	post m sg nom bmm_kA bmm_kA
+magahi	Noun_sh	1	psp m sg d kA kA	post m sg nom bmm_kA bmm_kA
+maithili	Noun_sh	1	psp m sg d kA kA	post m sg nom bmm_kA bmm_kA
+bhojpuri	Noun_sh	2	psp m sg o kA kA	post m sg obl bmm_kA bmm_kA
+magahi	Noun_sh	2	psp m sg o kA kA	post m sg obl bmm_kA bmm_kA
+maithili	Noun_sh	2	psp m sg o kA kA	post m sg obl bmm_kA bmm_kA
+bhojpuri	Root	1	v	bmm_v
+magahi	Root	1	v	bmm_v
+maithili	Root	1	v	bmm_v
+bhojpuri	subj	11	v 2 e e hon	bmm_v p2 bmm_e bmm_e bmm_hon
+magahi	subj	11	v 2 e e hon	bmm_v p2 bmm_e bmm_e bmm_hon
+maithili	subj	11	v 2 e e hon	bmm_v p2 bmm_e bmm_e bmm_hon
+bhojpuri	hE_spl_h	3	v 2 hE hE hon	bmm_v p2 bmm_hE bmm_hE bmm_hon
+magahi	hE_spl_h	3	v 2 hE hE hon	bmm_v p2 bmm_hE bmm_hE bmm_hon
+maithili	hE_spl_h	3	v 2 hE hE hon	bmm_v p2 bmm_hE bmm_hE bmm_hon
+bhojpuri	rahala_e	1	v WA WA emph	bmm_v bmm_WA bmm_WA bmm_emph
+magahi	rahala_e	1	v WA WA emph	bmm_v bmm_WA bmm_WA bmm_emph
+maithili	rahala_e	1	v WA WA emph	bmm_v bmm_WA bmm_WA bmm_emph
+bhojpuri	rahala_e1	1	v WA WA emph1	bmm_v bmm_WA bmm_WA bmm_emph1
+magahi	rahala_e1	1	v WA WA emph1	bmm_v bmm_WA bmm_WA bmm_emph1
+maithili	rahala_e1	1	v WA WA emph1	bmm_v bmm_WA bmm_WA bmm_emph1
+bhojpuri	Asp_Habitual_ala	1	v ala yA_asp	bmm_v bmm_ala bmm_yA_asp
+magahi	Asp_Habitual_ala	1	v ala yA_asp	bmm_v bmm_ala bmm_yA_asp
+maithili	Asp_Habitual_ala	1	v ala yA_asp	bmm_v bmm_ala bmm_yA_asp
+bhojpuri	Gerund_ba	1	v ba nA	bmm_v bmm_ba bmm_nA
+magahi	Gerund_ba	1	v ba nA	bmm_v bmm_ba bmm_nA
+maithili	Gerund_ba	1	v ba nA	bmm_v bmm_ba bmm_nA
+bhojpuri	Gerund_ba_e	1	v ba nA emph	bmm_v bmm_ba bmm_nA bmm_emph
+magahi	Gerund_ba_e	1	v ba nA emph	bmm_v bmm_ba bmm_nA bmm_emph
+maithili	Gerund_ba_e	1	v ba nA emph	bmm_v bmm_ba bmm_nA bmm_emph
+bhojpuri	Gerund_ba_e1	1	v ba nA emph1	bmm_v bmm_ba bmm_nA bmm_emph1
+magahi	Gerund_ba_e1	1	v ba nA emph1	bmm_v bmm_ba bmm_nA bmm_emph1
+maithili	Gerund_ba_e1	1	v ba nA emph1	bmm_v bmm_ba bmm_nA bmm_emph1
+bhojpuri	Pres_Prog_Asp_Aux_A	8	v f pl 1 A hE	bmm_v p1 f pl bmm_A bmm_hE
+magahi	Pres_Prog_Asp_Aux_A	8	v f pl 1 A hE	bmm_v p1 f pl bmm_A bmm_hE
+maithili	Pres_Prog_Asp_Aux_A	8	v f pl 1 A hE	bmm_v p1 f pl bmm_A bmm_hE
+bhojpuri	rahala	10	v f pl 1 WA WA	bmm_v p1 f pl bmm_WA bmm_WA
+magahi	rahala	10	v f pl 1 WA WA	bmm_v p1 f pl bmm_WA bmm_WA
+maithili	rahala	10	v f pl 1 WA WA	bmm_v p1 f pl bmm_WA bmm_WA
+bhojpuri	Future	13	v f pl 1 gA gA	bmm_v fut p1 f pl bmm_gA bmm_gA
+magahi	Future	13	v f pl 1 gA gA	bmm_v fut p1 f pl bmm_gA bmm_gA
+maithili	Future	13	v f pl 1 gA gA	bmm_v fut p1 f pl bmm_gA bmm_gA
+bhojpuri	optative_ilA	8	v f pl 1 ilA wA_hE	bmm_v p1 f pl bmm_ilA bmm_wA_hE
+magahi	optative_ilA	8	v f pl 1 ilA wA_hE	bmm_v p1 f pl bmm_ilA bmm_wA_hE
+maithili	optative_ilA	8	v f pl 1 ilA wA_hE	bmm_v p1 f pl bmm_ilA bmm_wA_hE
+bhojpuri	PstPerf_Minus_Aux_ila	8	v f pl 1 ila yA	bmm_v p1 f pl bmm_ila bmm_yA
+magahi	PstPerf_Minus_Aux_ila	8	v f pl 1 ila yA	bmm_v p1 f pl bmm_ila bmm_yA
+maithili	PstPerf_Minus_Aux_ila	8	v f pl 1 ila yA	bmm_v p1 f pl bmm_ila bmm_yA
+bhojpuri	PstPerf_Minus_Aux_ila1	8	v f pl 1 ila1 yA1	bmm_v p1 f pl bmm_ila1 bmm_yA1
+magahi	PstPerf_Minus_Aux_ila1	8	v f pl 1 ila1 yA1	bmm_v p1 f pl bmm_ila1 bmm_yA1
+maithili	PstPerf_Minus_Aux_ila1	8	v f pl 1 ila1 yA1	bmm_v p1 f pl bmm_ila1 bmm_yA1
+bhojpuri	Pres_Prog_Asp_Aux_A	10	v f pl 2 A hE	bmm_v p2 f pl bmm_A bmm_hE
+magahi	Pres_Prog_Asp_Aux_A	10	v f pl 2 A hE	bmm_v p2 f pl bmm_A bmm_hE
+maithili	Pres_Prog_Asp_Aux_A	10	v f pl 2 A hE	bmm_v p2 f pl bmm_A bmm_hE
+bhojpuri	rahala	11	v f pl 2 WA WA	bmm_v p2 f pl bmm_WA bmm_WA
+magahi	rahala	11	v f pl 2 WA WA	bmm_v p2 f pl bmm_WA bmm_WA
+maithili	rahala	11	v f pl 2 WA WA	bmm_v p2 f pl bmm_WA bmm_WA
+bhojpuri	Future	14	v f pl 2 gA gA	bmm_v fut p2 f pl bmm_gA bmm_gA
+magahi	Future	14	v f pl 2 gA gA	bmm_v fut p2 f pl bmm_gA bmm_gA
+maithili	Future	14	v f pl 2 gA gA	bmm_v fut p2 f pl bmm_gA bmm_gA
+bhojpuri	Future	15	v f pl 2 gA gA hon	bmm_v fut p2 f pl bmm_gA bmm_gA bmm_hon
+magahi	Future	15	v f pl 2 gA gA hon	bmm_v fut p2 f pl bmm_gA bmm_gA bmm_hon
+maithili	Future	15	v f pl 2 gA gA hon	bmm_v fut p2 f pl bmm_gA bmm_gA bmm_hon
+bhojpuri	optative_ilA	10	v f pl 2 ilA wA_hE	bmm_v p2 f pl bmm_ilA bmm_wA_hE
+magahi	optative_ilA	10	v f pl 2 ilA wA_hE	bmm_v p2 f pl bmm_ilA bmm_wA_hE
+maithili	optative_ilA	10	v f pl 2 ilA wA_hE	bmm_v p2 f pl bmm_ilA bmm_wA_hE
+bhojpuri	PstPerf_Minus_Aux_ila	10	v f pl 2 ila yA	bmm_v p2 f pl bmm_ila bmm_yA
+magahi	PstPerf_Minus_Aux_ila	10	v f pl 2 ila yA	bmm_v p2 f pl bmm_ila bmm_yA
+maithili	PstPerf_Minus_Aux_ila	10	v f pl 2 ila yA	bmm_v p2 f pl bmm_ila bmm_yA
+bhojpuri	PstPerf_Minus_Aux_ila1	10	v f pl 2 ila1 yA1	bmm_v p2 f pl bmm_ila1 bmm_yA1
+magahi	PstPerf_Minus_Aux_ila1	10	v f pl 2 ila1 yA1	bmm_v p2 f pl bmm_ila1 bmm_yA1
+maithili	PstPerf_Minus_Aux_ila1	10	v f pl 2 ila1 yA1	bmm_v p2 f pl bmm_ila1 bmm_yA1
+bhojpuri	Pres_Prog_Asp_Aux_A	12	v f pl 3 A hE	bmm_v p3 f pl bmm_A bmm_hE
+magahi	Pres_Prog_Asp_Aux_A	12	v f pl 3 A hE	bmm_v p3 f pl bmm_A bmm_hE
+maithili	Pres_Prog_Asp_Aux_A	12	v f pl 3 A hE	bmm_v p3 f pl bmm_A bmm_hE
+bhojpuri	rahala	12	v f pl 3 WA WA	bmm_v p3 f pl bmm_WA bmm_WA
+magahi	rahala	12	v f pl 3 WA WA	bmm_v p3 f pl bmm_WA bmm_WA
+maithili	rahala	12	v f pl 3 WA WA	bmm_v p3 f pl bmm_WA bmm_WA
+bhojpuri	Future	16	v f pl 3 gA gA	bmm_v fut p3 f pl bmm_gA bmm_gA
+magahi	Future	16	v f pl 3 gA gA	bmm_v fut p3 f pl bmm_gA bmm_gA
+maithili	Future	16	v f pl 3 gA gA	bmm_v fut p3 f pl bmm_gA bmm_gA
+bhojpuri	optative_ilA	12	v f pl 3 ilA wA_hE	bmm_v p3 f pl bmm_ilA bmm_wA_hE
+magahi	optative_ilA	12	v f pl 3 ilA wA_hE	bmm_v p3 f pl bmm_ilA bmm_wA_hE
+maithili	optative_ilA	12	v f pl 3 ilA wA_hE	bmm_v p3 f pl bmm_ilA bmm_wA_hE
+bhojpuri	PstPerf_Minus_Aux_ila	12	v f pl 3 ila yA	bmm_v p3 f pl bmm_ila bmm_yA
+magahi	PstPerf_Minus_Aux_ila	12	v f pl 3 ila yA	bmm_v p3 f pl bmm_ila bmm_yA
+maithili	PstPerf_Minus_Aux_ila	12	v f pl 3 ila yA	bmm_v p3 f pl bmm_ila bmm_yA
+bhojpuri	PstPerf_Minus_Aux_ila1	12	v f pl 3 ila1 yA1	bmm_v p3 f pl bmm_ila1 bmm_yA1
+magahi	PstPerf_Minus_Aux_ila1	12	v f pl 3 ila1 yA1	bmm_v p3 f pl bmm_ila1 bmm_yA1
+maithili	PstPerf_Minus_Aux_ila1	12	v f pl 3 ila1 yA1	bmm_v p3 f pl bmm_ila1 bmm_yA1
+bhojpuri	Infinitive_yeke	4	v f pl yeke nA	bmm_v inf f pl bmm_yeke bmm_nA
+magahi	Infinitive_yeke	4	v f pl yeke nA	bmm_v inf f pl bmm_yeke bmm_nA
+maithili	Infinitive_yeke	4	v f pl yeke nA	bmm_v inf f pl bmm_yeke bmm_nA
+bhojpuri	Pres_Prog_Asp_Aux_A	7	v f sg 1 A hE	bmm_v p1 f sg bmm_A bmm_hE
+magahi	Pres_Prog_Asp_Aux_A	7	v f sg 1 A hE	bmm_v p1 f sg bmm_A bmm_hE
+maithili	Pres_Prog_Asp_Aux_A	7	v f sg 1 A hE	bmm_v p1 f sg bmm_A bmm_hE
+bhojpuri	rahala	7	v f sg 1 WA WA	bmm_v p1 f sg bmm_WA bmm_WA
+magahi	rahala	7	v f sg 1 WA WA	bmm_v p1 f sg bmm_WA bmm_WA
+maithili	rahala	7	v f sg 1 WA WA	bmm_v p1 f sg bmm_WA bmm_WA
+bhojpuri	Future	9	v f sg 1 gA gA	bmm_v fut p1 f sg bmm_gA bmm_gA
+magahi	Future	9	v f sg 1 gA gA	bmm_v fut p1 f sg bmm_gA bmm_gA
+maithili	Future	9	v f sg 1 gA gA	bmm_v fut p1 f sg bmm_gA bmm_gA
+bhojpuri	optative_ilA	7	v f sg 1 ilA wA_hE	bmm_v p1 f sg bmm_ilA bmm_wA_hE
+magahi	optative_ilA	7	v f sg 1 ilA wA_hE	bmm_v p1 f sg bmm_ilA bmm_wA_hE
+maithili	optative_ilA	7	v f sg 1 ilA wA_hE	bmm_v p1 f sg bmm_ilA bmm_wA_hE
+bhojpuri	PstPerf_Minus_Aux_ila	7	v f sg 1 ila yA	bmm_v p1 f sg bmm_ila bmm_yA
+magahi	PstPerf_Minus_Aux_ila	7	v f sg 1 ila yA	bmm_v p1 f sg bmm_ila bmm_yA
+maithili	PstPerf_Minus_Aux_ila	7	v f sg 1 ila yA	bmm_v p1 f sg bmm_ila bmm_yA
+bhojpuri	PstPerf_Minus_Aux_ila1	7	v f sg 1 ila1 yA1	bmm_v p1 f sg bmm_ila1 bmm_yA1
+magahi	PstPerf_Minus_Aux_ila1	7	v f sg 1 ila1 yA1	bmm_v p1 f sg bmm_ila1 bmm_yA1
+maithili	PstPerf_Minus_Aux_ila1	7	v f sg 1 ila1 yA1	bmm_v p1 f sg bmm_ila1 bmm_yA1
+bhojpuri	Pres_Prog_Asp_Aux_A	9	v f sg 2 A hE	bmm_v p2 f sg bmm_A bmm_hE
+magahi	Pres_Prog_Asp_Aux_A	9	v f sg 2 A hE	bmm_v p2 f sg bmm_A bmm_hE
+maithili	Pres_Prog_Asp_Aux_A	9	v f sg 2 A hE	bmm_v p2 f sg bmm_A bmm_hE
+bhojpuri	rahala	8	v f sg 2 WA WA	bmm_v p2 f sg bmm_WA bmm_WA
+magahi	rahala	8	v f sg 2 WA WA	bmm_v p2 f sg bmm_WA bmm_WA
+maithili	rahala	8	v f sg 2 WA WA	bmm_v p2 f sg bmm_WA bmm_WA
+bhojpuri	Future	10	v f sg 2 gA gA	bmm_v fut p2 f sg bmm_gA bmm_gA
+magahi	Future	10	v f sg 2 gA gA	bmm_v fut p2 f sg bmm_gA bmm_gA
+maithili	Future	10	v f sg 2 gA gA	bmm_v fut p2 f sg bmm_gA bmm_gA
+bhojpuri	Future	11	v f sg 2 gA gA hon	bmm_v fut p2 f sg bmm_gA bmm_gA bmm_hon
+magahi	Future	11	v f sg 2 gA gA hon	bmm_v fut p2 f sg bmm_gA bmm_gA bmm_hon
+maithili	Future	11	v f sg 2 gA gA hon	bmm_v fut p2 f sg bmm_gA bmm_gA bmm_hon
+bhojpuri	optative_ilA	9	v f sg 2 ilA wA_hE	bmm_v p2 f sg bmm_ilA bmm_wA_hE
+magahi	optative_ilA	9	v f sg 2 ilA wA_hE	bmm_v p2 f sg bmm_ilA bmm_wA_hE
+maithili	optative_ilA	9	v f sg 2 ilA wA_hE	bmm_v p2 f sg bmm_ilA bmm_wA_hE
+bhojpuri	PstPerf_Minus_Aux_ila	9	v f sg 2 ila yA	bmm_v p2 f sg bmm_ila bmm_yA
+magahi	PstPerf_Minus_Aux_ila	9	v f sg 2 ila yA	bmm_v p2 f sg bmm_ila bmm_yA
+maithili	PstPerf_Minus_Aux_ila	9	v f sg 2 ila yA	bmm_v p2 f sg bmm_ila bmm_yA
+bhojpuri	PstPerf_Minus_Aux_ila1	9	v f sg 2 ila1 yA1	bmm_v p2 f sg bmm_ila1 bmm_yA1
+magahi	PstPerf_Minus_Aux_ila1	9	v f sg 2 ila1 yA1	bmm_v p2 f sg bmm_ila1 bmm_yA1
+maithili	PstPerf_Minus_Aux_ila1	9	v f sg 2 ila1 yA1	bmm_v p2 f sg bmm_ila1 bmm_yA1
+bhojpuri	Pres_Prog_Asp_Aux_A	11	v f sg 3 A hE	bmm_v p3 f sg bmm_A bmm_hE
+magahi	Pres_Prog_Asp_Aux_A	11	v f sg 3 A hE	bmm_v p3 f sg bmm_A bmm_hE
+maithili	Pres_Prog_Asp_Aux_A	11	v f sg 3 A hE	bmm_v p3 f sg bmm_A bmm_hE
+bhojpuri	rahala	9	v f sg 3 WA WA	bmm_v p3 f sg bmm_WA bmm_WA
+magahi	rahala	9	v f sg 3 WA WA	bmm_v p3 f sg bmm_WA bmm_WA
+maithili	rahala	9	v f sg 3 WA WA	bmm_v p3 f sg bmm_WA bmm_WA
+bhojpuri	Future	12	v f sg 3 gA gA	bmm_v fut p3 f sg bmm_gA bmm_gA
+magahi	Future	12	v f sg 3 gA gA	bmm_v fut p3 f sg bmm_gA bmm_gA
+maithili	Future	12	v f sg 3 gA gA	bmm_v fut p3 f sg bmm_gA bmm_gA
+bhojpuri	optative_ilA	11	v f sg 3 ilA wA_hE	bmm_v p3 f sg bmm_ilA bmm_wA_hE
+magahi	optative_ilA	11	v f sg 3 ilA wA_hE	bmm_v p3 f sg bmm_ilA bmm_wA_hE
+maithili	optative_ilA	11	v f sg 3 ilA wA_hE	bmm_v p3 f sg bmm_ilA bmm_wA_hE
+bhojpuri	PstPerf_Minus_Aux_ila	11	v f sg 3 ila yA	bmm_v p3 f sg bmm_ila bmm_yA
+magahi	PstPerf_Minus_Aux_ila	11	v f sg 3 ila yA	bmm_v p3 f sg bmm_ila bmm_yA
+maithili	PstPerf_Minus_Aux_ila	11	v f sg 3 ila yA	bmm_v p3 f sg bmm_ila bmm_yA
+bhojpuri	PstPerf_Minus_Aux_ila1	11	v f sg 3 ila1 yA1	bmm_v p3 f sg bmm_ila1 bmm_yA1
+magahi	PstPerf_Minus_Aux_ila1	11	v f sg 3 ila1 yA1	bmm_v p3 f sg bmm_ila1 bmm_yA1
+maithili	PstPerf_Minus_Aux_ila1	11	v f sg 3 ila1 yA1	bmm_v p3 f sg bmm_ila1 bmm_yA1
+bhojpuri	Infinitive_yeke	3	v f sg yeke nA	bmm_v inf f sg bmm_yeke bmm_nA
+magahi	Infinitive_yeke	3	v f sg yeke nA	bmm_v inf f sg bmm_yeke bmm_nA
+maithili	Infinitive_yeke	3	v f sg yeke nA	bmm_v inf f sg bmm_yeke bmm_nA
+bhojpuri	Future_e	1	v gA gA emph	bmm_v fut bmm_gA bmm_gA bmm_emph
+magahi	Future_e	1	v gA gA emph	bmm_v fut bmm_gA bmm_gA bmm_emph
+maithili	Future_e	1	v gA gA emph	bmm_v fut bmm_gA bmm_gA bmm_emph
+bhojpuri	Future_e1	1	v gA gA emph1	bmm_v fut bmm_gA bmm_gA bmm_emph1
+magahi	Future_e1	1	v gA gA emph1	bmm_v fut bmm_gA bmm_gA bmm_emph1
+maithili	Future_e1	1	v gA gA emph1	bmm_v fut bmm_gA bmm_gA bmm_emph1
+bhojpuri	kara	1	v kara kara	bmm_v bmm_kara bmm_kara
+magahi	kara	1	v kara kara	bmm_v bmm_kara bmm_kara
+maithili	kara	1	v kara kara	bmm_v bmm_kara bmm_kara
+bhojpuri	kara_e	1	v kara kara emph	bmm_v bmm_kara bmm_kara bmm_emph
+magahi	kara_e	1	v kara kara emph	bmm_v bmm_kara bmm_kara bmm_emph
+maithili	kara_e	1	v kara kara emph	bmm_v bmm_kara bmm_kara bmm_emph
+bhojpuri	kara_e1	1	v kara kara emph1	bmm_v bmm_kara bmm_kara bmm_emph1
+magahi	kara_e1	1	v kara kara emph1	bmm_v bmm_kara bmm_kara bmm_emph1
+maithili	kara_e1	1	v kara kara emph1	bmm_v bmm_kara bmm_kara bmm_emph1
+bhojpuri	Pres_Prog_Asp_Aux_A	2	v m pl 1 A hE	bmm_v p1 m pl bmm_A bmm_hE
+magahi	Pres_Prog_Asp_Aux_A	2	v m pl 1 A hE	bmm_v p1 m pl bmm_A bmm_hE
+maithili	Pres_Prog_Asp_Aux_A	2	v m pl 1 A hE	bmm_v p1 m pl bmm_A bmm_hE
+bhojpuri	rahala	2	v m pl 1 WA WA	bmm_v p1 m pl bmm_WA bmm_WA
+magahi	rahala	2	v m pl 1 WA WA	bmm_v p1 m pl bmm_WA bmm_WA
+maithili	rahala	2	v m pl 1 WA WA	bmm_v p1 m pl bmm_WA bmm_WA
+bhojpuri	Future	5	v m pl 1 gA gA	bmm_v fut p1 m pl bmm_gA bmm_gA
+magahi	Future	5	v m pl 1 gA gA	bmm_v fut p1 m pl bmm_gA bmm_gA
+maithili	Future	5	v m pl 1 gA gA	bmm_v fut p1 m pl bmm_gA bmm_gA
+bhojpuri	optative_ilA	2	v m pl 1 ilA wA_hE	bmm_v p1 m pl bmm_ilA bmm_wA_hE
+magahi	optative_ilA	2	v m pl 1 ilA wA_hE	bmm_v p1 m pl bmm_ilA bmm_wA_hE
+maithili	optative_ilA	2	v m pl 1 ilA wA_hE	bmm_v p1 m pl bmm_ilA bmm_wA_hE
+bhojpuri	PstPerf_Minus_Aux_ila	2	v m pl 1 ila yA	bmm_v p1 m pl bmm_ila bmm_yA
+magahi	PstPerf_Minus_Aux_ila	2	v m pl 1 ila yA	bmm_v p1 m pl bmm_ila bmm_yA
+maithili	PstPerf_Minus_Aux_ila	2	v m pl 1 ila yA	bmm_v p1 m pl bmm_ila bmm_yA
+bhojpuri	PstPerf_Minus_Aux_ila1	2	v m pl 1 ila1 yA1	bmm_v p1 m pl bmm_ila1 bmm_yA1
+magahi	PstPerf_Minus_Aux_ila1	2	v m pl 1 ila1 yA1	bmm_v p1 m pl bmm_ila1 bmm_yA1
+maithili	PstPerf_Minus_Aux_ila1	2	v m pl 1 ila1 yA1	bmm_v p1 m pl bmm_ila1 bmm_yA1
+bhojpuri	Pres_Prog_Asp_Aux_A	4	v m pl 2 A hE	bmm_v p2 m pl bmm_A bmm_hE
+magahi	Pres_Prog_Asp_Aux_A	4	v m pl 2 A hE	bmm_v p2 m pl bmm_A bmm_hE
+maithili	Pres_Prog_Asp_Aux_A	4	v m pl 2 A hE	bmm_v p2 m pl bmm_A bmm_hE
+bhojpuri	rahala	4	v m pl 2 WA WA	bmm_v p2 m pl bmm_WA bmm_WA
+magahi	rahala	4	v m pl 2 WA WA	bmm_v p2 m pl bmm_WA bmm_WA
+maithili	rahala	4	v m pl 2 WA WA	bmm_v p2 m pl bmm_WA bmm_WA
+bhojpuri	Future	6	v m pl 2 gA gA	bmm_v fut p2 m pl bmm_gA bmm_gA
+magahi	Future	6	v m pl 2 gA gA	bmm_v fut p2 m pl bmm_gA bmm_gA
+maithili	Future	6	v m pl 2 gA gA	bmm_v fut p2 m pl bmm_gA bmm_gA
+bhojpuri	Future	7	v m pl 2 gA gA hon	bmm_v fut p2 m pl bmm_gA bmm_gA bmm_hon
+magahi	Future	7	v m pl 2 gA gA hon	bmm_v fut p2 m pl bmm_gA bmm_gA bmm_hon
+maithili	Future	7	v m pl 2 gA gA hon	bmm_v fut p2 m pl bmm_gA bmm_gA bmm_hon
+bhojpuri	optative_ilA	4	v m pl 2 ilA wA_hE	bmm_v p2 m pl bmm_ilA bmm_wA_hE
+magahi	optative_ilA	4	v m pl 2 ilA wA_hE	bmm_v p2 m pl bmm_ilA bmm_wA_hE
+maithili	optative_ilA	4	v m pl 2 ilA wA_hE	bmm_v p2 m pl bmm_ilA bmm_wA_hE
+bhojpuri	PstPerf_Minus_Aux_ila	4	v m pl 2 ila yA	bmm_v p2 m pl bmm_ila bmm_yA
+magahi	PstPerf_Minus_Aux_ila	4	v m pl 2 ila yA	bmm_v p2 m pl bmm_ila bmm_yA
+maithili	PstPerf_Minus_Aux_ila	4	v m pl 2 ila yA	bmm_v p2 m pl bmm_ila bmm_yA
+bhojpuri	PstPerf_Minus_Aux_ila1	4	v m pl 2 ila1 yA1	bmm_v p2 m pl bmm_ila1 bmm_yA1
+magahi	PstPerf_Minus_Aux_ila1	4	v m pl 2 ila1 yA1	bmm_v p2 m pl bmm_ila1 bmm_yA1
+maithili	PstPerf_Minus_Aux_ila1	4	v m pl 2 ila1 yA1	bmm_v p2 m pl bmm_ila1 bmm_yA1
+bhojpuri	Pres_Prog_Asp_Aux_A	6	v m pl 3 A hE	bmm_v p3 m pl bmm_A bmm_hE
+magahi	Pres_Prog_Asp_Aux_A	6	v m pl 3 A hE	bmm_v p3 m pl bmm_A bmm_hE
+maithili	Pres_Prog_Asp_Aux_A	6	v m pl 3 A hE	bmm_v p3 m pl bmm_A bmm_hE
+bhojpuri	rahala	6	v m pl 3 WA WA	bmm_v p3 m pl bmm_WA bmm_WA
+magahi	rahala	6	v m pl 3 WA WA	bmm_v p3 m pl bmm_WA bmm_WA
+maithili	rahala	6	v m pl 3 WA WA	bmm_v p3 m pl bmm_WA bmm_WA
+bhojpuri	Future	8	v m pl 3 gA gA	bmm_v fut p3 m pl bmm_gA bmm_gA
+magahi	Future	8	v m pl 3 gA gA	bmm_v fut p3 m pl bmm_gA bmm_gA
+maithili	Future	8	v m pl 3 gA gA	bmm_v fut p3 m pl bmm_gA bmm_gA
+bhojpuri	optative_ilA	6	v m pl 3 ilA wA_hE	bmm_v p3 m pl bmm_ilA bmm_wA_hE
+magahi	optative_ilA	6	v m pl 3 ilA wA_hE	bmm_v p3 m pl bmm_ilA bmm_wA_hE
+maithili	optative_ilA	6	v m pl 3 ilA wA_hE	bmm_v p3 m pl bmm_ilA bmm_wA_hE
+bhojpuri	PstPerf_Minus_Aux_ila	6	v m pl 3 ila yA	bmm_v p3 m pl bmm_ila bmm_yA
+magahi	PstPerf_Minus_Aux_ila	6	v m pl 3 ila yA	bmm_v p3 m pl bmm_ila bmm_yA
+maithili	PstPerf_Minus_Aux_ila	6	v m pl 3 ila yA	bmm_v p3 m pl bmm_ila bmm_yA
+bhojpuri	PstPerf_Minus_Aux_ila1	6	v m pl 3 ila1 yA1	bmm_v p3 m pl bmm_ila1 bmm_yA1
+magahi	PstPerf_Minus_Aux_ila1	6	v m pl 3 ila1 yA1	bmm_v p3 m pl bmm_ila1 bmm_yA1
+maithili	PstPerf_Minus_Aux_ila1	6	v m pl 3 ila1 yA1	bmm_v p3 m pl bmm_ila1 bmm_yA1
+bhojpuri	Infinitive_yeke	2	v m pl yeke nA	bmm_v inf m pl bmm_yeke bmm_nA
+magahi	Infinitive_yeke	2	v m pl yeke nA	bmm_v inf m pl bmm_yeke bmm_nA
+maithili	Infinitive_yeke	2	v m pl yeke nA	bmm_v inf m pl bmm_yeke bmm_nA
+bhojpuri	Pres_Prog_Asp_Aux_A	1	v m sg 1 A hE	bmm_v p1 m sg bmm_A bmm_hE
+magahi	Pres_Prog_Asp_Aux_A	1	v m sg 1 A hE	bmm_v p1 m sg bmm_A bmm_hE
+maithili	Pres_Prog_Asp_Aux_A	1	v m sg 1 A hE	bmm_v p1 m sg bmm_A bmm_hE
+bhojpuri	rahala	1	v m sg 1 WA WA	bmm_v p1 m sg bmm_WA bmm_WA
+magahi	rahala	1	v m sg 1 WA WA	bmm_v p1 m sg bmm_WA bmm_WA
+maithili	rahala	1	v m sg 1 WA WA	bmm_v p1 m sg bmm_WA bmm_WA
+bhojpuri	Future	1	v m sg 1 gA gA	bmm_v fut p1 m sg bmm_gA bmm_gA
+magahi	Future	1	v m sg 1 gA gA	bmm_v fut p1 m sg bmm_gA bmm_gA
+maithili	Future	1	v m sg 1 gA gA	bmm_v fut p1 m sg bmm_gA bmm_gA
+bhojpuri	optative_ilA	1	v m sg 1 ilA wA_hE	bmm_v p1 m sg bmm_ilA bmm_wA_hE
+magahi	optative_ilA	1	v m sg 1 ilA wA_hE	bmm_v p1 m sg bmm_ilA bmm_wA_hE
+maithili	optative_ilA	1	v m sg 1 ilA wA_hE	bmm_v p1 m sg bmm_ilA bmm_wA_hE
+bhojpuri	PstPerf_Minus_Aux_ila	1	v m sg 1 ila yA	bmm_v p1 m sg bmm_ila bmm_yA
+magahi	PstPerf_Minus_Aux_ila	1	v m sg 1 ila yA	bmm_v p1 m sg bmm_ila bmm_yA
+maithili	PstPerf_Minus_Aux_ila	1	v m sg 1 ila yA	bmm_v p1 m sg bmm_ila bmm_yA
+bhojpuri	PstPerf_Minus_Aux_ila1	1	v m sg 1 ila1 yA1	bmm_v p1 m sg bmm_ila1 bmm_yA1
+magahi	PstPerf_Minus_Aux_ila1	1	v m sg 1 ila1 yA1	bmm_v p1 m sg bmm_ila1 bmm_yA1
+maithili	PstPerf_Minus_Aux_ila1	1	v m sg 1 ila1 yA1	bmm_v p1 m sg bmm_ila1 bmm_yA1
+bhojpuri	Pres_Prog_Asp_Aux_A	3	v m sg 2 A hE	bmm_v p2 m sg bmm_A bmm_hE
+magahi	Pres_Prog_Asp_Aux_A	3	v m sg 2 A hE	bmm_v p2 m sg bmm_A bmm_hE
+maithili	Pres_Prog_Asp_Aux_A	3	v m sg 2 A hE	bmm_v p2 m sg bmm_A bmm_hE
+bhojpuri	rahala	3	v m sg 2 WA WA	bmm_v p2 m sg bmm_WA bmm_WA
+magahi	rahala	3	v m sg 2 WA WA	bmm_v p2 m sg bmm_WA bmm_WA
+maithili	rahala	3	v m sg 2 WA WA	bmm_v p2 m sg bmm_WA bmm_WA
+bhojpuri	Future	2	v m sg 2 gA gA	bmm_v fut p2 m sg bmm_gA bmm_gA
+magahi	Future	2	v m sg 2 gA gA	bmm_v fut p2 m sg bmm_gA bmm_gA
+maithili	Future	2	v m sg 2 gA gA	bmm_v fut p2 m sg bmm_gA bmm_gA
+bhojpuri	Future	3	v m sg 2 gA gA hon	bmm_v fut p2 m sg bmm_gA bmm_gA bmm_hon
+magahi	Future	3	v m sg 2 gA gA hon	bmm_v fut p2 m sg bmm_gA bmm_gA bmm_hon
+maithili	Future	3	v m sg 2 gA gA hon	bmm_v fut p2 m sg bmm_gA bmm_gA bmm_hon
+bhojpuri	optative_ilA	3	v m sg 2 ilA wA_hE	bmm_v p2 m sg bmm_ilA bmm_wA_hE
+magahi	optative_ilA	3	v m sg 2 ilA wA_hE	bmm_v p2 m sg bmm_ilA bmm_wA_hE
+maithili	optative_ilA	3	v m sg 2 ilA wA_hE	bmm_v p2 m sg bmm_ilA bmm_wA_hE
+bhojpuri	PstPerf_Minus_Aux_ila	3	v m sg 2 ila yA	bmm_v p2 m sg bmm_ila bmm_yA
+magahi	PstPerf_Minus_Aux_ila	3	v m sg 2 ila yA	bmm_v p2 m sg bmm_ila bmm_yA
+maithili	PstPerf_Minus_Aux_ila	3	v m sg 2 ila yA	bmm_v p2 m sg bmm_ila bmm_yA
+bhojpuri	PstPerf_Minus_Aux_ila1	3	v m sg 2 ila1 yA1	bmm_v p2 m sg bmm_ila1 bmm_yA1
+magahi	PstPerf_Minus_Aux_ila1	3	v m sg 2 ila1 yA1	bmm_v p2 m sg bmm_ila1 bmm_yA1
+maithili	PstPerf_Minus_Aux_ila1	3	v m sg 2 ila1 yA1	bmm_v p2 m sg bmm_ila1 bmm_yA1
+bhojpuri	Pres_Prog_Asp_Aux_A	5	v m sg 3 A hE	bmm_v p3 m sg bmm_A bmm_hE
+magahi	Pres_Prog_Asp_Aux_A	5	v m sg 3 A hE	bmm_v p3 m sg bmm_A bmm_hE
+maithili	Pres_Prog_Asp_Aux_A	5	v m sg 3 A hE	bmm_v p3 m sg bmm_A bmm_hE
+bhojpuri	rahala	5	v m sg 3 WA WA	bmm_v p3 m sg bmm_WA bmm_WA
+magahi	rahala	5	v m sg 3 WA WA	bmm_v p3 m sg bmm_WA bmm_WA
+maithili	rahala	5	v m sg 3 WA WA	bmm_v p3 m sg bmm_WA bmm_WA
+bhojpuri	Future	4	v m sg 3 gA gA	bmm_v fut p3 m sg bmm_gA bmm_gA
+magahi	Future	4	v m sg 3 gA gA	bmm_v fut p3 m sg bmm_gA bmm_gA
+maithili	Future	4	v m sg 3 gA gA	bmm_v fut p3 m sg bmm_gA bmm_gA
+bhojpuri	optative_ilA	5	v m sg 3 ilA wA_hE	bmm_v p3 m sg bmm_ilA bmm_wA_hE
+magahi	optative_ilA	5	v m sg 3 ilA wA_hE	bmm_v p3 m sg bmm_ilA bmm_wA_hE
+maithili	optative_ilA	5	v m sg 3 ilA wA_hE	bmm_v p3 m sg bmm_ilA bmm_wA_hE
+bhojpuri	PstPerf_Minus_Aux_ila	5	v m sg 3 ila yA	bmm_v p3 m sg bmm_ila bmm_yA
+magahi	PstPerf_Minus_Aux_ila	5	v m sg 3 ila yA	bmm_v p3 m sg bmm_ila bmm_yA
+maithili	PstPerf_Minus_Aux_ila	5	v m sg 3 ila yA	bmm_v p3 m sg bmm_ila bmm_yA
+bhojpuri	PstPerf_Minus_Aux_ila1	5	v m sg 3 ila1 yA1	bmm_v p3 m sg bmm_ila1 bmm_yA1
+magahi	PstPerf_Minus_Aux_ila1	5	v m sg 3 ila1 yA1	bmm_v p3 m sg bmm_ila1 bmm_yA1
+maithili	PstPerf_Minus_Aux_ila1	5	v m sg 3 ila1 yA1	bmm_v p3 m sg bmm_ila1 bmm_yA1
+bhojpuri	Infinitive_yeke	1	v m sg yeke nA	bmm_v inf m sg bmm_yeke bmm_nA
+magahi	Infinitive_yeke	1	v m sg yeke nA	bmm_v inf m sg bmm_yeke bmm_nA
+maithili	Infinitive_yeke	1	v m sg yeke nA	bmm_v inf m sg bmm_yeke bmm_nA
+bhojpuri	Infinitive_yeke_e	1	v m sg yeke nA emph	bmm_v inf m sg bmm_yeke bmm_nA bmm_emph
+magahi	Infinitive_yeke_e	1	v m sg yeke nA emph	bmm_v inf m sg bmm_yeke bmm_nA bmm_emph
+maithili	Infinitive_yeke_e	1	v m sg yeke nA emph	bmm_v inf m sg bmm_yeke bmm_nA bmm_emph
+bhojpuri	subj	5	v pl 1 e e	bmm_v p1 pl bmm_e bmm_e
+magahi	subj	5	v pl 1 e e	bmm_v p1 pl bmm_e bmm_e
+maithili	subj	5	v pl 1 e e	bmm_v p1 pl bmm_e bmm_e
+bhojpuri	hE	4	v pl 1 hE hE	bmm_v p1 pl bmm_hE bmm_hE
+magahi	hE	4	v pl 1 hE hE	bmm_v p1 pl bmm_hE bmm_hE
+maithili	hE	4	v pl 1 hE hE	bmm_v p1 pl bmm_hE bmm_hE
+bhojpuri	hE_neg	4	v pl 1 hE hE neg	bmm_v p1 pl bmm_hE bmm_hE bmm_neg
+maithili	hE_neg	4	v pl 1 hE hE neg	bmm_v p1 pl bmm_hE bmm_hE bmm_neg
+bhojpuri	subj	6	v pl 2 e e	bmm_v p2 pl bmm_e bmm_e
+magahi	subj	6	v pl 2 e e	bmm_v p2 pl bmm_e bmm_e
+maithili	subj	6	v pl 2 e e	bmm_v p2 pl bmm_e bmm_e
+bhojpuri	subj	7	v pl 2 e e hon	bmm_v p2 pl bmm_e bmm_e bmm_hon
+magahi	subj	7	v pl 2 e e hon	bmm_v p2 pl bmm_e bmm_e bmm_hon
+maithili	subj	7	v pl 2 e e hon	bmm_v p2 pl bmm_e bmm_e bmm_hon
+bhojpuri	Future	23	v pl 2 gA gA hon	bmm_v fut p2 pl bmm_gA bmm_gA bmm_hon
+magahi	Future	23	v pl 2 gA gA hon	bmm_v fut p2 pl bmm_gA bmm_gA bmm_hon
+maithili	Future	23	v pl 2 gA gA hon	bmm_v fut p2 pl bmm_gA bmm_gA bmm_hon
+bhojpuri	hE	5	v pl 2 hE hE	bmm_v p2 pl bmm_hE bmm_hE
+magahi	hE	5	v pl 2 hE hE	bmm_v p2 pl bmm_hE bmm_hE
+maithili	hE	5	v pl 2 hE hE	bmm_v p2 pl bmm_hE bmm_hE
+bhojpuri	hE_spl_h	2	v pl 2 hE hE hon	bmm_v p2 pl bmm_hE bmm_hE bmm_hon
+magahi	hE_spl_h	2	v pl 2 hE hE hon	bmm_v p2 pl bmm_hE bmm_hE bmm_hon
+maithili	hE_spl_h	2	v pl 2 hE hE hon	bmm_v p2 pl bmm_hE bmm_hE bmm_hon
+bhojpuri	hE_neg	5	v pl 2 hE hE neg	bmm_v p2 pl bmm_hE bmm_hE bmm_neg
+maithili	hE_neg	5	v pl 2 hE hE neg	bmm_v p2 pl bmm_hE bmm_hE bmm_neg
+bhojpuri	subj	8	v pl 3 e e	bmm_v p3 pl bmm_e bmm_e
+magahi	subj	8	v pl 3 e e	bmm_v p3 pl bmm_e bmm_e
+maithili	subj	8	v pl 3 e e	bmm_v p3 pl bmm_e bmm_e
+bhojpuri	hE	6	v pl 3 hE hE	bmm_v p3 pl bmm_hE bmm_hE
+magahi	hE	6	v pl 3 hE hE	bmm_v p3 pl bmm_hE bmm_hE
+maithili	hE	6	v pl 3 hE hE	bmm_v p3 pl bmm_hE bmm_hE
+bhojpuri	hE_neg	6	v pl 3 hE hE neg	bmm_v p3 pl bmm_hE bmm_hE bmm_neg
+maithili	hE_neg	6	v pl 3 hE hE neg	bmm_v p3 pl bmm_hE bmm_hE bmm_neg
+bhojpuri	hE_spl	1	v pl hE hE	bmm_v pl bmm_hE bmm_hE
+magahi	hE_spl	1	v pl hE hE	bmm_v pl bmm_hE bmm_hE
+maithili	hE_spl	1	v pl hE hE	bmm_v pl bmm_hE bmm_hE
+bhojpuri	subj	1	v sg 1 e e	bmm_v p1 sg bmm_e bmm_e
+magahi	subj	1	v sg 1 e e	bmm_v p1 sg bmm_e bmm_e
+maithili	subj	1	v sg 1 e e	bmm_v p1 sg bmm_e bmm_e
+bhojpuri	hE	1	v sg 1 hE hE	bmm_v p1 sg bmm_hE bmm_hE
+magahi	hE	1	v sg 1 hE hE	bmm_v p1 sg bmm_hE bmm_hE
+maithili	hE	1	v sg 1 hE hE	bmm_v p1 sg bmm_hE bmm_hE
+bhojpuri	Optative_Aux_ha	1	v sg 1 hE hE mood	bmm_v p1 sg bmm_hE bmm_hE bmm_mood
+magahi	Optative_Aux_ha	1	v sg 1 hE hE mood	bmm_v p1 sg bmm_hE bmm_hE bmm_mood
+maithili	Optative_Aux_ha	1	v sg 1 hE hE mood	bmm_v p1 sg bmm_hE bmm_hE bmm_mood
+bhojpuri	Optative1_Aux_ha	1	v sg 1 hE hE mood1	bmm_v p1 sg bmm_hE bmm_hE bmm_mood1
+magahi	Optative1_Aux_ha	1	v sg 1 hE hE mood1	bmm_v p1 sg bmm_hE bmm_hE bmm_mood1
+maithili	Optative1_Aux_ha	1	v sg 1 hE hE mood1	bmm_v p1 sg bmm_hE bmm_hE bmm_mood1
+bhojpuri	hE_neg	1	v sg 1 hE hE neg	bmm_v p1 sg bmm_hE bmm_hE bmm_neg
+maithili	hE_neg	1	v sg 1 hE hE neg	bmm_v p1 sg bmm_hE bmm_hE bmm_neg
+bhojpuri	subj	2	v sg 2 e e	bmm_v p2 sg bmm_e bmm_e
+magahi	subj	2	v sg 2 e e	bmm_v p2 sg bmm_e bmm_e
+maithili	subj	2	v sg 2 e e	bmm_v p2 sg bmm_e bmm_e
+bhojpuri	subj	3	v sg 2 e e hon	bmm_v p2 sg bmm_e bmm_e bmm_hon
+magahi	subj	3	v sg 2 e e hon	bmm_v p2 sg bmm_e bmm_e bmm_hon
+maithili	subj	3	v sg 2 e e hon	bmm_v p2 sg bmm_e bmm_e bmm_hon
+bhojpuri	Future	19	v sg 2 gA gA hon	bmm_v fut p2 sg bmm_gA bmm_gA bmm_hon
+magahi	Future	19	v sg 2 gA gA hon	bmm_v fut p2 sg bmm_gA bmm_gA bmm_hon
+maithili	Future	19	v sg 2 gA gA hon	bmm_v fut p2 sg bmm_gA bmm_gA bmm_hon
+bhojpuri	hE	2	v sg 2 hE hE	bmm_v p2 sg bmm_hE bmm_hE
+magahi	hE	2	v sg 2 hE hE	bmm_v p2 sg bmm_hE bmm_hE
+maithili	hE	2	v sg 2 hE hE	bmm_v p2 sg bmm_hE bmm_hE
+bhojpuri	hE_spl_h	1	v sg 2 hE hE hon	bmm_v p2 sg bmm_hE bmm_hE bmm_hon
+magahi	hE_spl_h	1	v sg 2 hE hE hon	bmm_v p2 sg bmm_hE bmm_hE bmm_hon
+maithili	hE_spl_h	1	v sg 2 hE hE hon	bmm_v p2 sg bmm_hE bmm_hE bmm_hon
+bhojpuri	hE_neg	2	v sg 2 hE hE neg	bmm_v p2 sg bmm_hE bmm_hE bmm_neg
+maithili	hE_neg	2	v sg 2 hE hE neg	bmm_v p2 sg bmm_hE bmm_hE bmm_neg
+bhojpuri	subj	4	v sg 3 e e	bmm_v p3 sg bmm_e bmm_e
+magahi	subj	4	v sg 3 e e	bmm_v p3 sg bmm_e bmm_e
+maithili	subj	4	v sg 3 e e	bmm_v p3 sg bmm_e bmm_e
+bhojpuri	hE	3	v sg 3 hE hE	bmm_v p3 sg bmm_hE bmm_hE
+magahi	hE	3	v sg 3 hE hE	bmm_v p3 sg bmm_hE bmm_hE
+maithili	hE	3	v sg 3 hE hE	bmm_v p3 sg bmm_hE bmm_hE
+bhojpuri	hE_e	1	v sg 3 hE hE emph	bmm_v p3 sg bmm_hE bmm_hE bmm_emph
+magahi	hE_e	1	v sg 3 hE hE emph	bmm_v p3 sg bmm_hE bmm_hE bmm_emph
+maithili	hE_e	1	v sg 3 hE hE emph	bmm_v p3 sg bmm_hE bmm_hE bmm_emph
+bhojpuri	hE_e1	1	v sg 3 hE hE emph1	bmm_v p3 sg bmm_hE bmm_hE bmm_emph1
+magahi	hE_e1	1	v sg 3 hE hE emph1	bmm_v p3 sg bmm_hE bmm_hE bmm_emph1
+maithili	hE_e1	1	v sg 3 hE hE emph1	bmm_v p3 sg bmm_hE bmm_hE bmm_emph1
+bhojpuri	hE_neg	3	v sg 3 hE hE neg	bmm_v p3 sg bmm_hE bmm_hE bmm_neg
+maithili	hE_neg	3	v sg 3 hE hE neg	bmm_v p3 sg bmm_hE bmm_hE bmm_neg
+bhojpuri	Pres_Prog_Asp_wa	1	v wa rahA	bmm_v bmm_wa bmm_rahA
+magahi	Pres_Prog_Asp_wa	1	v wa rahA	bmm_v bmm_wa bmm_rahA
+maithili	Pres_Prog_Asp_wa	1	v wa rahA	bmm_v bmm_wa bmm_rahA
+bhojpuri	Pres_Prog_Asp_e_wa	1	v wa rahA emph	bmm_v bmm_wa bmm_rahA bmm_emph
+magahi	Pres_Prog_Asp_e_wa	1	v wa rahA emph	bmm_v bmm_wa bmm_rahA bmm_emph
+maithili	Pres_Prog_Asp_e_wa	1	v wa rahA emph	bmm_v bmm_wa bmm_rahA bmm_emph
+bhojpuri	Pres_Prog_Asp_e1_wa	1	v wa rahA emph1	bmm_v bmm_wa bmm_rahA bmm_emph1
+magahi	Pres_Prog_Asp_e1_wa	1	v wa rahA emph1	bmm_v bmm_wa bmm_rahA bmm_emph1
+maithili	Pres_Prog_Asp_e1_wa	1	v wa rahA emph1	bmm_v bmm_wa bmm_rahA bmm_emph1
+bhojpuri	Pres_Prtcpl_wa1	1	v wa1 wA_huA	bmm_v bmm_wa1 bmm_wA_huA
+magahi	Pres_Prtcpl_wa1	1	v wa1 wA_huA	bmm_v bmm_wa1 bmm_wA_huA
+maithili	Pres_Prtcpl_wa1	1	v wa1 wA_huA	bmm_v bmm_wa1 bmm_wA_huA
+bhojpuri	Pres_Prtcpl_e_wa1	1	v wa1 wA_huA emph	bmm_v bmm_wa1 bmm_wA_huA bmm_emph
+magahi	Pres_Prtcpl_e_wa1	1	v wa1 wA_huA emph	bmm_v bmm_wa1 bmm_wA_huA bmm_emph
+maithili	Pres_Prtcpl_e_wa1	1	v wa1 wA_huA emph	bmm_v bmm_wa1 bmm_wA_huA bmm_emph
+bhojpuri	Pres_Prtcpl_e1_wa1	1	v wa1 wA_huA emph1	bmm_v bmm_wa1 bmm_wA_huA bmm_emph1
+magahi	Pres_Prtcpl_e1_wa1	1	v wa1 wA_huA emph1	bmm_v bmm_wa1 bmm_wA_huA bmm_emph1
+maithili	Pres_Prtcpl_e1_wa1	1	v wa1 wA_huA emph1	bmm_v bmm_wa1 bmm_wA_huA bmm_emph1
+bhojpuri	Adv_Time_e_wai	1	v wai we_hI emph	bmm_v bmm_wai bmm_we_hI bmm_emph
+magahi	Adv_Time_e_wai	1	v wai we_hI emph	bmm_v bmm_wai bmm_we_hI bmm_emph
+maithili	Adv_Time_e_wai	1	v wai we_hI emph	bmm_v bmm_wai bmm_we_hI bmm_emph
+bhojpuri	Pres_Prtcpl_rdp_wai1	1	v wai1 wA_huA rdp	bmm_v bmm_wai1 bmm_wA_huA bmm_rdp
+magahi	Pres_Prtcpl_rdp_wai1	1	v wai1 wA_huA rdp	bmm_v bmm_wai1 bmm_wA_huA bmm_rdp
+maithili	Pres_Prtcpl_rdp_wai1	1	v wai1 wA_huA rdp	bmm_v bmm_wai1 bmm_wA_huA bmm_rdp
+bhojpuri	Pst_Perf_Prtcpl_yala	1	v yala yA_huA	bmm_v bmm_yala bmm_yA_huA
+magahi	Pst_Perf_Prtcpl_yala	1	v yala yA_huA	bmm_v bmm_yala bmm_yA_huA
+maithili	Pst_Perf_Prtcpl_yala	1	v yala yA_huA	bmm_v bmm_yala bmm_yA_huA
+bhojpuri	Pst_Perf_Prtcpl_yala1	1	v yala1 yA1_huA	bmm_v bmm_yala1 bmm_yA1_huA
+magahi	Pst_Perf_Prtcpl_yala1	1	v yala1 yA1_huA	bmm_v bmm_yala1 bmm_yA1_huA
+maithili	Pst_Perf_Prtcpl_yala1	1	v yala1 yA1_huA	bmm_v bmm_yala1 bmm_yA1_huA
+bhojpuri	PstPerf_Plus_Aux_yale	1	v yale yA	bmm_v bmm_yale bmm_yA
+magahi	PstPerf_Plus_Aux_yale	1	v yale yA	bmm_v bmm_yale bmm_yA
+maithili	PstPerf_Plus_Aux_yale	1	v yale yA	bmm_v bmm_yale bmm_yA
+bhojpuri	PstPerf_Plus_Aux_e_yale	1	v yale yA emph	bmm_v bmm_yale bmm_yA bmm_emph
+magahi	PstPerf_Plus_Aux_e_yale	1	v yale yA emph	bmm_v bmm_yale bmm_yA bmm_emph
+maithili	PstPerf_Plus_Aux_e_yale	1	v yale yA emph	bmm_v bmm_yale bmm_yA bmm_emph
+bhojpuri	PstPerf_Plus_Aux_e1_yale	1	v yale yA emph1	bmm_v bmm_yale bmm_yA bmm_emph1
+magahi	PstPerf_Plus_Aux_e1_yale	1	v yale yA emph1	bmm_v bmm_yale bmm_yA bmm_emph1
+bhojpuri	PstPerf_Plus_Aux_yale1	1	v yale1 yA1	bmm_v bmm_yale1 bmm_yA1
+magahi	PstPerf_Plus_Aux_yale1	1	v yale1 yA1	bmm_v bmm_yale1 bmm_yA1
+maithili	PstPerf_Plus_Aux_yale1	1	v yale1 yA1	bmm_v bmm_yale1 bmm_yA1
+bhojpuri	Infinitive_yeke_e1	1	v yeke nA emph1	bmm_v inf bmm_yeke bmm_nA bmm_emph1
+magahi	Infinitive_yeke_e1	1	v yeke nA emph1	bmm_v inf bmm_yeke bmm_nA bmm_emph1
+maithili	Infinitive_yeke_e1	1	v yeke nA emph1	bmm_v inf bmm_yeke bmm_nA bmm_emph1

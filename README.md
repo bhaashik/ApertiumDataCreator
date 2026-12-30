@@ -257,6 +257,14 @@ truncated blocks as well as conversion errors. To reuse an existing build:
 python3 tools/audit_monodix.py "$d" --all --strict
 ```
 
+### Hindi-extended v1
+
+Run `bash tools/verify_monodix.sh --extended --all` for the separate
+[Hindi-extended dictionaries](output/hindi-extended/). The
+[notation guide and reversible mapping tables](reports/notation/README.md)
+describe how to convert existing files and lexical forms. Legacy output
+remains the default.
+
 ### Candidate lookup for disambiguation
 
 Send one pretokenized WX form or one lemma with tags per line. Each JSON line

@@ -77,7 +77,10 @@ def slots(category):
     return rows
 
 
-def audit(directory, lang, strict, exhaustive):
+def audit(directory, lang, strict, exhaustive, extended=False):
+    if extended:
+        from bmm_notation import mapping
+        crosswalk = mapping('bundles.tsv')
     base = INPUT / 'Bhojpuri-Magahi-and-Maithili-Linguistic-Resources' / lang
     if lang == 'bhojpuri':
         base = INPUT / lang / 'morphological-paradigms-and-lexicon'
@@ -133,9 +136,10 @@ def audit(directory, lang, strict, exhaustive):
                     if not features:
                         fail('unmapped_slot', (c, model, v))
                         continue
-                    templates[c, model][v, features] += 1
+                    emitted = crosswalk[features] if extended else features
+                    templates[c, model][v, emitted] += 1
                     if '/' in row:
-                        dialect[c, model, v, features] += 1
+                        dialect[c, model, v, emitted] += 1
 
     for key, new in headers.items():
         if key not in raw_keys or (key[0], new) in raw_keys:
@@ -291,6 +295,9 @@ if __name__ == '__main__':
     parser.add_argument('directory', type=Path)
     parser.add_argument('--strict', action='store_true', help='Also fail on missing source material')
     parser.add_argument('--all', action='store_true', help='Check every XML input through both FSTs')
+    parser.add_argument('--extended', action='store_true', help='Validate Hindi-extended v1 XML and FSTs')
+    parser.add_argument('--language', choices=('bhojpuri','magahi','maithili'))
     args = parser.parse_args()
-    results = [audit(args.directory, lang, args.strict, args.all) for lang in ('bhojpuri', 'magahi', 'maithili')]
+    languages = [args.language] if args.language else ('bhojpuri', 'magahi', 'maithili')
+    results = [audit(args.directory, lang, args.strict, args.all, args.extended) for lang in languages]
     raise SystemExit(int(any(results)))

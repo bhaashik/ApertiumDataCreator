@@ -1,0 +1,487 @@
+legacy	extended
+adj	adj
+adj emph	adj bmm_emph
+adj emph1	adj bmm_emph1
+adj f	adj f
+adj f emph	adj f bmm_emph
+adj f emph1	adj f bmm_emph1
+adj f sg	adj f sg
+adj m	adj m
+adj m emph	adj m bmm_emph
+adj m emph1	adj m bmm_emph1
+adj m sg	adj m sg
+adj pl d	adj pl nom
+adj pl d emph	adj pl nom bmm_emph
+adj pl d emph1	adj pl nom bmm_emph1
+adj pl o	adj pl obl
+adj pl o emph	adj pl obl bmm_emph
+adj pl o emph1	adj pl obl bmm_emph1
+adv	adv
+adv emph	adv bmm_emph
+adv emph1	adv bmm_emph1
+avy	bmm_avy
+n f pl 3 d	n f pl nom bmm_p3
+n f pl 3 d emph	n f pl nom bmm_p3 bmm_emph
+n f pl 3 d emph1	n f pl nom bmm_p3 bmm_emph1
+n f pl 3 d rednt_e	n f pl nom bmm_p3 bmm_rednt_e
+n f pl 3 d rednt_e1	n f pl nom bmm_p3 bmm_rednt_e1
+n f pl 3 o	n f pl obl bmm_p3
+n f pl 3 o emph	n f pl obl bmm_p3 bmm_emph
+n f pl 3 o emph1	n f pl obl bmm_p3 bmm_emph1
+n f pl 3 o rednt emph	n f pl obl bmm_p3 bmm_rednt bmm_emph
+n f pl 3 o rednt_e1	n f pl obl bmm_p3 bmm_rednt_e1
+n f sg 3 d	n f sg nom bmm_p3
+n f sg 3 d emph	n f sg nom bmm_p3 bmm_emph
+n f sg 3 d emph1	n f sg nom bmm_p3 bmm_emph1
+n f sg 3 d rednt_e	n f sg nom bmm_p3 bmm_rednt_e
+n f sg 3 d rednt_e1	n f sg nom bmm_p3 bmm_rednt_e1
+n f sg 3 o	n f sg obl bmm_p3
+n f sg 3 o emph	n f sg obl bmm_p3 bmm_emph
+n f sg 3 o emph1	n f sg obl bmm_p3 bmm_emph1
+n f sg 3 o rednt_e	n f sg obl bmm_p3 bmm_rednt_e
+n f sg 3 o rednt_e1	n f sg obl bmm_p3 bmm_rednt_e1
+n m pl 3 d	n m pl nom bmm_p3
+n m pl 3 d emph	n m pl nom bmm_p3 bmm_emph
+n m pl 3 d emph1	n m pl nom bmm_p3 bmm_emph1
+n m pl 3 d rednt_e	n m pl nom bmm_p3 bmm_rednt_e
+n m pl 3 d rednt_e1	n m pl nom bmm_p3 bmm_rednt_e1
+n m pl 3 o	n m pl obl bmm_p3
+n m pl 3 o emph	n m pl obl bmm_p3 bmm_emph
+n m pl 3 o emph1	n m pl obl bmm_p3 bmm_emph1
+n m pl 3 o rednt_e	n m pl obl bmm_p3 bmm_rednt_e
+n m pl 3 o rednt_e1	n m pl obl bmm_p3 bmm_rednt_e1
+n m sg 3 d	n m sg nom bmm_p3
+n m sg 3 d emph	n m sg nom bmm_p3 bmm_emph
+n m sg 3 d emph1	n m sg nom bmm_p3 bmm_emph1
+n m sg 3 d rednt_e	n m sg nom bmm_p3 bmm_rednt_e
+n m sg 3 d rednt_e1	n m sg nom bmm_p3 bmm_rednt_e1
+n m sg 3 o	n m sg obl bmm_p3
+n m sg 3 o emph	n m sg obl bmm_p3 bmm_emph
+n m sg 3 o emph1	n m sg obl bmm_p3 bmm_emph1
+n m sg 3 o rednt_e	n m sg obl bmm_p3 bmm_rednt_e
+n m sg 3 o rednt_e1	n m sg obl bmm_p3 bmm_rednt_e1
+pn 2 d emph hon	prn p2 nom bmm_emph bmm_hon
+pn 2 d emph1 hon	prn p2 nom bmm_emph1 bmm_hon
+pn 2 d hon	prn p2 nom bmm_hon
+pn 2 o emph hon	prn p2 obl bmm_emph bmm_hon
+pn 2 o emph1 hon	prn p2 obl bmm_emph1 bmm_hon
+pn 2 o hon	prn p2 obl bmm_hon
+pn 2 o kA kA agr_gen_f agr_cas_d agr_num_pl hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_hon
+pn 2 o kA kA agr_gen_f agr_cas_d agr_num_sg hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_hon
+pn 2 o kA kA agr_gen_f agr_cas_o agr_num_pl hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_hon
+pn 2 o kA kA agr_gen_f agr_cas_o agr_num_sg hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_hon
+pn 2 o kA kA agr_gen_m agr_cas_d agr_num_pl hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_hon
+pn 2 o kA kA agr_gen_m agr_cas_d agr_num_sg hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_hon
+pn 2 o kA kA agr_gen_m agr_cas_o agr_num_pl hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_hon
+pn 2 o kA kA agr_gen_m agr_cas_o agr_num_sg hon	prn p2 obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_hon
+pn 2 o ko ko hon	prn p2 obl bmm_ko bmm_ko bmm_hon
+pn 2 o meM meM hon	prn p2 obl bmm_meM bmm_meM bmm_hon
+pn 2 o para para hon	prn p2 obl bmm_para bmm_para bmm_hon
+pn 2 o se se hon	prn p2 obl bmm_se bmm_se bmm_hon
+pn 3 dexis	prn p3 bmm_dexis
+pn 3 dexis emph	prn p3 bmm_dexis bmm_emph
+pn 3 dexis emph1	prn p3 bmm_dexis bmm_emph1
+pn 3 o dexis	prn p3 obl bmm_dexis
+pn 3 o dexis emph	prn p3 obl bmm_dexis bmm_emph
+pn 3 o dexis emph1	prn p3 obl bmm_dexis bmm_emph1
+pn pl 1 d	prn p1 pl nom
+pn pl 1 d emph	prn p1 pl nom bmm_emph
+pn pl 1 d emph1	prn p1 pl nom bmm_emph1
+pn pl 1 o	prn p1 pl obl
+pn pl 1 o emph	prn p1 pl obl bmm_emph
+pn pl 1 o emph1	prn p1 pl obl bmm_emph1
+pn pl 1 o kA kA agr_gen_f agr_cas_d agr_num_pl	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl
+pn pl 1 o kA kA agr_gen_f agr_cas_d agr_num_pl emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+pn pl 1 o kA kA agr_gen_f agr_cas_d agr_num_pl emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+pn pl 1 o kA kA agr_gen_f agr_cas_d agr_num_sg	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg
+pn pl 1 o kA kA agr_gen_f agr_cas_d agr_num_sg emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+pn pl 1 o kA kA agr_gen_f agr_cas_d agr_num_sg emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+pn pl 1 o kA kA agr_gen_f agr_cas_o agr_num_pl	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl
+pn pl 1 o kA kA agr_gen_f agr_cas_o agr_num_pl emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+pn pl 1 o kA kA agr_gen_f agr_cas_o agr_num_pl emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+pn pl 1 o kA kA agr_gen_f agr_cas_o agr_num_sg	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg
+pn pl 1 o kA kA agr_gen_f agr_cas_o agr_num_sg emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+pn pl 1 o kA kA agr_gen_f agr_cas_o agr_num_sg emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+pn pl 1 o kA kA agr_gen_m agr_cas_d agr_num_pl	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl
+pn pl 1 o kA kA agr_gen_m agr_cas_d agr_num_pl emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+pn pl 1 o kA kA agr_gen_m agr_cas_d agr_num_pl emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+pn pl 1 o kA kA agr_gen_m agr_cas_d agr_num_sg	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg
+pn pl 1 o kA kA agr_gen_m agr_cas_d agr_num_sg emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+pn pl 1 o kA kA agr_gen_m agr_cas_d agr_num_sg emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+pn pl 1 o kA kA agr_gen_m agr_cas_o agr_num_pl	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl
+pn pl 1 o kA kA agr_gen_m agr_cas_o agr_num_pl emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+pn pl 1 o kA kA agr_gen_m agr_cas_o agr_num_pl emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+pn pl 1 o kA kA agr_gen_m agr_cas_o agr_num_sg	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg
+pn pl 1 o kA kA agr_gen_m agr_cas_o agr_num_sg emph	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+pn pl 1 o kA kA agr_gen_m agr_cas_o agr_num_sg emph1	prn p1 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+pn pl 1 o ko ko	prn p1 pl obl bmm_ko bmm_ko
+pn pl 1 o ko ko emph	prn p1 pl obl bmm_ko bmm_ko bmm_emph
+pn pl 1 o ko ko emph1	prn p1 pl obl bmm_ko bmm_ko bmm_emph1
+pn pl 1 o meM meM	prn p1 pl obl bmm_meM bmm_meM
+pn pl 1 o meM meM emph	prn p1 pl obl bmm_meM bmm_meM bmm_emph
+pn pl 1 o meM meM emph1	prn p1 pl obl bmm_meM bmm_meM bmm_emph1
+pn pl 1 o para para	prn p1 pl obl bmm_para bmm_para
+pn pl 1 o para para emph	prn p1 pl obl bmm_para bmm_para bmm_emph
+pn pl 1 o para para emph1	prn p1 pl obl bmm_para bmm_para bmm_emph1
+pn pl 1 o se se	prn p1 pl obl bmm_se bmm_se
+pn pl 1 o se se emph	prn p1 pl obl bmm_se bmm_se bmm_emph
+pn pl 1 o se se emph1	prn p1 pl obl bmm_se bmm_se bmm_emph1
+pn pl 2 d	prn p2 pl nom
+pn pl 2 d emph	prn p2 pl nom bmm_emph
+pn pl 2 d emph1	prn p2 pl nom bmm_emph1
+pn pl 2 o	prn p2 pl obl
+pn pl 2 o emph	prn p2 pl obl bmm_emph
+pn pl 2 o emph1	prn p2 pl obl bmm_emph1
+pn pl 2 o kA kA agr_gen_f agr_cas_d agr_num_pl	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl
+pn pl 2 o kA kA agr_gen_f agr_cas_d agr_num_pl emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+pn pl 2 o kA kA agr_gen_f agr_cas_d agr_num_pl emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+pn pl 2 o kA kA agr_gen_f agr_cas_d agr_num_sg	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg
+pn pl 2 o kA kA agr_gen_f agr_cas_d agr_num_sg emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+pn pl 2 o kA kA agr_gen_f agr_cas_d agr_num_sg emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+pn pl 2 o kA kA agr_gen_f agr_cas_o agr_num_pl	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl
+pn pl 2 o kA kA agr_gen_f agr_cas_o agr_num_pl emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+pn pl 2 o kA kA agr_gen_f agr_cas_o agr_num_pl emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+pn pl 2 o kA kA agr_gen_f agr_cas_o agr_num_sg	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg
+pn pl 2 o kA kA agr_gen_f agr_cas_o agr_num_sg emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+pn pl 2 o kA kA agr_gen_f agr_cas_o agr_num_sg emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+pn pl 2 o kA kA agr_gen_m agr_cas_d agr_num_pl	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl
+pn pl 2 o kA kA agr_gen_m agr_cas_d agr_num_pl emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+pn pl 2 o kA kA agr_gen_m agr_cas_d agr_num_pl emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+pn pl 2 o kA kA agr_gen_m agr_cas_d agr_num_sg	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg
+pn pl 2 o kA kA agr_gen_m agr_cas_d agr_num_sg emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+pn pl 2 o kA kA agr_gen_m agr_cas_d agr_num_sg emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+pn pl 2 o kA kA agr_gen_m agr_cas_o agr_num_pl	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl
+pn pl 2 o kA kA agr_gen_m agr_cas_o agr_num_pl emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+pn pl 2 o kA kA agr_gen_m agr_cas_o agr_num_pl emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+pn pl 2 o kA kA agr_gen_m agr_cas_o agr_num_sg	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg
+pn pl 2 o kA kA agr_gen_m agr_cas_o agr_num_sg emph	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+pn pl 2 o kA kA agr_gen_m agr_cas_o agr_num_sg emph1	prn p2 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+pn pl 2 o ko ko	prn p2 pl obl bmm_ko bmm_ko
+pn pl 2 o ko ko emph	prn p2 pl obl bmm_ko bmm_ko bmm_emph
+pn pl 2 o ko ko emph1	prn p2 pl obl bmm_ko bmm_ko bmm_emph1
+pn pl 2 o meM meM	prn p2 pl obl bmm_meM bmm_meM
+pn pl 2 o meM meM emph	prn p2 pl obl bmm_meM bmm_meM bmm_emph
+pn pl 2 o meM meM emph1	prn p2 pl obl bmm_meM bmm_meM bmm_emph1
+pn pl 2 o para para	prn p2 pl obl bmm_para bmm_para
+pn pl 2 o para para emph	prn p2 pl obl bmm_para bmm_para bmm_emph
+pn pl 2 o para para emph1	prn p2 pl obl bmm_para bmm_para bmm_emph1
+pn pl 2 o se se	prn p2 pl obl bmm_se bmm_se
+pn pl 2 o se se emph	prn p2 pl obl bmm_se bmm_se bmm_emph
+pn pl 2 o se se emph1	prn p2 pl obl bmm_se bmm_se bmm_emph1
+pn pl 3	prn p3 pl
+pn pl 3 d	prn p3 pl nom
+pn pl 3 d emph	prn p3 pl nom bmm_emph
+pn pl 3 d emph1	prn p3 pl nom bmm_emph1
+pn pl 3 o	prn p3 pl obl
+pn pl 3 o emph	prn p3 pl obl bmm_emph
+pn pl 3 o emph1	prn p3 pl obl bmm_emph1
+pn pl 3 o kA kA agr_gen_f agr_cas_d agr_num_pl	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl
+pn pl 3 o kA kA agr_gen_f agr_cas_d agr_num_pl emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+pn pl 3 o kA kA agr_gen_f agr_cas_d agr_num_pl emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+pn pl 3 o kA kA agr_gen_f agr_cas_d agr_num_sg	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg
+pn pl 3 o kA kA agr_gen_f agr_cas_d agr_num_sg emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+pn pl 3 o kA kA agr_gen_f agr_cas_d agr_num_sg emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+pn pl 3 o kA kA agr_gen_f agr_cas_o agr_num_pl	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl
+pn pl 3 o kA kA agr_gen_f agr_cas_o agr_num_pl emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+pn pl 3 o kA kA agr_gen_f agr_cas_o agr_num_pl emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+pn pl 3 o kA kA agr_gen_f agr_cas_o agr_num_sg	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg
+pn pl 3 o kA kA agr_gen_f agr_cas_o agr_num_sg emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+pn pl 3 o kA kA agr_gen_f agr_cas_o agr_num_sg emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+pn pl 3 o kA kA agr_gen_m agr_cas_d agr_num_pl	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl
+pn pl 3 o kA kA agr_gen_m agr_cas_d agr_num_pl emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+pn pl 3 o kA kA agr_gen_m agr_cas_d agr_num_pl emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+pn pl 3 o kA kA agr_gen_m agr_cas_d agr_num_sg	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg
+pn pl 3 o kA kA agr_gen_m agr_cas_d agr_num_sg emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+pn pl 3 o kA kA agr_gen_m agr_cas_d agr_num_sg emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+pn pl 3 o kA kA agr_gen_m agr_cas_o agr_num_pl	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl
+pn pl 3 o kA kA agr_gen_m agr_cas_o agr_num_pl emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+pn pl 3 o kA kA agr_gen_m agr_cas_o agr_num_pl emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+pn pl 3 o kA kA agr_gen_m agr_cas_o agr_num_sg	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg
+pn pl 3 o kA kA agr_gen_m agr_cas_o agr_num_sg emph	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+pn pl 3 o kA kA agr_gen_m agr_cas_o agr_num_sg emph1	prn p3 pl obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+pn pl 3 o ko ko	prn p3 pl obl bmm_ko bmm_ko
+pn pl 3 o ko ko emph	prn p3 pl obl bmm_ko bmm_ko bmm_emph
+pn pl 3 o ko ko emph1	prn p3 pl obl bmm_ko bmm_ko bmm_emph1
+pn pl 3 o meM meM	prn p3 pl obl bmm_meM bmm_meM
+pn pl 3 o meM meM emph	prn p3 pl obl bmm_meM bmm_meM bmm_emph
+pn pl 3 o meM meM emph1	prn p3 pl obl bmm_meM bmm_meM bmm_emph1
+pn pl 3 o para para	prn p3 pl obl bmm_para bmm_para
+pn pl 3 o para para emph	prn p3 pl obl bmm_para bmm_para bmm_emph
+pn pl 3 o para para emph1	prn p3 pl obl bmm_para bmm_para bmm_emph1
+pn pl 3 o se se	prn p3 pl obl bmm_se bmm_se
+pn pl 3 o se se emph	prn p3 pl obl bmm_se bmm_se bmm_emph
+pn pl 3 o se se emph1	prn p3 pl obl bmm_se bmm_se bmm_emph1
+pn sg 1 d	prn p1 sg nom
+pn sg 1 d emph	prn p1 sg nom bmm_emph
+pn sg 1 d emph1	prn p1 sg nom bmm_emph1
+pn sg 1 o	prn p1 sg obl
+pn sg 1 o emph	prn p1 sg obl bmm_emph
+pn sg 1 o emph1	prn p1 sg obl bmm_emph1
+pn sg 1 o kA kA agr_gen_f agr_cas_d agr_num_pl	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl
+pn sg 1 o kA kA agr_gen_f agr_cas_d agr_num_pl emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+pn sg 1 o kA kA agr_gen_f agr_cas_d agr_num_pl emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+pn sg 1 o kA kA agr_gen_f agr_cas_d agr_num_sg	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg
+pn sg 1 o kA kA agr_gen_f agr_cas_d agr_num_sg emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+pn sg 1 o kA kA agr_gen_f agr_cas_d agr_num_sg emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+pn sg 1 o kA kA agr_gen_f agr_cas_o agr_num_pl	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl
+pn sg 1 o kA kA agr_gen_f agr_cas_o agr_num_pl emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+pn sg 1 o kA kA agr_gen_f agr_cas_o agr_num_pl emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+pn sg 1 o kA kA agr_gen_f agr_cas_o agr_num_sg	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg
+pn sg 1 o kA kA agr_gen_f agr_cas_o agr_num_sg emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+pn sg 1 o kA kA agr_gen_f agr_cas_o agr_num_sg emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+pn sg 1 o kA kA agr_gen_m agr_cas_d agr_num_pl	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl
+pn sg 1 o kA kA agr_gen_m agr_cas_d agr_num_pl emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+pn sg 1 o kA kA agr_gen_m agr_cas_d agr_num_pl emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+pn sg 1 o kA kA agr_gen_m agr_cas_d agr_num_sg	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg
+pn sg 1 o kA kA agr_gen_m agr_cas_d agr_num_sg emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+pn sg 1 o kA kA agr_gen_m agr_cas_d agr_num_sg emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+pn sg 1 o kA kA agr_gen_m agr_cas_o agr_num_pl	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl
+pn sg 1 o kA kA agr_gen_m agr_cas_o agr_num_pl emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+pn sg 1 o kA kA agr_gen_m agr_cas_o agr_num_pl emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+pn sg 1 o kA kA agr_gen_m agr_cas_o agr_num_sg	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg
+pn sg 1 o kA kA agr_gen_m agr_cas_o agr_num_sg emph	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+pn sg 1 o kA kA agr_gen_m agr_cas_o agr_num_sg emph1	prn p1 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+pn sg 1 o ko ko	prn p1 sg obl bmm_ko bmm_ko
+pn sg 1 o ko ko emph	prn p1 sg obl bmm_ko bmm_ko bmm_emph
+pn sg 1 o ko ko emph1	prn p1 sg obl bmm_ko bmm_ko bmm_emph1
+pn sg 1 o meM meM	prn p1 sg obl bmm_meM bmm_meM
+pn sg 1 o meM meM emph	prn p1 sg obl bmm_meM bmm_meM bmm_emph
+pn sg 1 o meM meM emph1	prn p1 sg obl bmm_meM bmm_meM bmm_emph1
+pn sg 1 o para para	prn p1 sg obl bmm_para bmm_para
+pn sg 1 o para para emph	prn p1 sg obl bmm_para bmm_para bmm_emph
+pn sg 1 o para para emph1	prn p1 sg obl bmm_para bmm_para bmm_emph1
+pn sg 1 o se se	prn p1 sg obl bmm_se bmm_se
+pn sg 1 o se se emph	prn p1 sg obl bmm_se bmm_se bmm_emph
+pn sg 1 o se se emph1	prn p1 sg obl bmm_se bmm_se bmm_emph1
+pn sg 2 d	prn p2 sg nom
+pn sg 2 d emph	prn p2 sg nom bmm_emph
+pn sg 2 d emph1	prn p2 sg nom bmm_emph1
+pn sg 2 o	prn p2 sg obl
+pn sg 2 o emph	prn p2 sg obl bmm_emph
+pn sg 2 o emph1	prn p2 sg obl bmm_emph1
+pn sg 2 o kA kA agr_gen_f agr_cas_d agr_num_pl	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl
+pn sg 2 o kA kA agr_gen_f agr_cas_d agr_num_pl emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+pn sg 2 o kA kA agr_gen_f agr_cas_d agr_num_pl emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+pn sg 2 o kA kA agr_gen_f agr_cas_d agr_num_sg	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg
+pn sg 2 o kA kA agr_gen_f agr_cas_d agr_num_sg emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+pn sg 2 o kA kA agr_gen_f agr_cas_d agr_num_sg emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+pn sg 2 o kA kA agr_gen_f agr_cas_o agr_num_pl	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl
+pn sg 2 o kA kA agr_gen_f agr_cas_o agr_num_pl emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+pn sg 2 o kA kA agr_gen_f agr_cas_o agr_num_pl emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+pn sg 2 o kA kA agr_gen_f agr_cas_o agr_num_sg	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg
+pn sg 2 o kA kA agr_gen_f agr_cas_o agr_num_sg emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+pn sg 2 o kA kA agr_gen_f agr_cas_o agr_num_sg emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+pn sg 2 o kA kA agr_gen_m agr_cas_d agr_num_pl	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl
+pn sg 2 o kA kA agr_gen_m agr_cas_d agr_num_pl emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+pn sg 2 o kA kA agr_gen_m agr_cas_d agr_num_pl emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+pn sg 2 o kA kA agr_gen_m agr_cas_d agr_num_sg	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg
+pn sg 2 o kA kA agr_gen_m agr_cas_d agr_num_sg emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+pn sg 2 o kA kA agr_gen_m agr_cas_d agr_num_sg emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+pn sg 2 o kA kA agr_gen_m agr_cas_o agr_num_pl	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl
+pn sg 2 o kA kA agr_gen_m agr_cas_o agr_num_pl emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+pn sg 2 o kA kA agr_gen_m agr_cas_o agr_num_pl emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+pn sg 2 o kA kA agr_gen_m agr_cas_o agr_num_sg	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg
+pn sg 2 o kA kA agr_gen_m agr_cas_o agr_num_sg emph	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+pn sg 2 o kA kA agr_gen_m agr_cas_o agr_num_sg emph1	prn p2 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+pn sg 2 o ko ko	prn p2 sg obl bmm_ko bmm_ko
+pn sg 2 o ko ko emph	prn p2 sg obl bmm_ko bmm_ko bmm_emph
+pn sg 2 o ko ko emph1	prn p2 sg obl bmm_ko bmm_ko bmm_emph1
+pn sg 2 o meM meM	prn p2 sg obl bmm_meM bmm_meM
+pn sg 2 o meM meM emph	prn p2 sg obl bmm_meM bmm_meM bmm_emph
+pn sg 2 o meM meM emph1	prn p2 sg obl bmm_meM bmm_meM bmm_emph1
+pn sg 2 o para para	prn p2 sg obl bmm_para bmm_para
+pn sg 2 o para para emph	prn p2 sg obl bmm_para bmm_para bmm_emph
+pn sg 2 o para para emph1	prn p2 sg obl bmm_para bmm_para bmm_emph1
+pn sg 2 o se se	prn p2 sg obl bmm_se bmm_se
+pn sg 2 o se se emph	prn p2 sg obl bmm_se bmm_se bmm_emph
+pn sg 2 o se se emph1	prn p2 sg obl bmm_se bmm_se bmm_emph1
+pn sg 3 d	prn p3 sg nom
+pn sg 3 d emph	prn p3 sg nom bmm_emph
+pn sg 3 d emph1	prn p3 sg nom bmm_emph1
+pn sg 3 o	prn p3 sg obl
+pn sg 3 o emph	prn p3 sg obl bmm_emph
+pn sg 3 o emph1	prn p3 sg obl bmm_emph1
+pn sg 3 o kA kA agr_gen_f agr_cas_d agr_num_pl	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl
+pn sg 3 o kA kA agr_gen_f agr_cas_d agr_num_pl emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+pn sg 3 o kA kA agr_gen_f agr_cas_d agr_num_pl emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+pn sg 3 o kA kA agr_gen_f agr_cas_d agr_num_sg	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg
+pn sg 3 o kA kA agr_gen_f agr_cas_d agr_num_sg emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+pn sg 3 o kA kA agr_gen_f agr_cas_d agr_num_sg emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+pn sg 3 o kA kA agr_gen_f agr_cas_o agr_num_pl	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl
+pn sg 3 o kA kA agr_gen_f agr_cas_o agr_num_pl emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+pn sg 3 o kA kA agr_gen_f agr_cas_o agr_num_pl emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+pn sg 3 o kA kA agr_gen_f agr_cas_o agr_num_sg	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg
+pn sg 3 o kA kA agr_gen_f agr_cas_o agr_num_sg emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+pn sg 3 o kA kA agr_gen_f agr_cas_o agr_num_sg emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_f bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+pn sg 3 o kA kA agr_gen_m agr_cas_d agr_num_pl	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl
+pn sg 3 o kA kA agr_gen_m agr_cas_d agr_num_pl emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph
+pn sg 3 o kA kA agr_gen_m agr_cas_d agr_num_pl emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_pl bmm_emph1
+pn sg 3 o kA kA agr_gen_m agr_cas_d agr_num_sg	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg
+pn sg 3 o kA kA agr_gen_m agr_cas_d agr_num_sg emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph
+pn sg 3 o kA kA agr_gen_m agr_cas_d agr_num_sg emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_d bmm_agr_num_sg bmm_emph1
+pn sg 3 o kA kA agr_gen_m agr_cas_o agr_num_pl	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl
+pn sg 3 o kA kA agr_gen_m agr_cas_o agr_num_pl emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph
+pn sg 3 o kA kA agr_gen_m agr_cas_o agr_num_pl emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_pl bmm_emph1
+pn sg 3 o kA kA agr_gen_m agr_cas_o agr_num_sg	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg
+pn sg 3 o kA kA agr_gen_m agr_cas_o agr_num_sg emph	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph
+pn sg 3 o kA kA agr_gen_m agr_cas_o agr_num_sg emph1	prn p3 sg obl bmm_kA bmm_kA bmm_agr_gen_m bmm_agr_cas_o bmm_agr_num_sg bmm_emph1
+pn sg 3 o ko ko	prn p3 sg obl bmm_ko bmm_ko
+pn sg 3 o ko ko emph	prn p3 sg obl bmm_ko bmm_ko bmm_emph
+pn sg 3 o ko ko emph1	prn p3 sg obl bmm_ko bmm_ko bmm_emph1
+pn sg 3 o meM meM	prn p3 sg obl bmm_meM bmm_meM
+pn sg 3 o meM meM emph	prn p3 sg obl bmm_meM bmm_meM bmm_emph
+pn sg 3 o meM meM emph1	prn p3 sg obl bmm_meM bmm_meM bmm_emph1
+pn sg 3 o para para	prn p3 sg obl bmm_para bmm_para
+pn sg 3 o para para emph	prn p3 sg obl bmm_para bmm_para bmm_emph
+pn sg 3 o para para emph1	prn p3 sg obl bmm_para bmm_para bmm_emph1
+pn sg 3 o se se	prn p3 sg obl bmm_se bmm_se
+pn sg 3 o se se emph	prn p3 sg obl bmm_se bmm_se bmm_emph
+pn sg 3 o se se emph1	prn p3 sg obl bmm_se bmm_se bmm_emph1
+psp	post
+psp f pl d kA kA	post f pl nom bmm_kA bmm_kA
+psp f pl o kA kA	post f pl obl bmm_kA bmm_kA
+psp f sg d kA kA	post f sg nom bmm_kA bmm_kA
+psp f sg o kA kA	post f sg obl bmm_kA bmm_kA
+psp m pl d kA kA	post m pl nom bmm_kA bmm_kA
+psp m pl o kA kA	post m pl obl bmm_kA bmm_kA
+psp m sg d kA kA	post m sg nom bmm_kA bmm_kA
+psp m sg o kA kA	post m sg obl bmm_kA bmm_kA
+v	bmm_v
+v 2 e e hon	bmm_v p2 bmm_e bmm_e bmm_hon
+v 2 hE hE hon	bmm_v p2 bmm_hE bmm_hE bmm_hon
+v WA WA emph	bmm_v bmm_WA bmm_WA bmm_emph
+v WA WA emph1	bmm_v bmm_WA bmm_WA bmm_emph1
+v ala yA_asp	bmm_v bmm_ala bmm_yA_asp
+v ba nA	bmm_v bmm_ba bmm_nA
+v ba nA emph	bmm_v bmm_ba bmm_nA bmm_emph
+v ba nA emph1	bmm_v bmm_ba bmm_nA bmm_emph1
+v f pl 1 A hE	bmm_v p1 f pl bmm_A bmm_hE
+v f pl 1 WA WA	bmm_v p1 f pl bmm_WA bmm_WA
+v f pl 1 gA gA	bmm_v fut p1 f pl bmm_gA bmm_gA
+v f pl 1 ilA wA_hE	bmm_v p1 f pl bmm_ilA bmm_wA_hE
+v f pl 1 ila yA	bmm_v p1 f pl bmm_ila bmm_yA
+v f pl 1 ila1 yA1	bmm_v p1 f pl bmm_ila1 bmm_yA1
+v f pl 2 A hE	bmm_v p2 f pl bmm_A bmm_hE
+v f pl 2 WA WA	bmm_v p2 f pl bmm_WA bmm_WA
+v f pl 2 gA gA	bmm_v fut p2 f pl bmm_gA bmm_gA
+v f pl 2 gA gA hon	bmm_v fut p2 f pl bmm_gA bmm_gA bmm_hon
+v f pl 2 ilA wA_hE	bmm_v p2 f pl bmm_ilA bmm_wA_hE
+v f pl 2 ila yA	bmm_v p2 f pl bmm_ila bmm_yA
+v f pl 2 ila1 yA1	bmm_v p2 f pl bmm_ila1 bmm_yA1
+v f pl 3 A hE	bmm_v p3 f pl bmm_A bmm_hE
+v f pl 3 WA WA	bmm_v p3 f pl bmm_WA bmm_WA
+v f pl 3 gA gA	bmm_v fut p3 f pl bmm_gA bmm_gA
+v f pl 3 ilA wA_hE	bmm_v p3 f pl bmm_ilA bmm_wA_hE
+v f pl 3 ila yA	bmm_v p3 f pl bmm_ila bmm_yA
+v f pl 3 ila1 yA1	bmm_v p3 f pl bmm_ila1 bmm_yA1
+v f pl yeke nA	bmm_v inf f pl bmm_yeke bmm_nA
+v f sg 1 A hE	bmm_v p1 f sg bmm_A bmm_hE
+v f sg 1 WA WA	bmm_v p1 f sg bmm_WA bmm_WA
+v f sg 1 gA gA	bmm_v fut p1 f sg bmm_gA bmm_gA
+v f sg 1 ilA wA_hE	bmm_v p1 f sg bmm_ilA bmm_wA_hE
+v f sg 1 ila yA	bmm_v p1 f sg bmm_ila bmm_yA
+v f sg 1 ila1 yA1	bmm_v p1 f sg bmm_ila1 bmm_yA1
+v f sg 2 A hE	bmm_v p2 f sg bmm_A bmm_hE
+v f sg 2 WA WA	bmm_v p2 f sg bmm_WA bmm_WA
+v f sg 2 gA gA	bmm_v fut p2 f sg bmm_gA bmm_gA
+v f sg 2 gA gA hon	bmm_v fut p2 f sg bmm_gA bmm_gA bmm_hon
+v f sg 2 ilA wA_hE	bmm_v p2 f sg bmm_ilA bmm_wA_hE
+v f sg 2 ila yA	bmm_v p2 f sg bmm_ila bmm_yA
+v f sg 2 ila1 yA1	bmm_v p2 f sg bmm_ila1 bmm_yA1
+v f sg 3 A hE	bmm_v p3 f sg bmm_A bmm_hE
+v f sg 3 WA WA	bmm_v p3 f sg bmm_WA bmm_WA
+v f sg 3 gA gA	bmm_v fut p3 f sg bmm_gA bmm_gA
+v f sg 3 ilA wA_hE	bmm_v p3 f sg bmm_ilA bmm_wA_hE
+v f sg 3 ila yA	bmm_v p3 f sg bmm_ila bmm_yA
+v f sg 3 ila1 yA1	bmm_v p3 f sg bmm_ila1 bmm_yA1
+v f sg yeke nA	bmm_v inf f sg bmm_yeke bmm_nA
+v gA gA emph	bmm_v fut bmm_gA bmm_gA bmm_emph
+v gA gA emph1	bmm_v fut bmm_gA bmm_gA bmm_emph1
+v kara kara	bmm_v bmm_kara bmm_kara
+v kara kara emph	bmm_v bmm_kara bmm_kara bmm_emph
+v kara kara emph1	bmm_v bmm_kara bmm_kara bmm_emph1
+v m pl 1 A hE	bmm_v p1 m pl bmm_A bmm_hE
+v m pl 1 WA WA	bmm_v p1 m pl bmm_WA bmm_WA
+v m pl 1 gA gA	bmm_v fut p1 m pl bmm_gA bmm_gA
+v m pl 1 ilA wA_hE	bmm_v p1 m pl bmm_ilA bmm_wA_hE
+v m pl 1 ila yA	bmm_v p1 m pl bmm_ila bmm_yA
+v m pl 1 ila1 yA1	bmm_v p1 m pl bmm_ila1 bmm_yA1
+v m pl 2 A hE	bmm_v p2 m pl bmm_A bmm_hE
+v m pl 2 WA WA	bmm_v p2 m pl bmm_WA bmm_WA
+v m pl 2 gA gA	bmm_v fut p2 m pl bmm_gA bmm_gA
+v m pl 2 gA gA hon	bmm_v fut p2 m pl bmm_gA bmm_gA bmm_hon
+v m pl 2 ilA wA_hE	bmm_v p2 m pl bmm_ilA bmm_wA_hE
+v m pl 2 ila yA	bmm_v p2 m pl bmm_ila bmm_yA
+v m pl 2 ila1 yA1	bmm_v p2 m pl bmm_ila1 bmm_yA1
+v m pl 3 A hE	bmm_v p3 m pl bmm_A bmm_hE
+v m pl 3 WA WA	bmm_v p3 m pl bmm_WA bmm_WA
+v m pl 3 gA gA	bmm_v fut p3 m pl bmm_gA bmm_gA
+v m pl 3 ilA wA_hE	bmm_v p3 m pl bmm_ilA bmm_wA_hE
+v m pl 3 ila yA	bmm_v p3 m pl bmm_ila bmm_yA
+v m pl 3 ila1 yA1	bmm_v p3 m pl bmm_ila1 bmm_yA1
+v m pl yeke nA	bmm_v inf m pl bmm_yeke bmm_nA
+v m sg 1 A hE	bmm_v p1 m sg bmm_A bmm_hE
+v m sg 1 WA WA	bmm_v p1 m sg bmm_WA bmm_WA
+v m sg 1 gA gA	bmm_v fut p1 m sg bmm_gA bmm_gA
+v m sg 1 ilA wA_hE	bmm_v p1 m sg bmm_ilA bmm_wA_hE
+v m sg 1 ila yA	bmm_v p1 m sg bmm_ila bmm_yA
+v m sg 1 ila1 yA1	bmm_v p1 m sg bmm_ila1 bmm_yA1
+v m sg 2 A hE	bmm_v p2 m sg bmm_A bmm_hE
+v m sg 2 WA WA	bmm_v p2 m sg bmm_WA bmm_WA
+v m sg 2 gA gA	bmm_v fut p2 m sg bmm_gA bmm_gA
+v m sg 2 gA gA hon	bmm_v fut p2 m sg bmm_gA bmm_gA bmm_hon
+v m sg 2 ilA wA_hE	bmm_v p2 m sg bmm_ilA bmm_wA_hE
+v m sg 2 ila yA	bmm_v p2 m sg bmm_ila bmm_yA
+v m sg 2 ila1 yA1	bmm_v p2 m sg bmm_ila1 bmm_yA1
+v m sg 3 A hE	bmm_v p3 m sg bmm_A bmm_hE
+v m sg 3 WA WA	bmm_v p3 m sg bmm_WA bmm_WA
+v m sg 3 gA gA	bmm_v fut p3 m sg bmm_gA bmm_gA
+v m sg 3 ilA wA_hE	bmm_v p3 m sg bmm_ilA bmm_wA_hE
+v m sg 3 ila yA	bmm_v p3 m sg bmm_ila bmm_yA
+v m sg 3 ila1 yA1	bmm_v p3 m sg bmm_ila1 bmm_yA1
+v m sg yeke nA	bmm_v inf m sg bmm_yeke bmm_nA
+v m sg yeke nA emph	bmm_v inf m sg bmm_yeke bmm_nA bmm_emph
+v pl 1 e e	bmm_v p1 pl bmm_e bmm_e
+v pl 1 hE hE	bmm_v p1 pl bmm_hE bmm_hE
+v pl 1 hE hE neg	bmm_v p1 pl bmm_hE bmm_hE bmm_neg
+v pl 2 e e	bmm_v p2 pl bmm_e bmm_e
+v pl 2 e e hon	bmm_v p2 pl bmm_e bmm_e bmm_hon
+v pl 2 gA gA hon	bmm_v fut p2 pl bmm_gA bmm_gA bmm_hon
+v pl 2 hE hE	bmm_v p2 pl bmm_hE bmm_hE
+v pl 2 hE hE hon	bmm_v p2 pl bmm_hE bmm_hE bmm_hon
+v pl 2 hE hE neg	bmm_v p2 pl bmm_hE bmm_hE bmm_neg
+v pl 3 e e	bmm_v p3 pl bmm_e bmm_e
+v pl 3 hE hE	bmm_v p3 pl bmm_hE bmm_hE
+v pl 3 hE hE neg	bmm_v p3 pl bmm_hE bmm_hE bmm_neg
+v pl hE hE	bmm_v pl bmm_hE bmm_hE
+v sg 1 e e	bmm_v p1 sg bmm_e bmm_e
+v sg 1 hE hE	bmm_v p1 sg bmm_hE bmm_hE
+v sg 1 hE hE mood	bmm_v p1 sg bmm_hE bmm_hE bmm_mood
+v sg 1 hE hE mood1	bmm_v p1 sg bmm_hE bmm_hE bmm_mood1
+v sg 1 hE hE neg	bmm_v p1 sg bmm_hE bmm_hE bmm_neg
+v sg 2 e e	bmm_v p2 sg bmm_e bmm_e
+v sg 2 e e hon	bmm_v p2 sg bmm_e bmm_e bmm_hon
+v sg 2 gA gA hon	bmm_v fut p2 sg bmm_gA bmm_gA bmm_hon
+v sg 2 hE hE	bmm_v p2 sg bmm_hE bmm_hE
+v sg 2 hE hE hon	bmm_v p2 sg bmm_hE bmm_hE bmm_hon
+v sg 2 hE hE neg	bmm_v p2 sg bmm_hE bmm_hE bmm_neg
+v sg 3 e e	bmm_v p3 sg bmm_e bmm_e
+v sg 3 hE hE	bmm_v p3 sg bmm_hE bmm_hE
+v sg 3 hE hE emph	bmm_v p3 sg bmm_hE bmm_hE bmm_emph
+v sg 3 hE hE emph1	bmm_v p3 sg bmm_hE bmm_hE bmm_emph1
+v sg 3 hE hE neg	bmm_v p3 sg bmm_hE bmm_hE bmm_neg
+v wa rahA	bmm_v bmm_wa bmm_rahA
+v wa rahA emph	bmm_v bmm_wa bmm_rahA bmm_emph
+v wa rahA emph1	bmm_v bmm_wa bmm_rahA bmm_emph1
+v wa1 wA_huA	bmm_v bmm_wa1 bmm_wA_huA
+v wa1 wA_huA emph	bmm_v bmm_wa1 bmm_wA_huA bmm_emph
+v wa1 wA_huA emph1	bmm_v bmm_wa1 bmm_wA_huA bmm_emph1
+v wai we_hI emph	bmm_v bmm_wai bmm_we_hI bmm_emph
+v wai1 wA_huA rdp	bmm_v bmm_wai1 bmm_wA_huA bmm_rdp
+v yala yA_huA	bmm_v bmm_yala bmm_yA_huA
+v yala1 yA1_huA	bmm_v bmm_yala1 bmm_yA1_huA
+v yale yA	bmm_v bmm_yale bmm_yA
+v yale yA emph	bmm_v bmm_yale bmm_yA bmm_emph
+v yale yA emph1	bmm_v bmm_yale bmm_yA bmm_emph1
+v yale1 yA1	bmm_v bmm_yale1 bmm_yA1
+v yeke nA emph1	bmm_v inf bmm_yeke bmm_nA bmm_emph1
