@@ -89,6 +89,26 @@ def audit(directory, lang, strict, exhaustive):
         errors[kind] += 1
         examples.setdefault(kind, str(example)[:400])
 
+    # Read the data independently of Java. Corrections cannot supply forms.
+    headers, records, refs, alternates = {}, {}, {}, {}
+    identities = set()
+    for line in (INPUT / 'repairs' / (lang + '.tsv')).read_text().splitlines():
+        if not line or line.startswith('#'):
+            continue
+        kind, category, old, new = line.split('\t')
+        if kind == 'csv':
+            records[old] = new
+        elif kind == 'header':
+            headers[category, old] = new
+        elif kind == 'alternate':
+            alternates[category, old] = new
+        elif kind in ('ref', 'identity'):
+            refs[category, old] = new
+            if kind == 'identity':
+                identities.add((category, new))
+        else:
+            raise ValueError(kind)
+    raw_keys = set()
     templates = defaultdict(Counter)
     dialect = Counter()
     incomplete = []
@@ -100,7 +120,8 @@ def audit(directory, lang, strict, exhaustive):
             fail('header', path)
         counts['files'] += 1
         for i in range(1, len(lines), len(tags) + 1):
-            model = lines[i]
+            raw_keys.add((c, lines[i]))
+            model = headers.get((c, lines[i]), lines[i])
             forms = lines[i+1:i+1+len(tags)]
             if len(forms) < len(tags):
                 incomplete.append([c, model, len(forms), len(tags)])
@@ -115,6 +136,20 @@ def audit(directory, lang, strict, exhaustive):
                     templates[c, model][v, features] += 1
                     if '/' in row:
                         dialect[c, model, v, features] += 1
+
+    for key, new in headers.items():
+        if key not in raw_keys or (key[0], new) in raw_keys:
+            fail('stale_header', key)
+    for key, new in refs.items():
+        if key in raw_keys or (key[0], new) not in templates:
+            fail('stale_reference', key)
+    for c, m in identities:
+        if (sum(k[0] == c for k in templates) != 1 or
+                [v for v, tags in templates[c, m].elements()] != [m]):
+            fail('non_identity', (c, m))
+    for key, alt in alternates.items():
+        if not any(v.startswith(alt) for v, tags in templates[key]):
+            fail('missing_alternate', key)
 
     tree = ET.parse(directory / (lang + '.dix'))
     symbols = {s.get('n') for s in tree.findall('./sdefs/sdef')}
@@ -133,7 +168,18 @@ def audit(directory, lang, strict, exhaustive):
         rules[name] = pairs
 
     remaining = Counter()
-    for row in csv.reader(lex.open(encoding='utf-8-sig', newline='')):
+    corrected_records = {tuple(row) for row in csv.reader(records.values())}
+    repaired = Counter()
+    affected = set()
+    categories = {c for c, m in raw_keys}
+    gaps = Counter()
+    sample = {}
+    def corrected_rows():
+        with lex.open(encoding='utf-8-sig') as source:
+            for line in source:
+                text = line.rstrip('\r\n')
+                yield records.get(text, text)
+    for number, row in enumerate(csv.reader(corrected_rows()), 1):
         if len(row) < 4:
             fail('malformed_csv', row)
             continue
@@ -143,9 +189,17 @@ def audit(directory, lang, strict, exhaustive):
             continue
         c = {'Pst_Perf_Prtcpl_yal': 'Pst_Perf_Prtcpl_yala', 'Noun_f_e_rednt': 'Noun_f_rednt_e'}.get(c, c)
         counts['source'] += 1
+        before = (c, model)
+        model = refs.get(before, model)
         if (c, model) not in templates:
+            reason = 'missing_category' if c not in categories else 'missing_model'
+            gaps[reason] += 1
+            sample.setdefault(c + '/' + model, [number, lemma])
             missing[c + '/' + model] += 1
         else:
+            if before not in raw_keys or (c, model) != before or tuple(row) in corrected_records:
+                repaired['/'.join(before)] += 1
+                affected.add((lemma, c, model))
             remaining[lemma, c, model] += 1
     for c, m in templates:
         if not remaining[m, c, m]:
@@ -173,13 +227,17 @@ def audit(directory, lang, strict, exhaustive):
             for (v, t), num in templates[c, model].items():
                 shared = len(os.path.commonprefix([model, v]))
                 cut = len(model) - shared
-                want[ending[:max(0, len(ending)-cut)] + v[shared:], t] += num
+                alt = alternates.get((c, model))
+                if alt and lemma != model and v.startswith(alt):
+                    want[ending + v[len(alt):], t] += num
+                else:
+                    want[ending[:max(0, len(ending)-cut)] + v[shared:], t] += num
             if got != want or sum(got.values()) != len(rules[name]):
                 fail('binding', (name, ending, list((want-got).items())[:1]))
-        if lemma != model:
+        if lemma != model and (lemma, c, model) not in affected:
             continue
         got = Counter((stem + left, t) for left, _, t in rules[name])
-        if got != templates[c, model]:
+        if lemma == model and got != templates[c, model]:
             fail('template', (name, list((templates[c, model]-got).items())[:1]))
         for form, t in got:
             lexical = lemma + ''.join('<' + tag + '>' for tag in t)
@@ -188,7 +246,7 @@ def audit(directory, lang, strict, exhaustive):
     for key, n in remaining.items():
         if n:
             fail('lexicon', (key, n))
-    counts.update(templates=len(templates), dialect_forms=sum(dialect.values()),
+    counts.update(repaired=sum(repaired.values()), templates=len(templates), dialect_forms=sum(dialect.values()),
                   unresolved=sum(missing.values()), incomplete=len(incomplete))
     # Include all other lexical paths to the queried inputs, including
     # homographs and non-model lemmas. Compare entire sets in both directions.
@@ -219,7 +277,8 @@ def audit(directory, lang, strict, exhaustive):
                 difference = expected[key].symmetric_difference(actual)
                 if difference:
                     fail(direction, (key, sorted(difference)))
-    report = dict(counts=counts, errors=errors, examples=examples, unresolved=missing, incomplete=incomplete)
+    report = dict(counts=counts, errors=errors, examples=examples, unresolved=missing, incomplete=incomplete,
+                  repaired=repaired, unresolved_by_reason=gaps, first_source_examples=sample)
     (directory / f'{lang}.json').write_text(json.dumps(report, ensure_ascii=False, indent=2, sort_keys=True))
     print(lang, dict(counts), dict(errors), examples, flush=True)
     if missing or incomplete:

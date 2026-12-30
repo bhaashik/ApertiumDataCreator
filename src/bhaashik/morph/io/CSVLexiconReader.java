@@ -15,6 +15,16 @@ import java.util.List;
  */
 public class CSVLexiconReader implements LexiconReader {
 
+    private final BmmRepairs repairs;
+
+    public CSVLexiconReader() {
+        this(new BmmRepairs());
+    }
+
+    public CSVLexiconReader(BmmRepairs repairs) {
+        this.repairs = repairs;
+    }
+
     @Override
     public List<LexiconEntry> readLexicon(File file) throws IOException {
         List<LexiconEntry> entries = new ArrayList<>();
@@ -22,7 +32,7 @@ public class CSVLexiconReader implements LexiconReader {
         try (BufferedReader reader = new BufferedReader(new FileReader(file))) {
             String line;
             while ((line = reader.readLine()) != null) {
-                String[] fields = firstFourFields(line);
+                String[] fields = firstFourFields(repairs.csv(line));
                 if (fields == null || fields[0].isEmpty()) continue;
 
                 // Historical category spellings in the BMM dictionaries.
@@ -31,7 +41,7 @@ public class CSVLexiconReader implements LexiconReader {
                     case "Noun_f_e_rednt" -> "Noun_f_rednt_e";
                     default -> fields[3];
                 };
-                LexiconEntry entry = new LexiconEntry(fields[0], fields[2], category);
+                LexiconEntry entry = new LexiconEntry(fields[0], repairs.reference(category, fields[2]), category);
                 entries.add(entry);
             }
         }

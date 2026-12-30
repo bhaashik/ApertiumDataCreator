@@ -1,0 +1,15 @@
+# Operation | category | original | replacement (tab separated)
+# Line 214457 lacks the closing quote. The next two rows confirm gaNa and kroXa.
+csv	-	"gaNa,"1","kroXa","Noun_m_e1","Meaning","Author"	"gaNa","1","kroXa","Noun_m_e1","Meaning","Author"
+# Adj_case_e names this model ekAnabe. Both e1 slots contain ekAnabeo/ekAnabeoz.
+header	Adj_case_e1	ikAnabe	ekAnabe
+# Seventh block in Noun_m and Noun_m_e is kavi. Only the e1 table capitalizes it.
+ref	Noun_m_e1	kavi	Kavi
+# Both capitalizations occur as variants inside each corresponding block.
+header	Adj_All_e	aSawru	asawru
+header	Adj_All_e1	aSawru	asawru
+alternate	Adj_All_e	asawru	aSawru
+alternate	Adj_All_e1	asawru	aSawru
+identity	Adj_All	aneka	amIra
+identity	Adj_All	gora	amIra
+identity	Adj_All	kariyA	amIra

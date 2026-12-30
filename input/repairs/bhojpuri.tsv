@@ -1,0 +1,16 @@
+# Operation | category | original | replacement (tab separated)
+# The noun model is the headword in Noun_f.p. Only its unmarked category is blank.
+csv	-	"Bora","1","Bora","","Meaning","Author"	"Bora","1","Bora","Noun_f","Meaning","Author"
+# Same slot as Noun_f and Noun_f_e. All three initial rows actually start with rAwi.
+header	Noun_f_e1	rawi	rAwi
+alternate	Noun_f_e1	rAwi	rawi
+# Noun_f_rednt gives the full model. Both corresponding blocks contain PotoMi- variants.
+header	Noun_f_rednt_e	PotoM	PotoMiyAM
+header	Noun_f_rednt_e1	PotoM	PotoMiyAM
+# Same model as Advrb_e, which explicitly lists beAbarue.
+ref	Advrb_e1	beAbarU	beAbaru
+# Single invariant paradigms, verified against .p by the audit.
+identity	Adj_All	aneka	amIra
+identity	Adj_All	gora	amIra
+identity	Adj_m_s	kariyakkA	bAlaka
+identity	Adj_m_s	nIlA	bAlaka

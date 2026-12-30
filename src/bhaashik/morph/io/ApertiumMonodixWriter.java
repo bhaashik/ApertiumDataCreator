@@ -54,7 +54,14 @@ public class ApertiumMonodixWriter implements DictionaryWriter {
         SCRIPT_RANGES.put("Malayalam", new int[]{0x0D00, 0x0D7F});
     }
 
+    private final BmmRepairs repairs;
+
     public ApertiumMonodixWriter() {
+        this(new BmmRepairs());
+    }
+
+    public ApertiumMonodixWriter(BmmRepairs repairs) {
+        this.repairs = repairs;
         // Default to LCP strategy (most common for Indic languages)
         this.stemExtractor = new LongestCommonPrefixStrategy();
         this.tamMapper = null;
@@ -103,8 +110,8 @@ public class ApertiumMonodixWriter implements DictionaryWriter {
 
     private record Key(String category, String model) {}
     private record Rule(int remove, String replacement, String tags) {}
-    private record Pattern(Key key, int width, List<Rule> rules) {}
-    private record Binding(Pattern pattern, String ending) {}
+    private record Pattern(Key key, int width, List<Rule> rules, String alternate) {}
+    private record Binding(Pattern pattern, String ending, boolean transfer) {}
 
     // Keep the edit for each dialect separately. One irregular variant can
     // shorten the shared prefix without changing the other variants' edits.
@@ -128,14 +135,15 @@ public class ApertiumMonodixWriter implements DictionaryWriter {
                 }
             }
         }
-        return new Pattern(key, width, rules);
+        return new Pattern(key, width, rules, repairs.alternate(key.category(), key.model()));
     }
 
     private Binding bind(Pattern pattern, String lemma) {
         // A model can apply to a lemma with a different ending. Share a
         // definition only when its lexical suffix reconstructs that lemma.
         int start = Math.max(0, lemma.length() - pattern.width());
-        return new Binding(pattern, lemma.substring(start));
+        boolean transfer = pattern.alternate() != null && !lemma.equals(pattern.key().model());
+        return new Binding(pattern, lemma.substring(start), transfer);
     }
 
     private void writePatterns(FileWriter writer, List<ParadigmCategory> categories,
@@ -182,6 +190,14 @@ public class ApertiumMonodixWriter implements DictionaryWriter {
             writer.write("    <pardef n=\"" + escapeXml(def.getValue()) + "\">\n");
             for (Rule rule : b.pattern().rules()) {
                 String left = ending.substring(0, Math.max(0, ending.length() - rule.remove())) + rule.replacement();
+                // Keep literal dialect spellings on the model. Transfer only
+                // the suffix after a documented alternate base to other lemmas.
+                if (b.transfer()) {
+                    String base = b.pattern().key().model();
+                    String variant = base.substring(0, base.length() - rule.remove()) + rule.replacement();
+                    String alt = b.pattern().alternate();
+                    if (variant.startsWith(alt)) left = ending + variant.substring(alt.length());
+                }
                 writer.write("      <e><p><l>" + escapeXml(left) + "</l><r>" + escapeXml(ending)
                         + rule.tags() + "</r></p></e>\n");
             }

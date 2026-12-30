@@ -69,7 +69,8 @@ public class ApertiumCreatorMain {
 
             // Step 2: Read paradigms
             System.out.println("Step 2: Reading paradigm files...");
-            ParadigmReader paradigmReader = new DotPFormatParadigmReader();
+            BmmRepairs repairs = BmmRepairs.forDirectory(paradigmDir);
+            ParadigmReader paradigmReader = new DotPFormatParadigmReader(repairs);
             List<ParadigmCategory> categories = paradigmReader.readAllParadigms(
                 paradigmDir,
                 paradigmCatName -> fsMap.getWordFormCount(paradigmCatName)
@@ -78,7 +79,7 @@ public class ApertiumCreatorMain {
 
             // Step 3: Read lexicon
             System.out.println("Step 3: Reading lexicon...");
-            LexiconReader lexiconReader = new CSVLexiconReader();
+            LexiconReader lexiconReader = new CSVLexiconReader(repairs);
             List<LexiconEntry> lexicon = lexiconReader.readLexicon(lexiconFile);
             System.out.println();
 
@@ -97,7 +98,7 @@ public class ApertiumCreatorMain {
 
             // Step 5: Write Apertium monodix file
             System.out.println("Step 5: Generating Apertium monodix file...");
-            ApertiumMonodixWriter writer = new ApertiumMonodixWriter();
+            ApertiumMonodixWriter writer = new ApertiumMonodixWriter(repairs);
 
             // Configure writer
             writer.setStemExtractionStrategy(new LongestCommonPrefixStrategy());

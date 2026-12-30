@@ -1,0 +1,10 @@
+# Operation | category | original | replacement (tab separated)
+# appana is the second model in the lexicon and its actual form in RaRTI_u.
+header	RaRTI_u	Apana	appana
+header	RaRTI_u_e	Apana	appana
+# Fourth Noun_m block is Karaca. Both emphatic tables call that block Karca.
+ref	Noun_m_e	Karaca	Karca
+ref	Noun_m_e1	Karaca	Karca
+# Same model as Advrb_e, which explicitly lists beAbarue.
+ref	Advrb_e1	beAbarU	beAbaru
+identity	Adj_f_s	bAlaka	bAlikA

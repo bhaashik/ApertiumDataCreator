@@ -22,6 +22,16 @@ import java.util.List;
  */
 public class DotPFormatParadigmReader implements ParadigmReader {
 
+    private final BmmRepairs repairs;
+
+    public DotPFormatParadigmReader() {
+        this(new BmmRepairs());
+    }
+
+    public DotPFormatParadigmReader(BmmRepairs repairs) {
+        this.repairs = repairs;
+    }
+
     @Override
     public ParadigmCategory readParadigmCategory(File file, int numForms) throws IOException {
         try (BufferedReader reader = new BufferedReader(new FileReader(file))) {
@@ -42,7 +52,7 @@ public class DotPFormatParadigmReader implements ParadigmReader {
             while (i < allLines.size()) {
                 if (i >= allLines.size()) break;
 
-                String lemmaStr = allLines.get(i++);
+                String lemmaStr = repairs.header(categoryName, allLines.get(i++));
                 SpecificParadigm paradigm = new SpecificParadigm(new Lemma(lemmaStr));
 
                 // Read N word forms for this paradigm

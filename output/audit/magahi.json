@@ -1,0 +1,202 @@
+{
+  "counts": {
+    "blank": 3,
+    "dialect_forms": 10219,
+    "files": 120,
+    "incomplete": 0,
+    "lr_ambiguous": 843132,
+    "lr_inputs": 1759120,
+    "model_only": 17,
+    "repaired": 75,
+    "rl_ambiguous": 1006593,
+    "rl_inputs": 1244202,
+    "source": 488780,
+    "templates": 682,
+    "unresolved": 8701,
+    "xml": 480096
+  },
+  "errors": {},
+  "examples": {},
+  "first_source_examples": {
+    "Adj_case_e1/saba": [
+      400170,
+      "saba"
+    ],
+    "Adj_f_e1_vAlI/bAlikA": [
+      415786,
+      "sawaladZalakI"
+    ],
+    "Adj_f_e_vAlI/bAlikA": [
+      415787,
+      "sawaladZalakI"
+    ],
+    "Adj_f_vAlI/bAlikA": [
+      415788,
+      "sawaladZalakI"
+    ],
+    "Adv_Time_e1_wai/CU": [
+      131639,
+      "cU"
+    ],
+    "Adv_Time_e1_wai/KA": [
+      2417,
+      "A"
+    ],
+    "Adv_Time_e1_wai/ho": [
+      198654,
+      "ho"
+    ],
+    "Adv_Time_e1_wai/kara": [
+      230647,
+      "kara"
+    ],
+    "Adv_Time_e1_wai/le": [
+      264649,
+      "le"
+    ],
+    "Adv_Time_e1_wai/pI": [
+      210274,
+      "JapadI"
+    ],
+    "Adv_Time_e1_wai/se": [
+      56880,
+      "avare"
+    ],
+    "Adv_Time_e1_wai/so": [
+      13016,
+      "ajo"
+    ],
+    "Adv_Time_e1_wai/uTa": [
+      3175,
+      "aBera"
+    ],
+    "Adv_Time_e1_wai/xe": [
+      481466,
+      "xe"
+    ],
+    "Advrb_e/vihAna": [
+      79579,
+      "bamuskila_wamAma"
+    ],
+    "Advrb_e1/vihAna": [
+      79578,
+      "bamuskila_wamAma"
+    ],
+    "Future/xe": [
+      481471,
+      "xe"
+    ],
+    "Future_e/xe": [
+      481470,
+      "xe"
+    ],
+    "Infinitive_yeke/xe": [
+      481477,
+      "xe"
+    ],
+    "Noun_f_rednt/bahubA": [
+      8311,
+      "aganaBuvA"
+    ],
+    "Noun_f_rednt/rAwa": [
+      33061,
+      "anIwa"
+    ],
+    "Noun_f_rednt_e/bahubA": [
+      8310,
+      "aganaBuvA"
+    ],
+    "Noun_f_rednt_e/rAwa": [
+      33060,
+      "anIwa"
+    ],
+    "Noun_f_rednt_e1/bahubA": [
+      8309,
+      "aganaBuvA"
+    ],
+    "Noun_f_rednt_e1/rAwa": [
+      33059,
+      "anIwa"
+    ],
+    "Noun_m/laikavA": [
+      293922,
+      "masunvA"
+    ],
+    "Noun_m_e/laikavA": [
+      293921,
+      "masunvA"
+    ],
+    "Noun_m_e1/laikavA": [
+      293920,
+      "masunvA"
+    ],
+    "hE_neg/ha": [
+      186769,
+      "ha"
+    ],
+    "kara/xe": [
+      481480,
+      "xe"
+    ],
+    "kara_e/xe": [
+      481479,
+      "xe"
+    ],
+    "kara_e1/xe": [
+      481478,
+      "xe"
+    ],
+    "subj/xe": [
+      481495,
+      "xe"
+    ]
+  },
+  "incomplete": [],
+  "repaired": {
+    "Adj_f_s/bAlaka": 1,
+    "Advrb_e1/beAbarU": 20,
+    "Noun_m_e/Karaca": 26,
+    "Noun_m_e1/Karaca": 26,
+    "RaRTI_u/appana": 1,
+    "RaRTI_u_e/appana": 1
+  },
+  "unresolved": {
+    "Adj_case_e1/saba": 1,
+    "Adj_f_e1_vAlI/bAlikA": 1,
+    "Adj_f_e_vAlI/bAlikA": 1,
+    "Adj_f_vAlI/bAlikA": 1,
+    "Adv_Time_e1_wai/CU": 3,
+    "Adv_Time_e1_wai/KA": 5734,
+    "Adv_Time_e1_wai/ho": 1,
+    "Adv_Time_e1_wai/kara": 1,
+    "Adv_Time_e1_wai/le": 1,
+    "Adv_Time_e1_wai/pI": 4,
+    "Adv_Time_e1_wai/se": 9,
+    "Adv_Time_e1_wai/so": 32,
+    "Adv_Time_e1_wai/uTa": 2847,
+    "Adv_Time_e1_wai/xe": 1,
+    "Advrb_e/vihAna": 1,
+    "Advrb_e1/vihAna": 1,
+    "Future/xe": 1,
+    "Future_e/xe": 1,
+    "Infinitive_yeke/xe": 1,
+    "Noun_f_rednt/bahubA": 16,
+    "Noun_f_rednt/rAwa": 1,
+    "Noun_f_rednt_e/bahubA": 16,
+    "Noun_f_rednt_e/rAwa": 1,
+    "Noun_f_rednt_e1/bahubA": 16,
+    "Noun_f_rednt_e1/rAwa": 1,
+    "Noun_m/laikavA": 1,
+    "Noun_m_e/laikavA": 1,
+    "Noun_m_e1/laikavA": 1,
+    "hE_neg/ha": 1,
+    "kara/xe": 1,
+    "kara_e/xe": 1,
+    "kara_e1/xe": 1,
+    "subj/xe": 1
+  },
+  "unresolved_by_reason": {
+    "missing_category": 8634,
+    "missing_model": 67
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "counts": {
+    "blank": 8,
+    "dialect_forms": 12692,
+    "files": 121,
+    "incomplete": 0,
+    "lr_ambiguous": 1155071,
+    "lr_inputs": 2184723,
+    "model_only": 11,
+    "repaired": 324,
+    "rl_ambiguous": 1167249,
+    "rl_inputs": 1543616,
+    "source": 571550,
+    "templates": 682,
+    "unresolved": 7142,
+    "xml": 564419
+  },
+  "errors": {},
+  "examples": {},
+  "first_source_examples": {
+    "Adj_case_e1/saba": [
+      407873,
+      "saba"
+    ],
+    "Adv_Time_e1_wai/CU": [
+      198174,
+      "cU"
+    ],
+    "Adv_Time_e1_wai/KA": [
+      1403,
+      "A"
+    ],
+    "Adv_Time_e1_wai/ho": [
+      242945,
+      "ho"
+    ],
+    "Adv_Time_e1_wai/kara": [
+      295242,
+      "kara"
+    ],
+    "Adv_Time_e1_wai/le": [
+      328097,
+      "le"
+    ],
+    "Adv_Time_e1_wai/pI": [
+      386111,
+      "pI"
+    ],
+    "Adv_Time_e1_wai/se": [
+      104028,
+      "avare"
+    ],
+    "Adv_Time_e1_wai/so": [
+      23136,
+      "ajo"
+    ],
+    "Adv_Time_e1_wai/uTa": [
+      3466,
+      "aBera"
+    ],
+    "Adv_Time_e1_wai/xe": [
+      568059,
+      "xe"
+    ],
+    "Advrb_e/vihAna": [
+      5886,
+      "aBimAna"
+    ],
+    "Advrb_e1/vihAna": [
+      5885,
+      "aBimAna"
+    ],
+    "Future/xe": [
+      568064,
+      "xe"
+    ],
+    "Future_e/xe": [
+      568063,
+      "xe"
+    ],
+    "Future_e1/xe": [
+      568062,
+      "xe"
+    ],
+    "Infinitive_yeke/xe": [
+      568070,
+      "xe"
+    ],
+    "Infinitive_yeke_e/le": [
+      328107,
+      "le"
+    ],
+    "Infinitive_yeke_e/xe": [
+      568069,
+      "xe"
+    ],
+    "Infinitive_yeke_e1/le": [
+      328106,
+      "le"
+    ],
+    "Infinitive_yeke_e1/xe": [
+      568068,
+      "xe"
+    ],
+    "Noun_f/Gara": [
+      407864,
+      "saba"
+    ],
+    "Noun_m/x1": [
+      247791,
+      "istIriyo"
+    ],
+    "Noun_m_e/x1": [
+      247790,
+      "istIriyo"
+    ],
+    "Noun_m_e1/x1": [
+      247789,
+      "istIriyo"
+    ],
+    "Noun_m_rednt/ladZikA": [
+      226082,
+      "GodZavA"
+    ],
+    "Noun_m_rednt/lakaTo": [
+      30511,
+      "alaPasauvA"
+    ],
+    "Noun_m_rednt/x1": [
+      247797,
+      "istiriyovA"
+    ],
+    "Noun_m_rednt_e/ladZikA": [
+      226081,
+      "GodZavA"
+    ],
+    "Noun_m_rednt_e/lakaTo": [
+      30510,
+      "alaPasauvA"
+    ],
+    "Noun_m_rednt_e/x1": [
+      247796,
+      "istiriyovA"
+    ],
+    "Noun_m_rednt_e1/ladZikA": [
+      226080,
+      "GodZavA"
+    ],
+    "Noun_m_rednt_e1/lakaTo": [
+      30509,
+      "alaPasauvA"
+    ],
+    "Noun_m_rednt_e1/x1": [
+      247795,
+      "istiriyovA"
+    ],
+    "kara/xe": [
+      568073,
+      "xe"
+    ],
+    "kara_e/xe": [
+      568072,
+      "xe"
+    ],
+    "kara_e1/xe": [
+      568071,
+      "xe"
+    ],
+    "subj/xe": [
+      568088,
+      "xe"
+    ]
+  },
+  "incomplete": [],
+  "repaired": {
+    "Adj_All/aneka": 1,
+    "Adj_All/gora": 1,
+    "Adj_m_s/kariyakkA": 1,
+    "Adj_m_s/nIlA": 1,
+    "Advrb_e1/beAbarU": 8,
+    "Noun_f/Bora": 1,
+    "Noun_f_e1/rAwi": 309,
+    "Noun_f_rednt_e/PotoMiyAM": 1,
+    "Noun_f_rednt_e1/PotoMiyAM": 1
+  },
+  "unresolved": {
+    "Adj_case_e1/saba": 1,
+    "Adv_Time_e1_wai/CU": 3,
+    "Adv_Time_e1_wai/KA": 4158,
+    "Adv_Time_e1_wai/ho": 1,
+    "Adv_Time_e1_wai/kara": 1,
+    "Adv_Time_e1_wai/le": 1,
+    "Adv_Time_e1_wai/pI": 2,
+    "Adv_Time_e1_wai/se": 8,
+    "Adv_Time_e1_wai/so": 34,
+    "Adv_Time_e1_wai/uTa": 2812,
+    "Adv_Time_e1_wai/xe": 1,
+    "Advrb_e/vihAna": 1,
+    "Advrb_e1/vihAna": 1,
+    "Future/xe": 1,
+    "Future_e/xe": 1,
+    "Future_e1/xe": 1,
+    "Infinitive_yeke/xe": 1,
+    "Infinitive_yeke_e/le": 1,
+    "Infinitive_yeke_e/xe": 1,
+    "Infinitive_yeke_e1/le": 1,
+    "Infinitive_yeke_e1/xe": 1,
+    "Noun_f/Gara": 1,
+    "Noun_m/x1": 5,
+    "Noun_m_e/x1": 5,
+    "Noun_m_e1/x1": 5,
+    "Noun_m_rednt/ladZikA": 2,
+    "Noun_m_rednt/lakaTo": 22,
+    "Noun_m_rednt/x1": 6,
+    "Noun_m_rednt_e/ladZikA": 2,
+    "Noun_m_rednt_e/lakaTo": 22,
+    "Noun_m_rednt_e/x1": 6,
+    "Noun_m_rednt_e1/ladZikA": 2,
+    "Noun_m_rednt_e1/lakaTo": 22,
+    "Noun_m_rednt_e1/x1": 6,
+    "kara/xe": 1,
+    "kara_e/xe": 1,
+    "kara_e1/xe": 1,
+    "subj/xe": 1
+  },
+  "unresolved_by_reason": {
+    "missing_category": 7021,
+    "missing_model": 121
+  }
+}

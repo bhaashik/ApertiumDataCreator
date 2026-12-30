@@ -1,0 +1,630 @@
+{
+  "counts": {
+    "dialect_forms": 14867,
+    "files": 120,
+    "incomplete": 1,
+    "lr_ambiguous": 4495031,
+    "lr_inputs": 5320699,
+    "model_only": 15,
+    "repaired": 740,
+    "rl_ambiguous": 1446273,
+    "rl_inputs": 1687511,
+    "source": 625668,
+    "templates": 646,
+    "unresolved": 28964,
+    "xml": 596719
+  },
+  "errors": {},
+  "examples": {},
+  "first_source_examples": {
+    "Adj_m_e1_vAlA/kariyA": [
+      316170,
+      "kariyA"
+    ],
+    "Adj_m_e_vAlA/kariyA": [
+      316171,
+      "kariyA"
+    ],
+    "Adv_Time_e1_wai/CU": [
+      194470,
+      "cU"
+    ],
+    "Adv_Time_e1_wai/KA": [
+      623,
+      "A"
+    ],
+    "Adv_Time_e1_wai/ho": [
+      234213,
+      "ho"
+    ],
+    "Adv_Time_e1_wai/kara": [
+      311293,
+      "kara"
+    ],
+    "Adv_Time_e1_wai/le": [
+      342308,
+      "le"
+    ],
+    "Adv_Time_e1_wai/pI": [
+      271376,
+      "jI"
+    ],
+    "Adv_Time_e1_wai/se": [
+      69569,
+      "avare"
+    ],
+    "Adv_Time_e1_wai/so": [
+      26586,
+      "ajo"
+    ],
+    "Adv_Time_e1_wai/uTa": [
+      1777,
+      "abalamba"
+    ],
+    "Adv_Time_e1_wai/xe": [
+      622136,
+      "xe"
+    ],
+    "Future/xe": [
+      622141,
+      "xe"
+    ],
+    "Future_e/xe": [
+      622140,
+      "xe"
+    ],
+    "Future_e1/xe": [
+      622139,
+      "xe"
+    ],
+    "Gerund_ba/xe": [
+      622144,
+      "xe"
+    ],
+    "Gerund_ba_e/le": [
+      342315,
+      "le"
+    ],
+    "Gerund_ba_e/xe": [
+      622143,
+      "xe"
+    ],
+    "Gerund_ba_e1/le": [
+      342314,
+      "le"
+    ],
+    "Gerund_ba_e1/xe": [
+      622142,
+      "xe"
+    ],
+    "Infinitive_yeke/xe": [
+      622147,
+      "xe"
+    ],
+    "Infinitive_yeke_e/le": [
+      342318,
+      "le"
+    ],
+    "Infinitive_yeke_e/xe": [
+      622146,
+      "xe"
+    ],
+    "Infinitive_yeke_e1/le": [
+      342317,
+      "le"
+    ],
+    "Infinitive_yeke_e1/xe": [
+      622145,
+      "xe"
+    ],
+    "Noun_f/BasavA": [
+      127917,
+      "BaraBacCiwA"
+    ],
+    "Noun_f/brUne": [
+      146698,
+      "belexe"
+    ],
+    "Noun_f/rAwi": [
+      71606,
+      "avaXi"
+    ],
+    "Noun_f_e/BasavA": [
+      127916,
+      "BaraBacCiwA"
+    ],
+    "Noun_f_e/brUne": [
+      146697,
+      "belexe"
+    ],
+    "Noun_f_e/rAwi": [
+      71604,
+      "avaXi"
+    ],
+    "Noun_f_e1/BAsA": [
+      25540,
+      "ajawarA"
+    ],
+    "Noun_f_e1/BOM": [
+      165168,
+      "BOM"
+    ],
+    "Noun_f_e1/BarasAIM": [
+      130568,
+      "BarasAIM"
+    ],
+    "Noun_f_e1/BasavA": [
+      127915,
+      "BaraBacCiwA"
+    ],
+    "Noun_f_e1/Orawa": [
+      4432,
+      "aBAva"
+    ],
+    "Noun_f_e1/Poto": [
+      99837,
+      "BABo"
+    ],
+    "Noun_f_e1/PotoM": [
+      478295,
+      "PotoM"
+    ],
+    "Noun_f_e1/bahU": [
+      107596,
+      "bahU"
+    ],
+    "Noun_f_e1/brUne": [
+      146696,
+      "belexe"
+    ],
+    "Noun_f_e1/brune": [
+      168303,
+      "brune"
+    ],
+    "Noun_f_e1/gudZiyA": [
+      78414,
+      "AwmabaMcanA"
+    ],
+    "Noun_f_e1/lO": [
+      343648,
+      "lO"
+    ],
+    "Noun_f_e1/mAI": [
+      102486,
+      "baexAI"
+    ],
+    "Noun_f_e1/mAz": [
+      117960,
+      "balEyAz"
+    ],
+    "Noun_f_e1/qwu": [
+      84000,
+      "aXaramaXu"
+    ],
+    "Noun_f_e1/rAwa": [
+      30829,
+      "akOMja"
+    ],
+    "Noun_f_e1/rAwi": [
+      71602,
+      "avaXi"
+    ],
+    "Noun_f_e1/sakwi": [
+      26631,
+      "ajoni"
+    ],
+    "Noun_f_rednt/BAsA": [
+      243453,
+      "IvavA"
+    ],
+    "Noun_f_rednt/COMdZiyA": [
+      30857,
+      "akonAçmiyA"
+    ],
+    "Noun_f_rednt/Orawa": [
+      419081,
+      "niyawAwmAbA"
+    ],
+    "Noun_f_rednt/brUne": [
+      146701,
+      "belexeiyA"
+    ],
+    "Noun_f_rednt/rAwa": [
+      208343,
+      "elektrAniksiyA"
+    ],
+    "Noun_f_rednt/rAwi": [
+      419069,
+      "niyawApwiyA"
+    ],
+    "Noun_f_rednt_e/BAsA": [
+      243448,
+      "IvavA"
+    ],
+    "Noun_f_rednt_e/COMdZiyA": [
+      30854,
+      "akonAçmiyA"
+    ],
+    "Noun_f_rednt_e/Orawa": [
+      419080,
+      "niyawAwmAbA"
+    ],
+    "Noun_f_rednt_e/brUne": [
+      146700,
+      "belexeiyA"
+    ],
+    "Noun_f_rednt_e/rAwa": [
+      208338,
+      "elektrAniksiyA"
+    ],
+    "Noun_f_rednt_e/rAwi": [
+      419068,
+      "niyawApwiyA"
+    ],
+    "Noun_f_rednt_e1/BAsA": [
+      243449,
+      "IvavA"
+    ],
+    "Noun_f_rednt_e1/COMdZiyA": [
+      30855,
+      "akonAçmiyA"
+    ],
+    "Noun_f_rednt_e1/Orawa": [
+      419079,
+      "niyawAwmAbA"
+    ],
+    "Noun_f_rednt_e1/brUne": [
+      146699,
+      "belexeiyA"
+    ],
+    "Noun_f_rednt_e1/rAwa": [
+      208339,
+      "elektrAniksiyA"
+    ],
+    "Noun_f_rednt_e1/rAwi": [
+      419067,
+      "niyawApwiyA"
+    ],
+    "Noun_m/amIra": [
+      384290,
+      "muhabaMxa"
+    ],
+    "Noun_m/brUne": [
+      118489,
+      "bAlke"
+    ],
+    "Noun_m/ladZikavA": [
+      473454,
+      "pitaVbAlA"
+    ],
+    "Noun_m/x2": [
+      410173,
+      "nE"
+    ],
+    "Noun_m_e/GaravA": [
+      14808,
+      "acamBO"
+    ],
+    "Noun_m_e/amIra": [
+      384289,
+      "muhabaMxa"
+    ],
+    "Noun_m_e/brUne": [
+      118488,
+      "bAlke"
+    ],
+    "Noun_m_e/ladZikavA": [
+      473453,
+      "pitaVbAlA"
+    ],
+    "Noun_m_e/x2": [
+      410172,
+      "nE"
+    ],
+    "Noun_m_e1/GaravA": [
+      14806,
+      "acamBO"
+    ],
+    "Noun_m_e1/amIra": [
+      384288,
+      "muhabaMxa"
+    ],
+    "Noun_m_e1/brUne": [
+      118487,
+      "bAlke"
+    ],
+    "Noun_m_e1/ladZikavA": [
+      473452,
+      "pitaVbAlA"
+    ],
+    "Noun_m_e1/x2": [
+      410171,
+      "nE"
+    ],
+    "Noun_m_rednt/AxamI": [
+      1342,
+      "abAissiniyaIbA"
+    ],
+    "Noun_m_rednt/Gara": [
+      320948,
+      "kastamamA"
+    ],
+    "Noun_m_rednt/brUne": [
+      353218,
+      "mahe"
+    ],
+    "Noun_m_rednt/ladZikA": [
+      319698,
+      "kasabA"
+    ],
+    "Noun_m_rednt/lakaTo": [
+      26351,
+      "ajInomoto"
+    ],
+    "Noun_m_rednt/sonarA": [
+      282737,
+      "JulanamA"
+    ],
+    "Noun_m_rednt/x5": [
+      471343,
+      "pIoAibA"
+    ],
+    "Noun_m_rednt_e/AxamI": [
+      1341,
+      "abAissiniyaIbA"
+    ],
+    "Noun_m_rednt_e/Gara": [
+      320947,
+      "kastamamA"
+    ],
+    "Noun_m_rednt_e/brUne": [
+      353217,
+      "mahe"
+    ],
+    "Noun_m_rednt_e/ladZikA": [
+      319697,
+      "kasabA"
+    ],
+    "Noun_m_rednt_e/lakaTo": [
+      26350,
+      "ajInomoto"
+    ],
+    "Noun_m_rednt_e/sonarA": [
+      282736,
+      "JulanamA"
+    ],
+    "Noun_m_rednt_e/x5": [
+      471342,
+      "pIoAibA"
+    ],
+    "Noun_m_rednt_e1/AxamI": [
+      1340,
+      "abAissiniyaIbA"
+    ],
+    "Noun_m_rednt_e1/Gara": [
+      320946,
+      "kastamamA"
+    ],
+    "Noun_m_rednt_e1/brUne": [
+      353216,
+      "mahe"
+    ],
+    "Noun_m_rednt_e1/ladZikA": [
+      319696,
+      "kasabA"
+    ],
+    "Noun_m_rednt_e1/lakaTo": [
+      26349,
+      "ajInomoto"
+    ],
+    "Noun_m_rednt_e1/sonarA": [
+      282735,
+      "JulanamA"
+    ],
+    "Noun_m_rednt_e1/suwavAz": [
+      267224,
+      "JAzbabAz"
+    ],
+    "Noun_m_rednt_e1/x5": [
+      471341,
+      "pIoAibA"
+    ],
+    "PstPerf_Plus_Aux_e1_yale/CU": [
+      194518,
+      "cU"
+    ],
+    "PstPerf_Plus_Aux_e1_yale/KA": [
+      647,
+      "A"
+    ],
+    "PstPerf_Plus_Aux_e1_yale/ho": [
+      234237,
+      "ho"
+    ],
+    "PstPerf_Plus_Aux_e1_yale/kara": [
+      311317,
+      "kara"
+    ],
+    "PstPerf_Plus_Aux_e1_yale/le": [
+      342332,
+      "le"
+    ],
+    "PstPerf_Plus_Aux_e1_yale/pI": [
+      271400,
+      "jI"
+    ],
+    "PstPerf_Plus_Aux_e1_yale/se": [
+      69593,
+      "avare"
+    ],
+    "PstPerf_Plus_Aux_e1_yale/so": [
+      26610,
+      "ajo"
+    ],
+    "PstPerf_Plus_Aux_e1_yale/uTa": [
+      1801,
+      "abalamba"
+    ],
+    "PstPerf_Plus_Aux_e1_yale/xe": [
+      622160,
+      "xe"
+    ],
+    "kara/xe": [
+      622150,
+      "xe"
+    ],
+    "kara_e/xe": [
+      622149,
+      "xe"
+    ],
+    "kara_e1/xe": [
+      622148,
+      "xe"
+    ],
+    "subj/xe": [
+      622165,
+      "xe"
+    ]
+  },
+  "incomplete": [
+    [
+      "Noun_f_e1",
+      "ladZikI",
+      3,
+      4
+    ]
+  ],
+  "repaired": {
+    "Adj_All/aneka": 2,
+    "Adj_All/gora": 1,
+    "Adj_All/kariyA": 1,
+    "Adj_All_e/asawru": 48,
+    "Adj_All_e1/asawru": 48,
+    "Adj_case_e1/ekAnabe": 61,
+    "Noun_m_e1/kavi": 578,
+    "Noun_m_e1/kroXa": 1
+  },
+  "unresolved": {
+    "Adj_m_e1_vAlA/kariyA": 1,
+    "Adj_m_e_vAlA/kariyA": 1,
+    "Adv_Time_e1_wai/CU": 3,
+    "Adv_Time_e1_wai/KA": 3609,
+    "Adv_Time_e1_wai/ho": 1,
+    "Adv_Time_e1_wai/kara": 1,
+    "Adv_Time_e1_wai/le": 1,
+    "Adv_Time_e1_wai/pI": 3,
+    "Adv_Time_e1_wai/se": 6,
+    "Adv_Time_e1_wai/so": 27,
+    "Adv_Time_e1_wai/uTa": 2933,
+    "Adv_Time_e1_wai/xe": 1,
+    "Future/xe": 1,
+    "Future_e/xe": 1,
+    "Future_e1/xe": 1,
+    "Gerund_ba/xe": 1,
+    "Gerund_ba_e/le": 1,
+    "Gerund_ba_e/xe": 1,
+    "Gerund_ba_e1/le": 1,
+    "Gerund_ba_e1/xe": 1,
+    "Infinitive_yeke/xe": 1,
+    "Infinitive_yeke_e/le": 1,
+    "Infinitive_yeke_e/xe": 1,
+    "Infinitive_yeke_e1/le": 1,
+    "Infinitive_yeke_e1/xe": 1,
+    "Noun_f/BasavA": 1,
+    "Noun_f/brUne": 2,
+    "Noun_f/rAwi": 516,
+    "Noun_f_e/BasavA": 1,
+    "Noun_f_e/brUne": 2,
+    "Noun_f_e/rAwi": 516,
+    "Noun_f_e1/BAsA": 3484,
+    "Noun_f_e1/BOM": 1,
+    "Noun_f_e1/BarasAIM": 1,
+    "Noun_f_e1/BasavA": 1,
+    "Noun_f_e1/Orawa": 2444,
+    "Noun_f_e1/Poto": 15,
+    "Noun_f_e1/PotoM": 1,
+    "Noun_f_e1/bahU": 63,
+    "Noun_f_e1/brUne": 2,
+    "Noun_f_e1/brune": 1,
+    "Noun_f_e1/gudZiyA": 81,
+    "Noun_f_e1/lO": 1,
+    "Noun_f_e1/mAI": 217,
+    "Noun_f_e1/mAz": 8,
+    "Noun_f_e1/qwu": 81,
+    "Noun_f_e1/rAwa": 1249,
+    "Noun_f_e1/rAwi": 516,
+    "Noun_f_e1/sakwi": 483,
+    "Noun_f_rednt/BAsA": 2,
+    "Noun_f_rednt/COMdZiyA": 1491,
+    "Noun_f_rednt/Orawa": 1,
+    "Noun_f_rednt/brUne": 5,
+    "Noun_f_rednt/rAwa": 2,
+    "Noun_f_rednt/rAwi": 1,
+    "Noun_f_rednt_e/BAsA": 3,
+    "Noun_f_rednt_e/COMdZiyA": 2982,
+    "Noun_f_rednt_e/Orawa": 1,
+    "Noun_f_rednt_e/brUne": 5,
+    "Noun_f_rednt_e/rAwa": 3,
+    "Noun_f_rednt_e/rAwi": 1,
+    "Noun_f_rednt_e1/BAsA": 2,
+    "Noun_f_rednt_e1/COMdZiyA": 1491,
+    "Noun_f_rednt_e1/Orawa": 1,
+    "Noun_f_rednt_e1/brUne": 5,
+    "Noun_f_rednt_e1/rAwa": 2,
+    "Noun_f_rednt_e1/rAwi": 1,
+    "Noun_m/amIra": 2,
+    "Noun_m/brUne": 6,
+    "Noun_m/ladZikavA": 1,
+    "Noun_m/x2": 1,
+    "Noun_m_e/GaravA": 4,
+    "Noun_m_e/amIra": 2,
+    "Noun_m_e/brUne": 6,
+    "Noun_m_e/ladZikavA": 1,
+    "Noun_m_e/x2": 1,
+    "Noun_m_e1/GaravA": 4,
+    "Noun_m_e1/amIra": 2,
+    "Noun_m_e1/brUne": 6,
+    "Noun_m_e1/ladZikavA": 1,
+    "Noun_m_e1/x2": 1,
+    "Noun_m_rednt/AxamI": 2,
+    "Noun_m_rednt/Gara": 1,
+    "Noun_m_rednt/brUne": 1,
+    "Noun_m_rednt/ladZikA": 4,
+    "Noun_m_rednt/lakaTo": 2,
+    "Noun_m_rednt/sonarA": 1,
+    "Noun_m_rednt/x5": 2,
+    "Noun_m_rednt_e/AxamI": 2,
+    "Noun_m_rednt_e/Gara": 1,
+    "Noun_m_rednt_e/brUne": 1,
+    "Noun_m_rednt_e/ladZikA": 4,
+    "Noun_m_rednt_e/lakaTo": 2,
+    "Noun_m_rednt_e/sonarA": 1,
+    "Noun_m_rednt_e/x5": 2,
+    "Noun_m_rednt_e1/AxamI": 2,
+    "Noun_m_rednt_e1/Gara": 1,
+    "Noun_m_rednt_e1/brUne": 1,
+    "Noun_m_rednt_e1/ladZikA": 4,
+    "Noun_m_rednt_e1/lakaTo": 2,
+    "Noun_m_rednt_e1/sonarA": 1,
+    "Noun_m_rednt_e1/suwavAz": 12,
+    "Noun_m_rednt_e1/x5": 2,
+    "PstPerf_Plus_Aux_e1_yale/CU": 3,
+    "PstPerf_Plus_Aux_e1_yale/KA": 3609,
+    "PstPerf_Plus_Aux_e1_yale/ho": 1,
+    "PstPerf_Plus_Aux_e1_yale/kara": 1,
+    "PstPerf_Plus_Aux_e1_yale/le": 1,
+    "PstPerf_Plus_Aux_e1_yale/pI": 3,
+    "PstPerf_Plus_Aux_e1_yale/se": 6,
+    "PstPerf_Plus_Aux_e1_yale/so": 27,
+    "PstPerf_Plus_Aux_e1_yale/uTa": 2933,
+    "PstPerf_Plus_Aux_e1_yale/xe": 1,
+    "kara/xe": 1,
+    "kara_e/xe": 1,
+    "kara_e1/xe": 1,
+    "subj/xe": 1
+  },
+  "unresolved_by_reason": {
+    "missing_category": 13170,
+    "missing_model": 15794
+  }
+}

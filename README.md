@@ -249,7 +249,7 @@ Use the printed directory as `d` in the commands below.
 
 The audit compares each available model with the source forms and tags, checks
 CSV-to-model bindings and tests complete candidate sets for inputs from the
-paradigms. Pass `--all` to include every distinct input expanded from the XML
+paradigms and repaired lexicon rows. Pass `--all` to include every distinct input expanded from the XML
 (uses several GB of RAM). Pass `--strict` to fail on missing source models and
 truncated blocks as well as conversion errors. To reuse an existing build:
 
@@ -276,6 +276,10 @@ for generation.
 
 ### Source conventions
 
+The bundled resources use [language-specific corrections](input/repairs/README.md).
+The audit reports counts by category and model, with the first CSV record
+number and lemma for each unresolved group.
+
 - The third and fourth CSV fields identify the specific model and its category.
   The reader recognizes `Pst_Perf_Prtcpl_yal` as `Pst_Perf_Prtcpl_yala` and
   `Noun_f_e_rednt` as `Noun_f_rednt_e`. Unresolved references are reported
@@ -287,8 +291,9 @@ for generation.
   are handled by the BMM reader. Agreement attributes use tags such as
   `agr_gen_m`. The Magahi plural slot in `Pro_d_a_e1` follows `Pro_d_a`.
 - Each variant changes a suffix of the model, measured from its longest common
-  prefix with the model. The same cut length and replacement apply to other
-  lemmas assigned to it. The lexical side always restores the actual lemma.
+  prefix with the model. For a documented alternate base, only the suffix
+  following that base transfers to other lemmas. Otherwise the same cut
+  length and replacement apply to all assigned lemmas. The lexical side always restores the actual lemma.
   The audit verifies this transfer mechanically. Non-model inflections still
   require linguistic evaluation.
 
