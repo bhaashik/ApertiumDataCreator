@@ -1,0 +1,38 @@
+{
+  "bhojpuri": {
+    "unknown": 63995,
+    "types": 12753,
+    "direct_variants": 0,
+    "primary_lemma": 38,
+    "span_positions": 971,
+    "span_types": 132,
+    "supplemental_positions": 15796,
+    "supplemental_pairs": 4977,
+    "supplemental_types": 1604,
+    "remaining": 47508
+  },
+  "magahi": {
+    "unknown": 55005,
+    "types": 7940,
+    "direct_variants": 0,
+    "primary_lemma": 771,
+    "span_positions": 391,
+    "span_types": 43,
+    "supplemental_positions": 0,
+    "supplemental_pairs": 0,
+    "supplemental_types": 0,
+    "remaining": 54614
+  },
+  "maithili": {
+    "unknown": 66223,
+    "types": 12638,
+    "direct_variants": 0,
+    "primary_lemma": 437,
+    "span_positions": 240,
+    "span_types": 38,
+    "supplemental_positions": 0,
+    "supplemental_pairs": 0,
+    "supplemental_types": 0,
+    "remaining": 65983
+  }
+}

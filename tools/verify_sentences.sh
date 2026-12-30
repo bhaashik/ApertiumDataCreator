@@ -14,3 +14,8 @@ done
 python3 -B tools/audit_sentences.py "$target" "$LEGACY" > "$target/coverage.json"
 cmp "$target/coverage.json" reports/sentences/coverage.json
 echo "All three corpora matched the legacy analyzers and saved coverage."
+python3 -B tools/unknowns.py "$target" "$EXTENDED" "$LEGACY" "$target/recovery"
+for report in reports/sentences/recovery/*.tsv reports/sentences/recovery/summary.json; do
+    cmp "$report" "$target/recovery/${report##*/}"
+done
+echo "Supplemental FST, span readings and unknown counts verified."

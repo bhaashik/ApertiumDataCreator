@@ -46,3 +46,5 @@ unset until contextual annotation. A POS tag alone cannot choose between
 lemmas or inflections. Keep identical sentence groups together when
 splitting data for training and evaluation. The group key uses normalized
 token text and ignores POS and line numbers. No classifier is trained here.
+
+See the [unknown-word audit and optional recovery layer](recovery/README.md) for source evidence, coverage and the `--recover` option.

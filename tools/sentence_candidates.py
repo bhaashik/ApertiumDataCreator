@@ -147,6 +147,7 @@ if __name__=='__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('directory',type=Path)
     parser.add_argument('language',choices=LANGS)
+    parser.add_argument("--recover", action="store_true", help="Attach supplemental readings and two-token spans")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument('--corpus',action='store_true',help='Use the bundled POS-tagged v1.3 file')
     mode.add_argument('--wx',action='store_true',help='Read pretokenized WX instead of Devanagari')
@@ -157,6 +158,10 @@ if __name__=='__main__':
         name = args.language
         stream = (ROOT/'input'/name/'pos-tagged'/f'{name}-pos-tagged-ver-1.3.txt').open(encoding='utf8')
     sentences = corpus(stream,stats) if args.corpus else plain(stream)
-    for record in export(args.directory,args.language,sentences,'wx' if args.wx else 'dev',stats):
+    records = export(args.directory,args.language,sentences,"wx" if args.wx else "dev",stats)
+    if args.recover:
+        from recover_candidates import enrich
+        records = enrich(records,args.language)
+    for record in records:
         print(json.dumps(record,ensure_ascii=False,separators=(',',':')))
     print(json.dumps(stats,sort_keys=True),file=sys.stderr)
