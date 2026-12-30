@@ -1,0 +1,686 @@
+language	POS	surface	WX	upstream	previous_review	result	extended_candidates	conflicts	missing
+bhojpuri	n	अँचरा	azcarA	अँचरा<n><m><pl><nom>	noun features agree	compatible	azcarA<n><m><pl><nom><bmm_p3> | azcarA<n><m><sg><nom><bmm_p3> | azcarA<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	अँचरा	azcarA	अँचरा<n><m><sg><nom>	noun features agree	compatible	azcarA<n><m><pl><nom><bmm_p3> | azcarA<n><m><sg><nom><bmm_p3> | azcarA<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	अँचरा	azcarA	अँचरा<n><m><sg><obl>	noun features agree	compatible	azcarA<n><m><pl><nom><bmm_p3> | azcarA<n><m><sg><nom><bmm_p3> | azcarA<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	अंग्रेज	aMgreja	अंग्रेज<n><m><pl><nom>	noun features agree	compatible	aMgreja<n><m><pl><nom><bmm_p3> | aMgreja<n><m><sg><nom><bmm_p3> | aMgreja<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	अंग्रेज	aMgreja	अंग्रेज<n><m><sg><nom>	noun features agree	compatible	aMgreja<n><m><pl><nom><bmm_p3> | aMgreja<n><m><sg><nom><bmm_p3> | aMgreja<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	अंग्रेज	aMgreja	अंग्रेज<n><m><sg><obl>	noun features agree	compatible	aMgreja<n><m><pl><nom><bmm_p3> | aMgreja<n><m><sg><nom><bmm_p3> | aMgreja<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	अंतराल	aMwarAla	अंतराल<n><m><pl><nom>	noun features agree	compatible	aMwarAla<n><m><pl><nom><bmm_p3> | aMwarAla<n><m><sg><nom><bmm_p3> | aMwarAla<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	अंतराल	aMwarAla	अंतराल<n><m><sg><nom>	noun features agree	compatible	aMwarAla<n><m><pl><nom><bmm_p3> | aMwarAla<n><m><sg><nom><bmm_p3> | aMwarAla<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	अंतराल	aMwarAla	अंतराल<n><m><sg><obl>	noun features agree	compatible	aMwarAla<n><m><pl><nom><bmm_p3> | aMwarAla<n><m><sg><nom><bmm_p3> | aMwarAla<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	adj	अजय	ajaya	अजय<adj><f><pl><nom>	coarse match	underspecified	ajaya<adj>	-	gender+number+case
+bhojpuri	adj	अजय	ajaya	अजय<adj><f><pl><obl>	coarse match	underspecified	ajaya<adj>	-	gender+number+case
+bhojpuri	adj	अजय	ajaya	अजय<adj><f><sg><nom>	coarse match	underspecified	ajaya<adj>	-	gender+number+case
+bhojpuri	adj	अजय	ajaya	अजय<adj><f><sg><obl>	coarse match	underspecified	ajaya<adj>	-	gender+number+case
+bhojpuri	adj	अजय	ajaya	अजय<adj><m><pl><nom>	coarse match	underspecified	ajaya<adj>	-	gender+number+case
+bhojpuri	adj	अजय	ajaya	अजय<adj><m><pl><obl>	coarse match	underspecified	ajaya<adj>	-	gender+number+case
+bhojpuri	adj	अजय	ajaya	अजय<adj><m><sg><nom>	coarse match	underspecified	ajaya<adj>	-	gender+number+case
+bhojpuri	adj	अजय	ajaya	अजय<adj><m><sg><obl>	coarse match	underspecified	ajaya<adj>	-	gender+number+case
+bhojpuri	adj	अजीज	ajIja	अजीज<adj><f><pl><nom>	coarse match	underspecified	ajIja<adj>	-	gender+number+case
+bhojpuri	adj	अजीज	ajIja	अजीज<adj><f><pl><obl>	coarse match	underspecified	ajIja<adj>	-	gender+number+case
+bhojpuri	adj	अजीज	ajIja	अजीज<adj><f><sg><nom>	coarse match	underspecified	ajIja<adj>	-	gender+number+case
+bhojpuri	adj	अजीज	ajIja	अजीज<adj><f><sg><obl>	coarse match	underspecified	ajIja<adj>	-	gender+number+case
+bhojpuri	adj	अजीज	ajIja	अजीज<adj><m><pl><nom>	coarse match	underspecified	ajIja<adj>	-	gender+number+case
+bhojpuri	adj	अजीज	ajIja	अजीज<adj><m><pl><obl>	coarse match	underspecified	ajIja<adj>	-	gender+number+case
+bhojpuri	adj	अजीज	ajIja	अजीज<adj><m><sg><nom>	coarse match	underspecified	ajIja<adj>	-	gender+number+case
+bhojpuri	adj	अजीज	ajIja	अजीज<adj><m><sg><obl>	coarse match	underspecified	ajIja<adj>	-	gender+number+case
+bhojpuri	adj	अटपटा	atapatA	अटपटा<adj><m><pl><nom>	coarse match	underspecified	atapatA<adj><m>	-	number+case
+bhojpuri	adj	अटपटा	atapatA	अटपटा<adj><m><sg><nom>	coarse match	underspecified	atapatA<adj><m>	-	number+case
+bhojpuri	adj	अठारहवाँ	aTArahavAz	अठारहवाँ<adj><m><sg><nom>	coarse match	underspecified	aTArahavAz<adj><m>	-	number+case
+bhojpuri	n	अधवा	aXavA	अधवा<n><f><pl><nom>	noun features differ	conflict	aXavA<n><m><sg><nom><bmm_p3> | aXavA<n><m><sg><obl><bmm_p3>	gender+number | gender+number+case	- | -
+bhojpuri	n	अधवा	aXavA	अधवा<n><f><pl><obl>	noun features differ	conflict	aXavA<n><m><sg><nom><bmm_p3> | aXavA<n><m><sg><obl><bmm_p3>	gender+number+case | gender+number	- | -
+bhojpuri	n	अधवा	aXavA	अधवा<n><f><sg><nom>	noun features differ	conflict	aXavA<n><m><sg><nom><bmm_p3> | aXavA<n><m><sg><obl><bmm_p3>	gender | gender+case	- | -
+bhojpuri	n	अधवा	aXavA	अधवा<n><f><sg><obl>	noun features differ	conflict	aXavA<n><m><sg><nom><bmm_p3> | aXavA<n><m><sg><obl><bmm_p3>	gender+case | gender	- | -
+bhojpuri	n	अधिकार	aXikAra	अधिकार<n><m><pl><nom>	noun features agree	compatible	aXikAra<n><m><pl><nom><bmm_p3> | aXikAra<n><m><sg><nom><bmm_p3> | aXikAra<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	अधिकार	aXikAra	अधिकार<n><m><sg><nom>	noun features agree	compatible	aXikAra<n><m><pl><nom><bmm_p3> | aXikAra<n><m><sg><nom><bmm_p3> | aXikAra<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	अधिकार	aXikAra	अधिकार<n><m><sg><obl>	noun features agree	compatible	aXikAra<n><m><pl><nom><bmm_p3> | aXikAra<n><m><sg><nom><bmm_p3> | aXikAra<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	अध्ययन	aXyayana	अध्ययन<n><m><pl><nom>	noun features agree	compatible	aXyayana<n><m><pl><nom><bmm_p3> | aXyayana<n><m><sg><nom><bmm_p3> | aXyayana<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	अध्ययन	aXyayana	अध्ययन<n><m><sg><nom>	noun features agree	compatible	aXyayana<n><m><pl><nom><bmm_p3> | aXyayana<n><m><sg><nom><bmm_p3> | aXyayana<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	अध्ययन	aXyayana	अध्ययन<n><m><sg><obl>	noun features agree	compatible	aXyayana<n><m><pl><nom><bmm_p3> | aXyayana<n><m><sg><nom><bmm_p3> | aXyayana<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	अनसन	anasana	अनसन<n><m><pl><nom>	noun features agree	compatible	anasana<n><m><pl><nom><bmm_p3> | anasana<n><m><sg><nom><bmm_p3> | anasana<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	अनसन	anasana	अनसन<n><m><sg><nom>	noun features agree	compatible	anasana<n><m><pl><nom><bmm_p3> | anasana<n><m><sg><nom><bmm_p3> | anasana<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	अनसन	anasana	अनसन<n><m><sg><obl>	noun features agree	compatible	anasana<n><m><pl><nom><bmm_p3> | anasana<n><m><sg><nom><bmm_p3> | anasana<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	अभाव	aBAva	अभाव<n><m><pl><nom>	noun features agree	compatible	aBAva<n><m><pl><nom><bmm_p3> | aBAva<n><m><sg><nom><bmm_p3> | aBAva<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	अभाव	aBAva	अभाव<n><m><sg><nom>	noun features agree	compatible	aBAva<n><m><pl><nom><bmm_p3> | aBAva<n><m><sg><nom><bmm_p3> | aBAva<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	अभाव	aBAva	अभाव<n><m><sg><obl>	noun features agree	compatible	aBAva<n><m><pl><nom><bmm_p3> | aBAva<n><m><sg><nom><bmm_p3> | aBAva<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	अरविंद	araviMxa	अरविंद<n><m><pl><nom>	noun features agree	compatible	araviMxa<n><m><pl><nom><bmm_p3> | araviMxa<n><m><sg><nom><bmm_p3> | araviMxa<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	अरविंद	araviMxa	अरविंद<n><m><sg><nom>	noun features agree	compatible	araviMxa<n><m><pl><nom><bmm_p3> | araviMxa<n><m><sg><nom><bmm_p3> | araviMxa<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	अरविंद	araviMxa	अरविंद<n><m><sg><obl>	noun features agree	compatible	araviMxa<n><m><pl><nom><bmm_p3> | araviMxa<n><m><sg><nom><bmm_p3> | araviMxa<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	असुर	asura	असुर<n><f><sg><nom>	noun features differ	conflict	asura<n><m><pl><nom><bmm_p3> | asura<n><m><sg><nom><bmm_p3> | asura<n><m><sg><obl><bmm_p3>	gender+number | gender | gender+case	- | - | -
+bhojpuri	n	असुर	asura	असुर<n><f><sg><obl>	noun features differ	conflict	asura<n><m><pl><nom><bmm_p3> | asura<n><m><sg><nom><bmm_p3> | asura<n><m><sg><obl><bmm_p3>	gender+number+case | gender+case | gender	- | - | -
+bhojpuri	adj	अस्सीवाँ	assIvAz	अस्सीवाँ<adj><m><sg><nom>	coarse match	underspecified	assIvAz<adj><m>	-	number+case
+bhojpuri	n	अहेर	ahera	अहेर<n><m><pl><nom>	noun features agree	compatible	ahera<n><m><pl><nom><bmm_p3> | ahera<n><m><sg><nom><bmm_p3> | ahera<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	अहेर	ahera	अहेर<n><m><sg><nom>	noun features agree	compatible	ahera<n><m><pl><nom><bmm_p3> | ahera<n><m><sg><nom><bmm_p3> | ahera<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	अहेर	ahera	अहेर<n><m><sg><obl>	noun features agree	compatible	ahera<n><m><pl><nom><bmm_p3> | ahera<n><m><sg><nom><bmm_p3> | ahera<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	आक्रमण	AkramaNa	आक्रमण<n><m><pl><nom>	noun features agree	compatible	AkramaNa<n><m><pl><nom><bmm_p3> | AkramaNa<n><m><sg><nom><bmm_p3> | AkramaNa<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	आक्रमण	AkramaNa	आक्रमण<n><m><pl><obl>	noun features differ	conflict	AkramaNa<n><m><pl><nom><bmm_p3> | AkramaNa<n><m><sg><nom><bmm_p3> | AkramaNa<n><m><sg><obl><bmm_p3>	case | number+case | number	- | - | -
+bhojpuri	n	आक्रमण	AkramaNa	आक्रमण<n><m><sg><nom>	noun features agree	compatible	AkramaNa<n><m><pl><nom><bmm_p3> | AkramaNa<n><m><sg><nom><bmm_p3> | AkramaNa<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	आक्रमण	AkramaNa	आक्रमण<n><m><sg><obl>	noun features agree	compatible	AkramaNa<n><m><pl><nom><bmm_p3> | AkramaNa<n><m><sg><nom><bmm_p3> | AkramaNa<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	आग्रह	Agraha	आग्रह<n><m><pl><nom>	noun features agree	compatible	Agraha<n><m><pl><nom><bmm_p3> | Agraha<n><m><sg><nom><bmm_p3> | Agraha<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	आग्रह	Agraha	आग्रह<n><m><sg><nom>	noun features agree	compatible	Agraha<n><m><pl><nom><bmm_p3> | Agraha<n><m><sg><nom><bmm_p3> | Agraha<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	आग्रह	Agraha	आग्रह<n><m><sg><obl>	noun features agree	compatible	Agraha<n><m><pl><nom><bmm_p3> | Agraha<n><m><sg><nom><bmm_p3> | Agraha<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	आज	Aja	आज<n><m><pl><nom>	noun features agree	compatible	Aja<n><m><pl><nom><bmm_p3> | Aja<n><m><sg><nom><bmm_p3> | Aja<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	आज	Aja	आज<n><m><pl><obl>	noun features differ	conflict	Aja<n><m><pl><nom><bmm_p3> | Aja<n><m><sg><nom><bmm_p3> | Aja<n><m><sg><obl><bmm_p3>	case | number+case | number	- | - | -
+bhojpuri	n	आज	Aja	आज<n><m><sg><nom>	noun features agree	compatible	Aja<n><m><pl><nom><bmm_p3> | Aja<n><m><sg><nom><bmm_p3> | Aja<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	आज	Aja	आज<n><m><sg><obl>	noun features agree	compatible	Aja<n><m><pl><nom><bmm_p3> | Aja<n><m><sg><nom><bmm_p3> | Aja<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	adj	आठवाँ	ATavAz	आठवाँ<adj><m><sg><nom>	coarse match	underspecified	ATavAz<adj> | ATavAz<adj><m>	- | -	gender+number+case | number+case
+bhojpuri	n	आदमी	AxamI	आदमी<n><m><pl><nom>	noun features agree	compatible	AxamI<n><m><pl><nom><bmm_p3> | AxamI<n><m><sg><nom><bmm_p3> | AxamI<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	आदमी	AxamI	आदमी<n><m><sg><nom>	noun features agree	compatible	AxamI<n><m><pl><nom><bmm_p3> | AxamI<n><m><sg><nom><bmm_p3> | AxamI<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	आदमी	AxamI	आदमी<n><m><sg><obl>	noun features agree	compatible	AxamI<n><m><pl><nom><bmm_p3> | AxamI<n><m><sg><nom><bmm_p3> | AxamI<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	आदि	Axi	आदि<n><m><pl><nom>	noun features agree	compatible	Axi<n><m><pl><nom><bmm_p3> | Axi<n><m><sg><nom><bmm_p3> | Axi<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	आदि	Axi	आदि<n><m><pl><obl>	noun features differ	conflict	Axi<n><m><pl><nom><bmm_p3> | Axi<n><m><sg><nom><bmm_p3> | Axi<n><m><sg><obl><bmm_p3>	case | number+case | number	- | - | -
+bhojpuri	n	आदि	Axi	आदि<n><m><sg><nom>	noun features agree	compatible	Axi<n><m><pl><nom><bmm_p3> | Axi<n><m><sg><nom><bmm_p3> | Axi<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	आदि	Axi	आदि<n><m><sg><obl>	noun features agree	compatible	Axi<n><m><pl><nom><bmm_p3> | Axi<n><m><sg><nom><bmm_p3> | Axi<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	आधार	AXAra	आधार<n><m><pl><nom>	noun features agree	compatible	AXAra<n><m><pl><nom><bmm_p3> | AXAra<n><m><sg><nom><bmm_p3> | AXAra<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	आधार	AXAra	आधार<n><m><sg><nom>	noun features agree	compatible	AXAra<n><m><pl><nom><bmm_p3> | AXAra<n><m><sg><nom><bmm_p3> | AXAra<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	आधार	AXAra	आधार<n><m><sg><obl>	noun features agree	compatible	AXAra<n><m><pl><nom><bmm_p3> | AXAra<n><m><sg><nom><bmm_p3> | AXAra<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	आन्दोलन	Anxolana	आन्दोलन<n><m><pl><nom>	noun features agree	compatible	Anxolana<n><m><pl><nom><bmm_p3> | Anxolana<n><m><sg><nom><bmm_p3> | Anxolana<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	आन्दोलन	Anxolana	आन्दोलन<n><m><sg><nom>	noun features agree	compatible	Anxolana<n><m><pl><nom><bmm_p3> | Anxolana<n><m><sg><nom><bmm_p3> | Anxolana<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	आन्दोलन	Anxolana	आन्दोलन<n><m><sg><obl>	noun features agree	compatible	Anxolana<n><m><pl><nom><bmm_p3> | Anxolana<n><m><sg><nom><bmm_p3> | Anxolana<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	आर्ट	Arta	आर्ट<n><f><sg><nom>	noun features differ	conflict	Arta<n><m><pl><nom><bmm_p3> | Arta<n><m><sg><nom><bmm_p3> | Arta<n><m><sg><obl><bmm_p3>	gender+number | gender | gender+case	- | - | -
+bhojpuri	n	आर्ट	Arta	आर्ट<n><f><sg><obl>	noun features differ	conflict	Arta<n><m><pl><nom><bmm_p3> | Arta<n><m><sg><nom><bmm_p3> | Arta<n><m><sg><obl><bmm_p3>	gender+number+case | gender+case | gender	- | - | -
+bhojpuri	adj	इक्कीसवाँ	ikkIsavAz	इक्कीसवाँ<adj><m><sg><nom>	coarse match	underspecified	ikkIsavAz<adj><m>	-	number+case
+bhojpuri	adj	उन्नीसवाँ	unnIsavAz	उन्नीसवाँ<adj><m><sg><nom>	coarse match	underspecified	unnIsavAz<adj><m>	-	number+case
+bhojpuri	n	कमीशन	kamISana	कमीशन<n><m><pl><nom>	noun features differ	conflict	kamISana<n><f><pl><nom><bmm_p3> | kamISana<n><f><sg><nom><bmm_p3> | kamISana<n><f><sg><obl><bmm_p3>	gender | gender+number | gender+number+case	- | - | -
+bhojpuri	n	कमीशन	kamISana	कमीशन<n><m><sg><nom>	noun features differ	conflict	kamISana<n><f><pl><nom><bmm_p3> | kamISana<n><f><sg><nom><bmm_p3> | kamISana<n><f><sg><obl><bmm_p3>	gender+number | gender | gender+case	- | - | -
+bhojpuri	n	कमीशन	kamISana	कमीशन<n><m><sg><obl>	noun features differ	conflict	kamISana<n><f><pl><nom><bmm_p3> | kamISana<n><f><sg><nom><bmm_p3> | kamISana<n><f><sg><obl><bmm_p3>	gender+number+case | gender+case | gender	- | - | -
+bhojpuri	n	कम्पनी	kampanI	कम्पनी<n><f><sg><nom>	noun features agree	compatible	kampanI<n><f><sg><nom><bmm_p3> | kampanI<n><f><sg><obl><bmm_p3>	- | case	- | -
+bhojpuri	n	कम्पनी	kampanI	कम्पनी<n><f><sg><obl>	noun features agree	compatible	kampanI<n><f><sg><nom><bmm_p3> | kampanI<n><f><sg><obl><bmm_p3>	case | -	- | -
+bhojpuri	n	काम	kAma	काम<n><m><pl><nom>	noun features agree	compatible	kAma<n><m><pl><nom><bmm_p3> | kAma<n><m><sg><nom><bmm_p3> | kAma<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	काम	kAma	काम<n><m><sg><nom>	noun features agree	compatible	kAma<n><m><pl><nom><bmm_p3> | kAma<n><m><sg><nom><bmm_p3> | kAma<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	काम	kAma	काम<n><m><sg><obl>	noun features agree	compatible	kAma<n><m><pl><nom><bmm_p3> | kAma<n><m><sg><nom><bmm_p3> | kAma<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	कारीगरी	kArIgarI	कारीगरी<n><f><pl><nom>	noun features differ	conflict	kArIgarI<n><f><sg><nom><bmm_p3> | kArIgarI<n><f><sg><obl><bmm_p3>	number | number+case	- | -
+bhojpuri	n	कारीगरी	kArIgarI	कारीगरी<n><f><pl><obl>	noun features differ	conflict	kArIgarI<n><f><sg><nom><bmm_p3> | kArIgarI<n><f><sg><obl><bmm_p3>	number+case | number	- | -
+bhojpuri	n	कारीगरी	kArIgarI	कारीगरी<n><f><sg><nom>	noun features agree	compatible	kArIgarI<n><f><sg><nom><bmm_p3> | kArIgarI<n><f><sg><obl><bmm_p3>	- | case	- | -
+bhojpuri	n	कारीगरी	kArIgarI	कारीगरी<n><f><sg><obl>	noun features agree	compatible	kArIgarI<n><f><sg><nom><bmm_p3> | kArIgarI<n><f><sg><obl><bmm_p3>	case | -	- | -
+bhojpuri	n	कुर्सी	kursI	कुर्सी<n><f><sg><nom>	noun features agree	compatible	kursI<n><f><sg><nom><bmm_p3> | kursI<n><f><sg><obl><bmm_p3>	- | case	- | -
+bhojpuri	n	कुर्सी	kursI	कुर्सी<n><f><sg><obl>	noun features agree	compatible	kursI<n><f><sg><nom><bmm_p3> | kursI<n><f><sg><obl><bmm_p3>	case | -	- | -
+bhojpuri	n	कूटनीति	kUtanIwi	कूटनीति<n><f><pl><nom>	noun features agree	compatible	kUtanIwi<n><f><pl><nom><bmm_p3> | kUtanIwi<n><f><sg><nom><bmm_p3> | kUtanIwi<n><f><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	कूटनीति	kUtanIwi	कूटनीति<n><f><pl><obl>	noun features differ	conflict	kUtanIwi<n><f><pl><nom><bmm_p3> | kUtanIwi<n><f><sg><nom><bmm_p3> | kUtanIwi<n><f><sg><obl><bmm_p3>	case | number+case | number	- | - | -
+bhojpuri	n	कूटनीति	kUtanIwi	कूटनीति<n><f><sg><nom>	noun features agree	compatible	kUtanIwi<n><f><pl><nom><bmm_p3> | kUtanIwi<n><f><sg><nom><bmm_p3> | kUtanIwi<n><f><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	कूटनीति	kUtanIwi	कूटनीति<n><f><sg><obl>	noun features agree	compatible	kUtanIwi<n><f><pl><nom><bmm_p3> | kUtanIwi<n><f><sg><nom><bmm_p3> | kUtanIwi<n><f><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	कोशिश	koSiSa	कोशिश<n><m><pl><nom>	noun features differ	conflict	koSiSa<n><f><sg><nom><bmm_p3> | koSiSa<n><f><sg><obl><bmm_p3> | koSiSa<n><f><sg><obl><bmm_p3><bmm_emph>	gender+number | gender+number+case | gender+number+case	- | - | -
+bhojpuri	n	कोशिश	koSiSa	कोशिश<n><m><sg><nom>	noun features differ	conflict	koSiSa<n><f><sg><nom><bmm_p3> | koSiSa<n><f><sg><obl><bmm_p3> | koSiSa<n><f><sg><obl><bmm_p3><bmm_emph>	gender | gender+case | gender+case	- | - | -
+bhojpuri	n	कोशिश	koSiSa	कोशिश<n><m><sg><obl>	noun features differ	conflict	koSiSa<n><f><sg><nom><bmm_p3> | koSiSa<n><f><sg><obl><bmm_p3> | koSiSa<n><f><sg><obl><bmm_p3><bmm_emph>	gender+case | gender | gender	- | - | -
+bhojpuri	n	क्रान्ति	krAnwi	क्रान्ति<n><f><sg><nom>	noun features agree	compatible	krAnwi<n><f><pl><nom><bmm_p3> | krAnwi<n><f><sg><nom><bmm_p3> | krAnwi<n><f><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	क्रान्ति	krAnwi	क्रान्ति<n><f><sg><obl>	noun features agree	compatible	krAnwi<n><f><pl><nom><bmm_p3> | krAnwi<n><f><sg><nom><bmm_p3> | krAnwi<n><f><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	खातिर	KAwira	खातिर<n><m><pl><nom>	noun features differ	conflict	KAwira<n><f><sg><nom><bmm_p3> | KAwira<n><f><sg><obl><bmm_p3> | KAwira<n><f><sg><obl><bmm_p3><bmm_emph>	gender+number | gender+number+case | gender+number+case	- | - | -
+bhojpuri	n	खातिर	KAwira	खातिर<n><m><pl><obl>	noun features differ	conflict	KAwira<n><f><sg><nom><bmm_p3> | KAwira<n><f><sg><obl><bmm_p3> | KAwira<n><f><sg><obl><bmm_p3><bmm_emph>	gender+number+case | gender+number | gender+number	- | - | -
+bhojpuri	n	खातिर	KAwira	खातिर<n><m><sg><nom>	noun features differ	conflict	KAwira<n><f><sg><nom><bmm_p3> | KAwira<n><f><sg><obl><bmm_p3> | KAwira<n><f><sg><obl><bmm_p3><bmm_emph>	gender | gender+case | gender+case	- | - | -
+bhojpuri	n	खातिर	KAwira	खातिर<n><m><sg><obl>	noun features differ	conflict	KAwira<n><f><sg><nom><bmm_p3> | KAwira<n><f><sg><obl><bmm_p3> | KAwira<n><f><sg><obl><bmm_p3><bmm_emph>	gender+case | gender | gender	- | - | -
+bhojpuri	adj	खुस	Kusa	खुस<adj><f><pl><nom>	coarse match	underspecified	Kusa<adj>	-	gender+number+case
+bhojpuri	adj	खुस	Kusa	खुस<adj><f><pl><obl>	coarse match	underspecified	Kusa<adj>	-	gender+number+case
+bhojpuri	adj	खुस	Kusa	खुस<adj><f><sg><nom>	coarse match	underspecified	Kusa<adj>	-	gender+number+case
+bhojpuri	adj	खुस	Kusa	खुस<adj><f><sg><obl>	coarse match	underspecified	Kusa<adj>	-	gender+number+case
+bhojpuri	adj	खुस	Kusa	खुस<adj><m><pl><nom>	coarse match	underspecified	Kusa<adj>	-	gender+number+case
+bhojpuri	adj	खुस	Kusa	खुस<adj><m><pl><obl>	coarse match	underspecified	Kusa<adj>	-	gender+number+case
+bhojpuri	adj	खुस	Kusa	खुस<adj><m><sg><nom>	coarse match	underspecified	Kusa<adj>	-	gender+number+case
+bhojpuri	adj	खुस	Kusa	खुस<adj><m><sg><obl>	coarse match	underspecified	Kusa<adj>	-	gender+number+case
+bhojpuri	n	खोज	Koja	खोज<n><f><pl><nom>	noun features differ	conflict	Koja<n><f><sg><nom><bmm_p3> | Koja<n><f><sg><obl><bmm_p3> | Koja<n><f><sg><obl><bmm_p3><bmm_emph>	number | number+case | number+case	- | - | -
+bhojpuri	n	खोज	Koja	खोज<n><f><pl><obl>	noun features differ	conflict	Koja<n><f><sg><nom><bmm_p3> | Koja<n><f><sg><obl><bmm_p3> | Koja<n><f><sg><obl><bmm_p3><bmm_emph>	number+case | number | number	- | - | -
+bhojpuri	n	खोज	Koja	खोज<n><f><sg><nom>	noun features agree	compatible	Koja<n><f><sg><nom><bmm_p3> | Koja<n><f><sg><obl><bmm_p3> | Koja<n><f><sg><obl><bmm_p3><bmm_emph>	- | case | case	- | - | -
+bhojpuri	n	खोज	Koja	खोज<n><f><sg><obl>	noun features agree	compatible	Koja<n><f><sg><nom><bmm_p3> | Koja<n><f><sg><obl><bmm_p3> | Koja<n><f><sg><obl><bmm_p3><bmm_emph>	case | - | -	- | - | -
+bhojpuri	n	गऊ	gaU	गऊ<n><f><sg><nom>	noun features agree	compatible	gaU<n><f><sg><nom><bmm_p3> | gaU<n><f><sg><obl><bmm_p3>	- | case	- | -
+bhojpuri	n	गऊ	gaU	गऊ<n><f><sg><obl>	noun features agree	compatible	gaU<n><f><sg><nom><bmm_p3> | gaU<n><f><sg><obl><bmm_p3>	case | -	- | -
+bhojpuri	adj	गरम	garama	गरम<adj><f><pl><nom>	coarse match	underspecified	garama<adj>	-	gender+number+case
+bhojpuri	adj	गरम	garama	गरम<adj><f><pl><obl>	coarse match	underspecified	garama<adj>	-	gender+number+case
+bhojpuri	adj	गरम	garama	गरम<adj><f><sg><nom>	coarse match	underspecified	garama<adj>	-	gender+number+case
+bhojpuri	adj	गरम	garama	गरम<adj><f><sg><obl>	coarse match	underspecified	garama<adj>	-	gender+number+case
+bhojpuri	adj	गरम	garama	गरम<adj><m><pl><nom>	coarse match	underspecified	garama<adj>	-	gender+number+case
+bhojpuri	adj	गरम	garama	गरम<adj><m><pl><obl>	coarse match	underspecified	garama<adj>	-	gender+number+case
+bhojpuri	adj	गरम	garama	गरम<adj><m><sg><nom>	coarse match	underspecified	garama<adj>	-	gender+number+case
+bhojpuri	adj	गरम	garama	गरम<adj><m><sg><obl>	coarse match	underspecified	garama<adj>	-	gender+number+case
+bhojpuri	n	गाछी	gACI	गाछी<n><m><pl><nom>	noun features differ	conflict	gACI<n><f><sg><nom><bmm_p3> | gACI<n><f><sg><obl><bmm_p3>	gender+number | gender+number+case	- | -
+bhojpuri	n	गाछी	gACI	गाछी<n><m><sg><nom>	noun features differ	conflict	gACI<n><f><sg><nom><bmm_p3> | gACI<n><f><sg><obl><bmm_p3>	gender | gender+case	- | -
+bhojpuri	n	गाछी	gACI	गाछी<n><m><sg><obl>	noun features differ	conflict	gACI<n><f><sg><nom><bmm_p3> | gACI<n><f><sg><obl><bmm_p3>	gender+case | gender	- | -
+bhojpuri	n	गाड़ी	gAdZI	गाड़ी<n><f><sg><nom>	noun features agree	compatible	gAdZI<n><f><sg><nom><bmm_p3> | gAdZI<n><f><sg><obl><bmm_p3>	- | case	- | -
+bhojpuri	n	गाड़ी	gAdZI	गाड़ी<n><f><sg><obl>	noun features agree	compatible	gAdZI<n><f><sg><nom><bmm_p3> | gAdZI<n><f><sg><obl><bmm_p3>	case | -	- | -
+bhojpuri	n	गिनती	ginawI	गिनती<n><f><pl><nom>	noun features differ	conflict	ginawI<n><f><sg><nom><bmm_p3> | ginawI<n><f><sg><obl><bmm_p3>	number | number+case	- | -
+bhojpuri	n	गिनती	ginawI	गिनती<n><f><pl><obl>	noun features differ	conflict	ginawI<n><f><sg><nom><bmm_p3> | ginawI<n><f><sg><obl><bmm_p3>	number+case | number	- | -
+bhojpuri	n	गिनती	ginawI	गिनती<n><f><sg><nom>	noun features agree	compatible	ginawI<n><f><sg><nom><bmm_p3> | ginawI<n><f><sg><obl><bmm_p3>	- | case	- | -
+bhojpuri	n	गिनती	ginawI	गिनती<n><f><sg><obl>	noun features agree	compatible	ginawI<n><f><sg><nom><bmm_p3> | ginawI<n><f><sg><obl><bmm_p3>	case | -	- | -
+bhojpuri	n	गोली	golI	गोली<n><f><sg><nom>	noun features agree	compatible	golI<n><f><sg><nom><bmm_p3> | golI<n><f><sg><obl><bmm_p3>	- | case	- | -
+bhojpuri	n	गोली	golI	गोली<n><f><sg><obl>	noun features agree	compatible	golI<n><f><sg><nom><bmm_p3> | golI<n><f><sg><obl><bmm_p3>	case | -	- | -
+bhojpuri	adj	ग्यारहवाँ	gyArahavAz	ग्यारहवाँ<adj><m><sg><nom>	coarse match	underspecified	gyArahavAz<adj><m>	-	number+case
+bhojpuri	n	घटना	GatanA	घटना<n><f><sg><nom>	noun features agree	compatible	GatanA<n><f><pl><nom><bmm_p3> | GatanA<n><f><sg><nom><bmm_p3> | GatanA<n><f><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	घटना	GatanA	घटना<n><f><sg><obl>	noun features agree	compatible	GatanA<n><f><pl><nom><bmm_p3> | GatanA<n><f><sg><nom><bmm_p3> | GatanA<n><f><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	घोषणा	GoRaNA	घोषणा<n><f><sg><nom>	noun features agree	compatible	GoRaNA<n><f><pl><nom><bmm_p3> | GoRaNA<n><f><sg><nom><bmm_p3> | GoRaNA<n><f><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	घोषणा	GoRaNA	घोषणा<n><f><sg><obl>	noun features agree	compatible	GoRaNA<n><f><pl><nom><bmm_p3> | GoRaNA<n><f><sg><nom><bmm_p3> | GoRaNA<n><f><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	adj	चालीसवाँ	cAlIsavAz	चालीसवाँ<adj><m><sg><nom>	coarse match	underspecified	cAlIsavAz<adj><m>	-	number+case
+bhojpuri	n	चिट्ठी	citTI	चिट्ठी<n><m><pl><nom>	noun features differ	conflict	citTI<n><f><sg><nom><bmm_p3> | citTI<n><f><sg><obl><bmm_p3>	gender+number | gender+number+case	- | -
+bhojpuri	n	चिट्ठी	citTI	चिट्ठी<n><m><sg><nom>	noun features differ	conflict	citTI<n><f><sg><nom><bmm_p3> | citTI<n><f><sg><obl><bmm_p3>	gender | gender+case	- | -
+bhojpuri	n	चिट्ठी	citTI	चिट्ठी<n><m><sg><obl>	noun features differ	conflict	citTI<n><f><sg><nom><bmm_p3> | citTI<n><f><sg><obl><bmm_p3>	gender+case | gender	- | -
+bhojpuri	n	चौकी	cOkI	चौकी<n><m><pl><nom>	noun features differ	conflict	cOkI<n><f><sg><nom><bmm_p3> | cOkI<n><f><sg><obl><bmm_p3>	gender+number | gender+number+case	- | -
+bhojpuri	n	चौकी	cOkI	चौकी<n><m><sg><nom>	noun features differ	conflict	cOkI<n><f><sg><nom><bmm_p3> | cOkI<n><f><sg><obl><bmm_p3>	gender | gender+case	- | -
+bhojpuri	n	चौकी	cOkI	चौकी<n><m><sg><obl>	noun features differ	conflict	cOkI<n><f><sg><nom><bmm_p3> | cOkI<n><f><sg><obl><bmm_p3>	gender+case | gender	- | -
+bhojpuri	adj	चौथा	cOWA	चौथा<adj><m><sg><nom>	coarse match	underspecified	cOWA<adj><m> | cOWA<adj><m><sg>	- | -	number+case | case
+bhojpuri	adj	चौदहवाँ	cOxahavAz	चौदहवाँ<adj><m><sg><nom>	coarse match	underspecified	cOxahavAz<adj><m>	-	number+case
+bhojpuri	adj	छठा	CaTA	छठा<adj><m><sg><nom>	coarse match	underspecified	CaTA<adj><m>	-	number+case
+bhojpuri	n	छावनी	CAvanI	छावनी<n><f><sg><nom>	noun features differ	conflict	CAvanI<n><m><pl><nom><bmm_p3> | CAvanI<n><m><sg><nom><bmm_p3> | CAvanI<n><m><sg><obl><bmm_p3>	gender+number | gender | gender+case	- | - | -
+bhojpuri	n	छावनी	CAvanI	छावनी<n><f><sg><obl>	noun features differ	conflict	CAvanI<n><m><pl><nom><bmm_p3> | CAvanI<n><m><sg><nom><bmm_p3> | CAvanI<n><m><sg><obl><bmm_p3>	gender+number+case | gender+case | gender	- | - | -
+bhojpuri	n	जगह	jagaha	जगह<n><f><sg><nom>	noun features agree	compatible	jagaha<n><f><pl><nom><bmm_p3> | jagaha<n><f><sg><nom><bmm_p3> | jagaha<n><f><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	जगह	jagaha	जगह<n><f><sg><obl>	noun features agree	compatible	jagaha<n><f><pl><nom><bmm_p3> | jagaha<n><f><sg><nom><bmm_p3> | jagaha<n><f><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	जगह	jagaha	जगह<n><m><pl><nom>	noun features differ	conflict	jagaha<n><f><pl><nom><bmm_p3> | jagaha<n><f><sg><nom><bmm_p3> | jagaha<n><f><sg><obl><bmm_p3>	gender | gender+number | gender+number+case	- | - | -
+bhojpuri	n	जगह	jagaha	जगह<n><m><sg><nom>	noun features differ	conflict	jagaha<n><f><pl><nom><bmm_p3> | jagaha<n><f><sg><nom><bmm_p3> | jagaha<n><f><sg><obl><bmm_p3>	gender+number | gender | gender+case	- | - | -
+bhojpuri	n	जगह	jagaha	जगह<n><m><sg><obl>	noun features differ	conflict	jagaha<n><f><pl><nom><bmm_p3> | jagaha<n><f><sg><nom><bmm_p3> | jagaha<n><f><sg><obl><bmm_p3>	gender+number+case | gender+case | gender	- | - | -
+bhojpuri	n	जनता	janawA	जनता<n><f><pl><nom>	noun features agree	compatible	janawA<n><f><pl><nom><bmm_p3> | janawA<n><f><sg><nom><bmm_p3> | janawA<n><f><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	जनता	janawA	जनता<n><f><pl><obl>	noun features differ	conflict	janawA<n><f><pl><nom><bmm_p3> | janawA<n><f><sg><nom><bmm_p3> | janawA<n><f><sg><obl><bmm_p3>	case | number+case | number	- | - | -
+bhojpuri	n	जनता	janawA	जनता<n><f><sg><nom>	noun features agree	compatible	janawA<n><f><pl><nom><bmm_p3> | janawA<n><f><sg><nom><bmm_p3> | janawA<n><f><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	जनता	janawA	जनता<n><f><sg><obl>	noun features agree	compatible	janawA<n><f><pl><nom><bmm_p3> | janawA<n><f><sg><nom><bmm_p3> | janawA<n><f><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	जनम	janama	जनम<n><m><pl><nom>	noun features agree	compatible	janama<n><m><pl><nom><bmm_p3> | janama<n><m><sg><nom><bmm_p3> | janama<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	जनम	janama	जनम<n><m><sg><nom>	noun features agree	compatible	janama<n><m><pl><nom><bmm_p3> | janama<n><m><sg><nom><bmm_p3> | janama<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	जनम	janama	जनम<n><m><sg><obl>	noun features agree	compatible	janama<n><m><pl><nom><bmm_p3> | janama<n><m><sg><nom><bmm_p3> | janama<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	जल्दी	jalxI	जल्दी<n><f><pl><nom>	noun features differ	conflict	jalxI<n><f><sg><nom><bmm_p3> | jalxI<n><f><sg><obl><bmm_p3>	number | number+case	- | -
+bhojpuri	n	जल्दी	jalxI	जल्दी<n><f><pl><obl>	noun features differ	conflict	jalxI<n><f><sg><nom><bmm_p3> | jalxI<n><f><sg><obl><bmm_p3>	number+case | number	- | -
+bhojpuri	n	जल्दी	jalxI	जल्दी<n><f><sg><nom>	noun features agree	compatible	jalxI<n><f><sg><nom><bmm_p3> | jalxI<n><f><sg><obl><bmm_p3>	- | case	- | -
+bhojpuri	n	जल्दी	jalxI	जल्दी<n><f><sg><obl>	noun features agree	compatible	jalxI<n><f><sg><nom><bmm_p3> | jalxI<n><f><sg><obl><bmm_p3>	case | -	- | -
+bhojpuri	n	जवाब	javAba	जवाब<n><m><pl><nom>	noun features agree	compatible	javAba<n><m><pl><nom><bmm_p3> | javAba<n><m><sg><nom><bmm_p3> | javAba<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	जवाब	javAba	जवाब<n><m><sg><nom>	noun features agree	compatible	javAba<n><m><pl><nom><bmm_p3> | javAba<n><m><sg><nom><bmm_p3> | javAba<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	जवाब	javAba	जवाब<n><m><sg><obl>	noun features agree	compatible	javAba<n><m><pl><nom><bmm_p3> | javAba<n><m><sg><nom><bmm_p3> | javAba<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	जान	jAna	जान<n><m><pl><nom>	noun features differ	conflict	jAna<n><f><pl><nom><bmm_p3> | jAna<n><f><sg><nom><bmm_p3> | jAna<n><f><sg><obl><bmm_p3>	gender | gender+number | gender+number+case	- | - | -
+bhojpuri	n	जान	jAna	जान<n><m><sg><nom>	noun features differ	conflict	jAna<n><f><pl><nom><bmm_p3> | jAna<n><f><sg><nom><bmm_p3> | jAna<n><f><sg><obl><bmm_p3>	gender+number | gender | gender+case	- | - | -
+bhojpuri	n	जान	jAna	जान<n><m><sg><obl>	noun features differ	conflict	jAna<n><f><pl><nom><bmm_p3> | jAna<n><f><sg><nom><bmm_p3> | jAna<n><f><sg><obl><bmm_p3>	gender+number+case | gender+case | gender	- | - | -
+bhojpuri	n	जीत	jIwa	जीत<n><m><pl><nom>	noun features agree	compatible	jIwa<n><f><pl><nom><bmm_p3> | jIwa<n><f><sg><nom><bmm_p3> | jIwa<n><f><sg><obl><bmm_p3> | jIwa<n><m><pl><nom><bmm_p3> | jIwa<n><m><sg><nom><bmm_p3> | jIwa<n><m><sg><obl><bmm_p3>	gender | gender+number | gender+number+case | - | number | number+case	- | - | - | - | - | -
+bhojpuri	n	जीत	jIwa	जीत<n><m><pl><obl>	noun features differ	conflict	jIwa<n><f><pl><nom><bmm_p3> | jIwa<n><f><sg><nom><bmm_p3> | jIwa<n><f><sg><obl><bmm_p3> | jIwa<n><m><pl><nom><bmm_p3> | jIwa<n><m><sg><nom><bmm_p3> | jIwa<n><m><sg><obl><bmm_p3>	gender+case | gender+number+case | gender+number | case | number+case | number	- | - | - | - | - | -
+bhojpuri	n	जीत	jIwa	जीत<n><m><sg><nom>	noun features agree	compatible	jIwa<n><f><pl><nom><bmm_p3> | jIwa<n><f><sg><nom><bmm_p3> | jIwa<n><f><sg><obl><bmm_p3> | jIwa<n><m><pl><nom><bmm_p3> | jIwa<n><m><sg><nom><bmm_p3> | jIwa<n><m><sg><obl><bmm_p3>	gender+number | gender | gender+case | number | - | case	- | - | - | - | - | -
+bhojpuri	n	जीत	jIwa	जीत<n><m><sg><obl>	noun features agree	compatible	jIwa<n><f><pl><nom><bmm_p3> | jIwa<n><f><sg><nom><bmm_p3> | jIwa<n><f><sg><obl><bmm_p3> | jIwa<n><m><pl><nom><bmm_p3> | jIwa<n><m><sg><nom><bmm_p3> | jIwa<n><m><sg><obl><bmm_p3>	gender+number+case | gender+case | gender | number+case | case | -	- | - | - | - | - | -
+bhojpuri	n	जेल	jela	जेल<n><f><sg><nom>	noun features agree	compatible	jela<n><f><pl><nom><bmm_p3> | jela<n><f><sg><nom><bmm_p3> | jela<n><f><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	जेल	jela	जेल<n><f><sg><obl>	noun features agree	compatible	jela<n><f><pl><nom><bmm_p3> | jela<n><f><sg><nom><bmm_p3> | jela<n><f><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	ज्ञान	jFAna	ज्ञान<n><f><pl><nom>	noun features differ	conflict	jFAna<n><m><pl><nom><bmm_p3> | jFAna<n><m><sg><nom><bmm_p3> | jFAna<n><m><sg><obl><bmm_p3>	gender | gender+number | gender+number+case	- | - | -
+bhojpuri	n	ज्ञान	jFAna	ज्ञान<n><f><pl><obl>	noun features differ	conflict	jFAna<n><m><pl><nom><bmm_p3> | jFAna<n><m><sg><nom><bmm_p3> | jFAna<n><m><sg><obl><bmm_p3>	gender+case | gender+number+case | gender+number	- | - | -
+bhojpuri	n	ज्ञान	jFAna	ज्ञान<n><f><sg><nom>	noun features differ	conflict	jFAna<n><m><pl><nom><bmm_p3> | jFAna<n><m><sg><nom><bmm_p3> | jFAna<n><m><sg><obl><bmm_p3>	gender+number | gender | gender+case	- | - | -
+bhojpuri	n	ज्ञान	jFAna	ज्ञान<n><f><sg><obl>	noun features differ	conflict	jFAna<n><m><pl><nom><bmm_p3> | jFAna<n><m><sg><nom><bmm_p3> | jFAna<n><m><sg><obl><bmm_p3>	gender+number+case | gender+case | gender	- | - | -
+bhojpuri	n	टाइम	tAima	टाइम<n><m><pl><nom>	noun features agree	compatible	tAima<n><m><pl><nom><bmm_p3> | tAima<n><m><sg><nom><bmm_p3> | tAima<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	टाइम	tAima	टाइम<n><m><pl><obl>	noun features differ	conflict	tAima<n><m><pl><nom><bmm_p3> | tAima<n><m><sg><nom><bmm_p3> | tAima<n><m><sg><obl><bmm_p3>	case | number+case | number	- | - | -
+bhojpuri	n	टाइम	tAima	टाइम<n><m><sg><nom>	noun features agree	compatible	tAima<n><m><pl><nom><bmm_p3> | tAima<n><m><sg><nom><bmm_p3> | tAima<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	टाइम	tAima	टाइम<n><m><sg><obl>	noun features agree	compatible	tAima<n><m><pl><nom><bmm_p3> | tAima<n><m><sg><nom><bmm_p3> | tAima<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	डायरी	dAyarI	डायरी<n><f><sg><nom>	noun features agree	compatible	dAyarI<n><f><sg><nom><bmm_p3> | dAyarI<n><f><sg><obl><bmm_p3>	- | case	- | -
+bhojpuri	n	डायरी	dAyarI	डायरी<n><f><sg><obl>	noun features agree	compatible	dAyarI<n><f><sg><nom><bmm_p3> | dAyarI<n><f><sg><obl><bmm_p3>	case | -	- | -
+bhojpuri	adj	तीसरा	wIsarA	तीसरा<adj><m><sg><nom>	coarse match	underspecified	wIsarA<adj><m>	-	number+case
+bhojpuri	adj	तीसवाँ	wIsavAz	तीसवाँ<adj><m><sg><nom>	coarse match	underspecified	wIsavAz<adj><m>	-	number+case
+bhojpuri	adj	तेरहवाँ	werahavAz	तेरहवाँ<adj><m><sg><nom>	coarse match	underspecified	werahavAz<adj><m>	-	number+case
+bhojpuri	adj	दसवाँ	xasavAz	दसवाँ<adj><m><sg><nom>	coarse match	underspecified	xasavAz<adj><m>	-	number+case
+bhojpuri	adj	नब्बेवाँ	nabbevAz	नब्बेवाँ<adj><m><sg><nom>	coarse match	underspecified	nabbevAz<adj><m>	-	number+case
+bhojpuri	adj	नीक	nIka	नीक<adj><f><pl><nom>	coarse match	underspecified	nIka<adj>	-	gender+number+case
+bhojpuri	adj	नीक	nIka	नीक<adj><f><pl><obl>	coarse match	underspecified	nIka<adj>	-	gender+number+case
+bhojpuri	adj	नीक	nIka	नीक<adj><f><sg><nom>	coarse match	underspecified	nIka<adj>	-	gender+number+case
+bhojpuri	adj	नीक	nIka	नीक<adj><f><sg><obl>	coarse match	underspecified	nIka<adj>	-	gender+number+case
+bhojpuri	adj	नीक	nIka	नीक<adj><m><pl><nom>	coarse match	underspecified	nIka<adj>	-	gender+number+case
+bhojpuri	adj	नीक	nIka	नीक<adj><m><pl><obl>	coarse match	underspecified	nIka<adj>	-	gender+number+case
+bhojpuri	adj	नीक	nIka	नीक<adj><m><sg><nom>	coarse match	underspecified	nIka<adj>	-	gender+number+case
+bhojpuri	adj	नीक	nIka	नीक<adj><m><sg><obl>	coarse match	underspecified	nIka<adj>	-	gender+number+case
+bhojpuri	adj	पचासवाँ	pacAsavAz	पचासवाँ<adj><m><sg><nom>	coarse match	underspecified	pacAsavAz<adj><m>	-	number+case
+bhojpuri	n	पद	paxa	पद<n><m><pl><nom>	noun features agree	compatible	paxa<n><m><pl><nom><bmm_p3> | paxa<n><m><sg><nom><bmm_p3> | paxa<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	पद	paxa	पद<n><m><sg><nom>	noun features agree	compatible	paxa<n><m><pl><nom><bmm_p3> | paxa<n><m><sg><nom><bmm_p3> | paxa<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	पद	paxa	पद<n><m><sg><obl>	noun features agree	compatible	paxa<n><m><pl><nom><bmm_p3> | paxa<n><m><sg><nom><bmm_p3> | paxa<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	adj	पहिला	pahilA	पहिला<adj><m><sg><nom>	coarse match	underspecified	pahilA<adj><m>	-	number+case
+bhojpuri	adj	पाचवाँ	pAcavAz	पाचवाँ<adj><m><sg><nom>	coarse match	underspecified	pAcavAz<adj><m>	-	number+case
+bhojpuri	n	पिया	piyA	पिया<n><m><pl><nom>	noun features differ	conflict	piyA<n><m><sg><nom><bmm_p3> | piyA<n><m><sg><obl><bmm_p3>	number | number+case	- | -
+bhojpuri	n	पिया	piyA	पिया<n><m><sg><nom>	noun features agree	compatible	piyA<n><m><sg><nom><bmm_p3> | piyA<n><m><sg><obl><bmm_p3>	- | case	- | -
+bhojpuri	n	पिया	piyA	पिया<n><m><sg><obl>	noun features agree	compatible	piyA<n><m><sg><nom><bmm_p3> | piyA<n><m><sg><obl><bmm_p3>	case | -	- | -
+bhojpuri	adj	पुरनका	puranakA	पुरनका<adj><f><pl><nom>	coarse match	conflict	puranakA<adj><m>	gender	number+case
+bhojpuri	adj	पुरनका	puranakA	पुरनका<adj><f><pl><obl>	coarse match	conflict	puranakA<adj><m>	gender	number+case
+bhojpuri	adj	पुरनका	puranakA	पुरनका<adj><f><sg><nom>	coarse match	conflict	puranakA<adj><m>	gender	number+case
+bhojpuri	adj	पुरनका	puranakA	पुरनका<adj><f><sg><obl>	coarse match	conflict	puranakA<adj><m>	gender	number+case
+bhojpuri	adj	पुरनका	puranakA	पुरनका<adj><m><pl><nom>	coarse match	underspecified	puranakA<adj><m>	-	number+case
+bhojpuri	adj	पुरनका	puranakA	पुरनका<adj><m><pl><obl>	coarse match	underspecified	puranakA<adj><m>	-	number+case
+bhojpuri	adj	पुरनका	puranakA	पुरनका<adj><m><sg><nom>	coarse match	underspecified	puranakA<adj><m>	-	number+case
+bhojpuri	adj	पुरनका	puranakA	पुरनका<adj><m><sg><obl>	coarse match	underspecified	puranakA<adj><m>	-	number+case
+bhojpuri	n	पेज	peja	पेज<n><m><pl><nom>	noun features agree	compatible	peja<n><m><pl><nom><bmm_p3> | peja<n><m><sg><nom><bmm_p3> | peja<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	पेज	peja	पेज<n><m><sg><nom>	noun features agree	compatible	peja<n><m><pl><nom><bmm_p3> | peja<n><m><sg><nom><bmm_p3> | peja<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	पेज	peja	पेज<n><m><sg><obl>	noun features agree	compatible	peja<n><m><pl><nom><bmm_p3> | peja<n><m><sg><nom><bmm_p3> | peja<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	पेड़	pedZa	पेड़<n><m><pl><nom>	noun features agree	compatible	pedZa<n><m><pl><nom><bmm_p3> | pedZa<n><m><sg><nom><bmm_p3> | pedZa<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	पेड़	pedZa	पेड़<n><m><sg><nom>	noun features agree	compatible	pedZa<n><m><pl><nom><bmm_p3> | pedZa<n><m><sg><nom><bmm_p3> | pedZa<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	पेड़	pedZa	पेड़<n><m><sg><obl>	noun features agree	compatible	pedZa<n><m><pl><nom><bmm_p3> | pedZa<n><m><sg><nom><bmm_p3> | pedZa<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	प्लान	plAna	प्लान<n><f><sg><nom>	noun features differ	conflict	plAna<n><m><pl><nom><bmm_p3> | plAna<n><m><sg><nom><bmm_p3> | plAna<n><m><sg><obl><bmm_p3>	gender+number | gender | gender+case	- | - | -
+bhojpuri	n	प्लान	plAna	प्लान<n><f><sg><obl>	noun features differ	conflict	plAna<n><m><pl><nom><bmm_p3> | plAna<n><m><sg><nom><bmm_p3> | plAna<n><m><sg><obl><bmm_p3>	gender+number+case | gender+case | gender	- | - | -
+bhojpuri	n	फेर	Pera	फेर<n><m><pl><nom>	noun features agree	compatible	Pera<n><m><pl><nom><bmm_p3> | Pera<n><m><sg><nom><bmm_p3> | Pera<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	फेर	Pera	फेर<n><m><pl><obl>	noun features differ	conflict	Pera<n><m><pl><nom><bmm_p3> | Pera<n><m><sg><nom><bmm_p3> | Pera<n><m><sg><obl><bmm_p3>	case | number+case | number	- | - | -
+bhojpuri	n	फेर	Pera	फेर<n><m><sg><nom>	noun features agree	compatible	Pera<n><m><pl><nom><bmm_p3> | Pera<n><m><sg><nom><bmm_p3> | Pera<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	फेर	Pera	फेर<n><m><sg><obl>	noun features agree	compatible	Pera<n><m><pl><nom><bmm_p3> | Pera<n><m><sg><nom><bmm_p3> | Pera<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	बच्चा	baccA	बच्चा<n><m><sg><nom>	noun features agree	compatible	baccA<n><m><sg><nom><bmm_p3> | baccA<n><m><sg><obl><bmm_p3>	- | case	- | -
+bhojpuri	n	बच्चे	bacce	बच्चा<n><m><pl><nom>	noun features differ	conflict	baccA<n><m><sg><nom><bmm_p3><bmm_emph> | baccA<n><m><sg><obl><bmm_p3><bmm_emph>	number | number+case	- | -
+bhojpuri	n	बच्चे	bacce	बच्चा<n><m><sg><obl>	noun features agree	compatible	baccA<n><m><sg><nom><bmm_p3><bmm_emph> | baccA<n><m><sg><obl><bmm_p3><bmm_emph>	case | -	- | -
+bhojpuri	n	बटवारा	batavArA	बटवारा<n><m><pl><nom>	noun features agree	compatible	batavArA<n><m><pl><nom><bmm_p3> | batavArA<n><m><sg><nom><bmm_p3> | batavArA<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	बटवारा	batavArA	बटवारा<n><m><sg><nom>	noun features agree	compatible	batavArA<n><m><pl><nom><bmm_p3> | batavArA<n><m><sg><nom><bmm_p3> | batavArA<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	बटवारा	batavArA	बटवारा<n><m><sg><obl>	noun features agree	compatible	batavArA<n><m><pl><nom><bmm_p3> | batavArA<n><m><sg><nom><bmm_p3> | batavArA<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	बलिदान	balixAna	बलिदान<n><m><pl><nom>	noun features agree	compatible	balixAna<n><m><pl><nom><bmm_p3> | balixAna<n><m><sg><nom><bmm_p3> | balixAna<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	बलिदान	balixAna	बलिदान<n><m><sg><nom>	noun features agree	compatible	balixAna<n><m><pl><nom><bmm_p3> | balixAna<n><m><sg><nom><bmm_p3> | balixAna<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	बलिदान	balixAna	बलिदान<n><m><sg><obl>	noun features agree	compatible	balixAna<n><m><pl><nom><bmm_p3> | balixAna<n><m><sg><nom><bmm_p3> | balixAna<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	बान	bAna	बान<n><m><pl><nom>	noun features agree	compatible	bAna<n><m><pl><nom><bmm_p3> | bAna<n><m><sg><nom><bmm_p3> | bAna<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	बान	bAna	बान<n><m><sg><nom>	noun features agree	compatible	bAna<n><m><pl><nom><bmm_p3> | bAna<n><m><sg><nom><bmm_p3> | bAna<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	बान	bAna	बान<n><m><sg><obl>	noun features agree	compatible	bAna<n><m><pl><nom><bmm_p3> | bAna<n><m><sg><nom><bmm_p3> | bAna<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	adj	बारहवाँ	bArahavAz	बारहवाँ<adj><m><sg><nom>	coarse match	underspecified	bArahavAz<adj><m>	-	number+case
+bhojpuri	adj	बीसवाँ	bIsavAz	बीसवाँ<adj><m><sg><nom>	coarse match	underspecified	bIsavAz<adj> | bIsavAz<adj><m>	- | -	gender+number+case | number+case
+bhojpuri	adj	बड़ा	badZA	बड़ा<adj><f><pl><nom>	coarse match	conflict	badZA<adj><m>	gender	number+case
+bhojpuri	adj	बड़ा	badZA	बड़ा<adj><f><pl><obl>	coarse match	conflict	badZA<adj><m>	gender	number+case
+bhojpuri	adj	बड़ा	badZA	बड़ा<adj><f><sg><nom>	coarse match	conflict	badZA<adj><m>	gender	number+case
+bhojpuri	adj	बड़ा	badZA	बड़ा<adj><f><sg><obl>	coarse match	conflict	badZA<adj><m>	gender	number+case
+bhojpuri	adj	बड़ा	badZA	बड़ा<adj><m><pl><nom>	coarse match	underspecified	badZA<adj><m>	-	number+case
+bhojpuri	adj	बड़ा	badZA	बड़ा<adj><m><pl><obl>	coarse match	underspecified	badZA<adj><m>	-	number+case
+bhojpuri	adj	बड़ा	badZA	बड़ा<adj><m><sg><nom>	coarse match	underspecified	badZA<adj><m>	-	number+case
+bhojpuri	adj	बड़ा	badZA	बड़ा<adj><m><sg><obl>	coarse match	underspecified	badZA<adj><m>	-	number+case
+bhojpuri	adj	बढ़िया	baDZiyA	बढ़िया<adj><f><pl><nom>	coarse match	underspecified	baDZiyA<adj>	-	gender+number+case
+bhojpuri	adj	बढ़िया	baDZiyA	बढ़िया<adj><f><pl><obl>	coarse match	underspecified	baDZiyA<adj>	-	gender+number+case
+bhojpuri	adj	बढ़िया	baDZiyA	बढ़िया<adj><f><sg><nom>	coarse match	underspecified	baDZiyA<adj>	-	gender+number+case
+bhojpuri	adj	बढ़िया	baDZiyA	बढ़िया<adj><f><sg><obl>	coarse match	underspecified	baDZiyA<adj>	-	gender+number+case
+bhojpuri	adj	बढ़िया	baDZiyA	बढ़िया<adj><m><pl><nom>	coarse match	underspecified	baDZiyA<adj>	-	gender+number+case
+bhojpuri	adj	बढ़िया	baDZiyA	बढ़िया<adj><m><pl><obl>	coarse match	underspecified	baDZiyA<adj>	-	gender+number+case
+bhojpuri	adj	बढ़िया	baDZiyA	बढ़िया<adj><m><sg><nom>	coarse match	underspecified	baDZiyA<adj>	-	gender+number+case
+bhojpuri	adj	बढ़िया	baDZiyA	बढ़िया<adj><m><sg><obl>	coarse match	underspecified	baDZiyA<adj>	-	gender+number+case
+bhojpuri	n	भरोसा	BarosA	भरोसा<n><m><pl><nom>	noun features differ	conflict	BarosA<n><m><sg><nom><bmm_p3> | BarosA<n><m><sg><obl><bmm_p3>	number | number+case	- | -
+bhojpuri	n	भरोसा	BarosA	भरोसा<n><m><pl><obl>	noun features differ	conflict	BarosA<n><m><sg><nom><bmm_p3> | BarosA<n><m><sg><obl><bmm_p3>	number+case | number	- | -
+bhojpuri	n	भरोसा	BarosA	भरोसा<n><m><sg><nom>	noun features agree	compatible	BarosA<n><m><sg><nom><bmm_p3> | BarosA<n><m><sg><obl><bmm_p3>	- | case	- | -
+bhojpuri	n	भरोसा	BarosA	भरोसा<n><m><sg><obl>	noun features agree	compatible	BarosA<n><m><sg><nom><bmm_p3> | BarosA<n><m><sg><obl><bmm_p3>	case | -	- | -
+bhojpuri	n	भाई	BAI	भाई<n><m><pl><nom>	noun features agree	compatible	BAI<n><m><pl><nom><bmm_p3> | BAI<n><m><sg><nom><bmm_p3> | BAI<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	भाई	BAI	भाई<n><m><sg><nom>	noun features agree	compatible	BAI<n><m><pl><nom><bmm_p3> | BAI<n><m><sg><nom><bmm_p3> | BAI<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	भाई	BAI	भाई<n><m><sg><obl>	noun features agree	compatible	BAI<n><m><pl><nom><bmm_p3> | BAI<n><m><sg><nom><bmm_p3> | BAI<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	भारतीय	BArawIya	भारतीय<n><m><pl><nom>	noun features agree	compatible	BArawIya<n><m><pl><nom><bmm_p3> | BArawIya<n><m><sg><nom><bmm_p3> | BArawIya<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	भारतीय	BArawIya	भारतीय<n><m><sg><nom>	noun features agree	compatible	BArawIya<n><m><pl><nom><bmm_p3> | BArawIya<n><m><sg><nom><bmm_p3> | BArawIya<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	भारतीय	BArawIya	भारतीय<n><m><sg><obl>	noun features agree	compatible	BArawIya<n><m><pl><nom><bmm_p3> | BArawIya<n><m><sg><nom><bmm_p3> | BArawIya<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	भाव	BAva	भाव<n><f><sg><nom>	noun features differ	conflict	BAva<n><m><pl><nom><bmm_p3> | BAva<n><m><sg><nom><bmm_p3> | BAva<n><m><sg><obl><bmm_p3>	gender+number | gender | gender+case	- | - | -
+bhojpuri	n	भाव	BAva	भाव<n><f><sg><obl>	noun features differ	conflict	BAva<n><m><pl><nom><bmm_p3> | BAva<n><m><sg><nom><bmm_p3> | BAva<n><m><sg><obl><bmm_p3>	gender+number+case | gender+case | gender	- | - | -
+bhojpuri	n	भाव	BAva	भाव<n><m><pl><nom>	noun features agree	compatible	BAva<n><m><pl><nom><bmm_p3> | BAva<n><m><sg><nom><bmm_p3> | BAva<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	भाव	BAva	भाव<n><m><sg><nom>	noun features agree	compatible	BAva<n><m><pl><nom><bmm_p3> | BAva<n><m><sg><nom><bmm_p3> | BAva<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	भाव	BAva	भाव<n><m><sg><obl>	noun features agree	compatible	BAva<n><m><pl><nom><bmm_p3> | BAva<n><m><sg><nom><bmm_p3> | BAva<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	मणि	maNi	मणि<n><f><sg><nom>	noun features agree	compatible	maNi<n><f><pl><nom><bmm_p3> | maNi<n><f><sg><nom><bmm_p3> | maNi<n><f><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	मणि	maNi	मणि<n><f><sg><obl>	noun features agree	compatible	maNi<n><f><pl><nom><bmm_p3> | maNi<n><f><sg><nom><bmm_p3> | maNi<n><f><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	मदद	maxaxa	मदद<n><f><sg><nom>	noun features agree	compatible	maxaxa<n><f><sg><nom><bmm_p3> | maxaxa<n><f><sg><obl><bmm_p3> | maxaxa<n><f><sg><obl><bmm_p3><bmm_emph>	- | case | case	- | - | -
+bhojpuri	n	मदद	maxaxa	मदद<n><f><sg><obl>	noun features agree	compatible	maxaxa<n><f><sg><nom><bmm_p3> | maxaxa<n><f><sg><obl><bmm_p3> | maxaxa<n><f><sg><obl><bmm_p3><bmm_emph>	case | - | -	- | - | -
+bhojpuri	n	मदद	maxaxa	मदद<n><m><pl><nom>	noun features differ	conflict	maxaxa<n><f><sg><nom><bmm_p3> | maxaxa<n><f><sg><obl><bmm_p3> | maxaxa<n><f><sg><obl><bmm_p3><bmm_emph>	gender+number | gender+number+case | gender+number+case	- | - | -
+bhojpuri	n	मदद	maxaxa	मदद<n><m><pl><obl>	noun features differ	conflict	maxaxa<n><f><sg><nom><bmm_p3> | maxaxa<n><f><sg><obl><bmm_p3> | maxaxa<n><f><sg><obl><bmm_p3><bmm_emph>	gender+number+case | gender+number | gender+number	- | - | -
+bhojpuri	n	मदद	maxaxa	मदद<n><m><sg><nom>	noun features differ	conflict	maxaxa<n><f><sg><nom><bmm_p3> | maxaxa<n><f><sg><obl><bmm_p3> | maxaxa<n><f><sg><obl><bmm_p3><bmm_emph>	gender | gender+case | gender+case	- | - | -
+bhojpuri	n	मदद	maxaxa	मदद<n><m><sg><obl>	noun features differ	conflict	maxaxa<n><f><sg><nom><bmm_p3> | maxaxa<n><f><sg><obl><bmm_p3> | maxaxa<n><f><sg><obl><bmm_p3><bmm_emph>	gender+case | gender | gender	- | - | -
+bhojpuri	n	महक	mahaka	महक<n><f><pl><nom>	noun features differ	conflict	mahaka<n><f><sg><nom><bmm_p3> | mahaka<n><f><sg><obl><bmm_p3> | mahaka<n><f><sg><obl><bmm_p3><bmm_emph>	number | number+case | number+case	- | - | -
+bhojpuri	n	महक	mahaka	महक<n><f><pl><obl>	noun features differ	conflict	mahaka<n><f><sg><nom><bmm_p3> | mahaka<n><f><sg><obl><bmm_p3> | mahaka<n><f><sg><obl><bmm_p3><bmm_emph>	number+case | number | number	- | - | -
+bhojpuri	n	महक	mahaka	महक<n><f><sg><nom>	noun features agree	compatible	mahaka<n><f><sg><nom><bmm_p3> | mahaka<n><f><sg><obl><bmm_p3> | mahaka<n><f><sg><obl><bmm_p3><bmm_emph>	- | case | case	- | - | -
+bhojpuri	n	महक	mahaka	महक<n><f><sg><obl>	noun features agree	compatible	mahaka<n><f><sg><nom><bmm_p3> | mahaka<n><f><sg><obl><bmm_p3> | mahaka<n><f><sg><obl><bmm_p3><bmm_emph>	case | - | -	- | - | -
+bhojpuri	n	महतारी	mahawArI	महतारी<n><f><sg><nom>	noun features agree	compatible	mahawArI<n><f><sg><nom><bmm_p3> | mahawArI<n><f><sg><obl><bmm_p3>	- | case	- | -
+bhojpuri	n	महतारी	mahawArI	महतारी<n><f><sg><obl>	noun features agree	compatible	mahawArI<n><f><sg><nom><bmm_p3> | mahawArI<n><f><sg><obl><bmm_p3>	case | -	- | -
+bhojpuri	n	मातृभूमि	mAwqBUmi	मातृभूमि<n><f><pl><nom>	noun features agree	compatible	mAwqBUmi<n><f><pl><nom><bmm_p3> | mAwqBUmi<n><f><sg><nom><bmm_p3> | mAwqBUmi<n><f><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	मातृभूमि	mAwqBUmi	मातृभूमि<n><f><pl><obl>	noun features differ	conflict	mAwqBUmi<n><f><pl><nom><bmm_p3> | mAwqBUmi<n><f><sg><nom><bmm_p3> | mAwqBUmi<n><f><sg><obl><bmm_p3>	case | number+case | number	- | - | -
+bhojpuri	n	मातृभूमि	mAwqBUmi	मातृभूमि<n><f><sg><nom>	noun features agree	compatible	mAwqBUmi<n><f><pl><nom><bmm_p3> | mAwqBUmi<n><f><sg><nom><bmm_p3> | mAwqBUmi<n><f><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	मातृभूमि	mAwqBUmi	मातृभूमि<n><f><sg><obl>	noun features agree	compatible	mAwqBUmi<n><f><pl><nom><bmm_p3> | mAwqBUmi<n><f><sg><nom><bmm_p3> | mAwqBUmi<n><f><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	मित्रता	miwrawA	मित्रता<n><f><sg><nom>	noun features agree	compatible	miwrawA<n><f><pl><nom><bmm_p3> | miwrawA<n><f><sg><nom><bmm_p3> | miwrawA<n><f><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	मित्रता	miwrawA	मित्रता<n><f><sg><obl>	noun features agree	compatible	miwrawA<n><f><pl><nom><bmm_p3> | miwrawA<n><f><sg><nom><bmm_p3> | miwrawA<n><f><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	राजा	rAjA	राजा<n><m><pl><nom>	noun features agree	compatible	rAjA<n><m><pl><nom><bmm_p3> | rAjA<n><m><sg><nom><bmm_p3> | rAjA<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	राजा	rAjA	राजा<n><m><sg><nom>	noun features agree	compatible	rAjA<n><m><pl><nom><bmm_p3> | rAjA<n><m><sg><nom><bmm_p3> | rAjA<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	राजा	rAjA	राजा<n><m><sg><obl>	noun features agree	compatible	rAjA<n><m><pl><nom><bmm_p3> | rAjA<n><m><sg><nom><bmm_p3> | rAjA<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	रात	rAwa	रात<n><f><sg><nom>	noun features agree	compatible	rAwa<n><f><pl><nom><bmm_p3> | rAwa<n><f><sg><nom><bmm_p3> | rAwa<n><f><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	रात	rAwa	रात<n><f><sg><obl>	noun features agree	compatible	rAwa<n><f><pl><nom><bmm_p3> | rAwa<n><f><sg><nom><bmm_p3> | rAwa<n><f><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	लइका	laikA	लइका<n><m><pl><nom>	noun features differ	conflict	laikA<n><m><sg><nom><bmm_p3> | laikA<n><m><sg><obl><bmm_p3>	number | number+case	- | -
+bhojpuri	n	लइका	laikA	लइका<n><m><sg><nom>	noun features agree	compatible	laikA<n><m><sg><nom><bmm_p3> | laikA<n><m><sg><obl><bmm_p3>	- | case	- | -
+bhojpuri	n	लइका	laikA	लइका<n><m><sg><obl>	noun features agree	compatible	laikA<n><m><sg><nom><bmm_p3> | laikA<n><m><sg><obl><bmm_p3>	case | -	- | -
+bhojpuri	n	लइकी	laikI	लइकी<n><f><sg><nom>	noun features agree	compatible	laikI<n><f><sg><nom><bmm_p3> | laikI<n><f><sg><obl><bmm_p3>	- | case	- | -
+bhojpuri	n	लइकी	laikI	लइकी<n><f><sg><obl>	noun features agree	compatible	laikI<n><f><sg><nom><bmm_p3> | laikI<n><f><sg><obl><bmm_p3>	case | -	- | -
+bhojpuri	n	संग्राम	saMgrAma	संग्राम<n><m><pl><nom>	noun features agree	compatible	saMgrAma<n><m><pl><nom><bmm_p3> | saMgrAma<n><m><sg><nom><bmm_p3> | saMgrAma<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	संग्राम	saMgrAma	संग्राम<n><m><pl><obl>	noun features differ	conflict	saMgrAma<n><m><pl><nom><bmm_p3> | saMgrAma<n><m><sg><nom><bmm_p3> | saMgrAma<n><m><sg><obl><bmm_p3>	case | number+case | number	- | - | -
+bhojpuri	n	संग्राम	saMgrAma	संग्राम<n><m><sg><nom>	noun features agree	compatible	saMgrAma<n><m><pl><nom><bmm_p3> | saMgrAma<n><m><sg><nom><bmm_p3> | saMgrAma<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	संग्राम	saMgrAma	संग्राम<n><m><sg><obl>	noun features agree	compatible	saMgrAma<n><m><pl><nom><bmm_p3> | saMgrAma<n><m><sg><nom><bmm_p3> | saMgrAma<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	संघर्ष	saMGarRa	संघर्ष<n><m><pl><nom>	noun features agree	compatible	saMGarRa<n><m><pl><nom><bmm_p3> | saMGarRa<n><m><sg><nom><bmm_p3> | saMGarRa<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	संघर्ष	saMGarRa	संघर्ष<n><m><pl><obl>	noun features differ	conflict	saMGarRa<n><m><pl><nom><bmm_p3> | saMGarRa<n><m><sg><nom><bmm_p3> | saMGarRa<n><m><sg><obl><bmm_p3>	case | number+case | number	- | - | -
+bhojpuri	n	संघर्ष	saMGarRa	संघर्ष<n><m><sg><nom>	noun features agree	compatible	saMGarRa<n><m><pl><nom><bmm_p3> | saMGarRa<n><m><sg><nom><bmm_p3> | saMGarRa<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	संघर्ष	saMGarRa	संघर्ष<n><m><sg><obl>	noun features agree	compatible	saMGarRa<n><m><pl><nom><bmm_p3> | saMGarRa<n><m><sg><nom><bmm_p3> | saMGarRa<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	संस्करण	saMskaraNa	संस्करण<n><m><pl><nom>	noun features agree	compatible	saMskaraNa<n><m><pl><nom><bmm_p3> | saMskaraNa<n><m><sg><nom><bmm_p3> | saMskaraNa<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	संस्करण	saMskaraNa	संस्करण<n><m><sg><nom>	noun features agree	compatible	saMskaraNa<n><m><pl><nom><bmm_p3> | saMskaraNa<n><m><sg><nom><bmm_p3> | saMskaraNa<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	संस्करण	saMskaraNa	संस्करण<n><m><sg><obl>	noun features agree	compatible	saMskaraNa<n><m><pl><nom><bmm_p3> | saMskaraNa<n><m><sg><nom><bmm_p3> | saMskaraNa<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	संस्कृति	saMskqwi	संस्कृति<n><f><sg><nom>	noun features agree	compatible	saMskqwi<n><f><pl><nom><bmm_p3> | saMskqwi<n><f><sg><nom><bmm_p3> | saMskqwi<n><f><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	संस्कृति	saMskqwi	संस्कृति<n><f><sg><obl>	noun features agree	compatible	saMskqwi<n><f><pl><nom><bmm_p3> | saMskqwi<n><f><sg><nom><bmm_p3> | saMskqwi<n><f><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	adj	सत्तरवाँ	sawwaravAz	सत्तरवाँ<adj><m><sg><nom>	coarse match	underspecified	sawwaravAz<adj><m>	-	number+case
+bhojpuri	adj	सत्तरहवाँ	sawwarahavAz	सत्तरहवाँ<adj><m><sg><nom>	coarse match	underspecified	sawwarahavAz<adj><m>	-	number+case
+bhojpuri	n	सत्ता	sawwA	सत्ता<n><f><pl><nom>	noun features agree	compatible	sawwA<n><f><pl><nom><bmm_p3> | sawwA<n><f><sg><nom><bmm_p3> | sawwA<n><f><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	सत्ता	sawwA	सत्ता<n><f><pl><obl>	noun features differ	conflict	sawwA<n><f><pl><nom><bmm_p3> | sawwA<n><f><sg><nom><bmm_p3> | sawwA<n><f><sg><obl><bmm_p3>	case | number+case | number	- | - | -
+bhojpuri	n	सत्ता	sawwA	सत्ता<n><f><sg><nom>	noun features agree	compatible	sawwA<n><f><pl><nom><bmm_p3> | sawwA<n><f><sg><nom><bmm_p3> | sawwA<n><f><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	सत्ता	sawwA	सत्ता<n><f><sg><obl>	noun features agree	compatible	sawwA<n><f><pl><nom><bmm_p3> | sawwA<n><f><sg><nom><bmm_p3> | sawwA<n><f><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	सन्	san	सन्<n><m><pl><nom>	noun features agree	compatible	san<n><m><pl><nom><bmm_p3> | san<n><m><pl><obl><bmm_p3> | san<n><m><sg><nom><bmm_p3> | san<n><m><sg><obl><bmm_p3>	- | case | number | number+case	- | - | - | -
+bhojpuri	n	सन्	san	सन्<n><m><sg><nom>	noun features agree	compatible	san<n><m><pl><nom><bmm_p3> | san<n><m><pl><obl><bmm_p3> | san<n><m><sg><nom><bmm_p3> | san<n><m><sg><obl><bmm_p3>	number | number+case | - | case	- | - | - | -
+bhojpuri	n	सन्	san	सन्<n><m><sg><obl>	noun features agree	compatible	san<n><m><pl><nom><bmm_p3> | san<n><m><pl><obl><bmm_p3> | san<n><m><sg><nom><bmm_p3> | san<n><m><sg><obl><bmm_p3>	number+case | number | case | -	- | - | - | -
+bhojpuri	n	सन्दर्भ	sanxarBa	सन्दर्भ<n><m><pl><nom>	noun features agree	compatible	sanxarBa<n><m><pl><nom><bmm_p3> | sanxarBa<n><m><sg><nom><bmm_p3> | sanxarBa<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	सन्दर्भ	sanxarBa	सन्दर्भ<n><m><sg><nom>	noun features agree	compatible	sanxarBa<n><m><pl><nom><bmm_p3> | sanxarBa<n><m><sg><nom><bmm_p3> | sanxarBa<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	सन्दर्भ	sanxarBa	सन्दर्भ<n><m><sg><obl>	noun features agree	compatible	sanxarBa<n><m><pl><nom><bmm_p3> | sanxarBa<n><m><sg><nom><bmm_p3> | sanxarBa<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	सफलता	saPalawA	सफलता<n><f><pl><nom>	noun features agree	compatible	saPalawA<n><f><pl><nom><bmm_p3> | saPalawA<n><f><sg><nom><bmm_p3> | saPalawA<n><f><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	सफलता	saPalawA	सफलता<n><f><pl><obl>	noun features differ	conflict	saPalawA<n><f><pl><nom><bmm_p3> | saPalawA<n><f><sg><nom><bmm_p3> | saPalawA<n><f><sg><obl><bmm_p3>	case | number+case | number	- | - | -
+bhojpuri	n	सफलता	saPalawA	सफलता<n><f><sg><nom>	noun features agree	compatible	saPalawA<n><f><pl><nom><bmm_p3> | saPalawA<n><f><sg><nom><bmm_p3> | saPalawA<n><f><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	सफलता	saPalawA	सफलता<n><f><sg><obl>	noun features agree	compatible	saPalawA<n><f><pl><nom><bmm_p3> | saPalawA<n><f><sg><nom><bmm_p3> | saPalawA<n><f><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	समझ	samaJa	समझ<n><m><pl><nom>	noun features differ	conflict	samaJa<n><f><sg><nom><bmm_p3> | samaJa<n><f><sg><obl><bmm_p3> | samaJa<n><f><sg><obl><bmm_p3><bmm_emph>	gender+number | gender+number+case | gender+number+case	- | - | -
+bhojpuri	n	समझ	samaJa	समझ<n><m><pl><obl>	noun features differ	conflict	samaJa<n><f><sg><nom><bmm_p3> | samaJa<n><f><sg><obl><bmm_p3> | samaJa<n><f><sg><obl><bmm_p3><bmm_emph>	gender+number+case | gender+number | gender+number	- | - | -
+bhojpuri	n	समझ	samaJa	समझ<n><m><sg><nom>	noun features differ	conflict	samaJa<n><f><sg><nom><bmm_p3> | samaJa<n><f><sg><obl><bmm_p3> | samaJa<n><f><sg><obl><bmm_p3><bmm_emph>	gender | gender+case | gender+case	- | - | -
+bhojpuri	n	समझ	samaJa	समझ<n><m><sg><obl>	noun features differ	conflict	samaJa<n><f><sg><nom><bmm_p3> | samaJa<n><f><sg><obl><bmm_p3> | samaJa<n><f><sg><obl><bmm_p3><bmm_emph>	gender+case | gender | gender	- | - | -
+bhojpuri	n	समिति	samiwi	समिति<n><f><sg><nom>	noun features agree	compatible	samiwi<n><f><pl><nom><bmm_p3> | samiwi<n><f><sg><nom><bmm_p3> | samiwi<n><f><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	समिति	samiwi	समिति<n><f><sg><obl>	noun features agree	compatible	samiwi<n><f><pl><nom><bmm_p3> | samiwi<n><f><sg><nom><bmm_p3> | samiwi<n><f><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	सवाल	savAla	सवाल<n><m><pl><nom>	noun features agree	compatible	savAla<n><m><pl><nom><bmm_p3> | savAla<n><m><sg><nom><bmm_p3> | savAla<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	सवाल	savAla	सवाल<n><m><sg><nom>	noun features agree	compatible	savAla<n><m><pl><nom><bmm_p3> | savAla<n><m><sg><nom><bmm_p3> | savAla<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	सवाल	savAla	सवाल<n><m><sg><obl>	noun features agree	compatible	savAla<n><m><pl><nom><bmm_p3> | savAla<n><m><sg><nom><bmm_p3> | savAla<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	सहानुभूति	sahAnuBUwi	सहानुभूति<n><f><pl><nom>	noun features agree	compatible	sahAnuBUwi<n><f><pl><nom><bmm_p3> | sahAnuBUwi<n><f><sg><nom><bmm_p3> | sahAnuBUwi<n><f><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	सहानुभूति	sahAnuBUwi	सहानुभूति<n><f><pl><obl>	noun features differ	conflict	sahAnuBUwi<n><f><pl><nom><bmm_p3> | sahAnuBUwi<n><f><sg><nom><bmm_p3> | sahAnuBUwi<n><f><sg><obl><bmm_p3>	case | number+case | number	- | - | -
+bhojpuri	n	सहानुभूति	sahAnuBUwi	सहानुभूति<n><f><sg><nom>	noun features agree	compatible	sahAnuBUwi<n><f><pl><nom><bmm_p3> | sahAnuBUwi<n><f><sg><nom><bmm_p3> | sahAnuBUwi<n><f><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	सहानुभूति	sahAnuBUwi	सहानुभूति<n><f><sg><obl>	noun features agree	compatible	sahAnuBUwi<n><f><pl><nom><bmm_p3> | sahAnuBUwi<n><f><sg><nom><bmm_p3> | sahAnuBUwi<n><f><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	साँस	sAzsa	साँस<n><f><sg><nom>	noun features agree	compatible	sAzsa<n><f><sg><nom><bmm_p3> | sAzsa<n><f><sg><obl><bmm_p3> | sAzsa<n><f><sg><obl><bmm_p3><bmm_emph>	- | case | case	- | - | -
+bhojpuri	n	साँस	sAzsa	साँस<n><f><sg><obl>	noun features agree	compatible	sAzsa<n><f><sg><nom><bmm_p3> | sAzsa<n><f><sg><obl><bmm_p3> | sAzsa<n><f><sg><obl><bmm_p3><bmm_emph>	case | - | -	- | - | -
+bhojpuri	adj	साठवाँ	sATavAz	साठवाँ<adj><m><sg><nom>	coarse match	underspecified	sATavAz<adj><m>	-	number+case
+bhojpuri	n	सार	sAra	सार<n><m><pl><nom>	noun features agree	compatible	sAra<n><m><pl><nom><bmm_p3> | sAra<n><m><sg><nom><bmm_p3> | sAra<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	सार	sAra	सार<n><m><pl><obl>	noun features differ	conflict	sAra<n><m><pl><nom><bmm_p3> | sAra<n><m><sg><nom><bmm_p3> | sAra<n><m><sg><obl><bmm_p3>	case | number+case | number	- | - | -
+bhojpuri	n	सार	sAra	सार<n><m><sg><nom>	noun features agree	compatible	sAra<n><m><pl><nom><bmm_p3> | sAra<n><m><sg><nom><bmm_p3> | sAra<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	सार	sAra	सार<n><m><sg><obl>	noun features agree	compatible	sAra<n><m><pl><nom><bmm_p3> | sAra<n><m><sg><nom><bmm_p3> | sAra<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	साल	sAla	साल<n><m><pl><nom>	noun features agree	compatible	sAla<n><f><sg><nom><bmm_p3> | sAla<n><f><sg><obl><bmm_p3> | sAla<n><f><sg><obl><bmm_p3><bmm_emph> | sAla<n><m><pl><nom><bmm_p3> | sAla<n><m><sg><nom><bmm_p3> | sAla<n><m><sg><obl><bmm_p3>	gender+number | gender+number+case | gender+number+case | - | number | number+case	- | - | - | - | - | -
+bhojpuri	n	साल	sAla	साल<n><m><sg><nom>	noun features agree	compatible	sAla<n><f><sg><nom><bmm_p3> | sAla<n><f><sg><obl><bmm_p3> | sAla<n><f><sg><obl><bmm_p3><bmm_emph> | sAla<n><m><pl><nom><bmm_p3> | sAla<n><m><sg><nom><bmm_p3> | sAla<n><m><sg><obl><bmm_p3>	gender | gender+case | gender+case | number | - | case	- | - | - | - | - | -
+bhojpuri	n	साल	sAla	साल<n><m><sg><obl>	noun features agree	compatible	sAla<n><f><sg><nom><bmm_p3> | sAla<n><f><sg><obl><bmm_p3> | sAla<n><f><sg><obl><bmm_p3><bmm_emph> | sAla<n><m><pl><nom><bmm_p3> | sAla<n><m><sg><nom><bmm_p3> | sAla<n><m><sg><obl><bmm_p3>	gender+case | gender | gender | number+case | case | -	- | - | - | - | - | -
+bhojpuri	n	सिंह	siMha	सिंह<n><m><pl><nom>	noun features agree	compatible	siMha<n><m><pl><nom><bmm_p3> | siMha<n><m><sg><nom><bmm_p3> | siMha<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	सिंह	siMha	सिंह<n><m><sg><nom>	noun features agree	compatible	siMha<n><m><pl><nom><bmm_p3> | siMha<n><m><sg><nom><bmm_p3> | siMha<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	सिंह	siMha	सिंह<n><m><sg><obl>	noun features agree	compatible	siMha<n><m><pl><nom><bmm_p3> | siMha<n><m><sg><nom><bmm_p3> | siMha<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	सिंहासन	siMhAsana	सिंहासन<n><m><pl><nom>	noun features agree	compatible	siMhAsana<n><m><pl><nom><bmm_p3> | siMhAsana<n><m><sg><nom><bmm_p3> | siMhAsana<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	सिंहासन	siMhAsana	सिंहासन<n><m><sg><nom>	noun features agree	compatible	siMhAsana<n><m><pl><nom><bmm_p3> | siMhAsana<n><m><sg><nom><bmm_p3> | siMhAsana<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	सिंहासन	siMhAsana	सिंहासन<n><m><sg><obl>	noun features agree	compatible	siMhAsana<n><m><pl><nom><bmm_p3> | siMhAsana<n><m><sg><nom><bmm_p3> | siMhAsana<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	सीख	sIKa	सीख<n><f><sg><nom>	noun features agree	compatible	sIKa<n><f><sg><nom><bmm_p3> | sIKa<n><f><sg><obl><bmm_p3> | sIKa<n><f><sg><obl><bmm_p3><bmm_emph>	- | case | case	- | - | -
+bhojpuri	n	सीख	sIKa	सीख<n><f><sg><obl>	noun features agree	compatible	sIKa<n><f><sg><nom><bmm_p3> | sIKa<n><f><sg><obl><bmm_p3> | sIKa<n><f><sg><obl><bmm_p3><bmm_emph>	case | - | -	- | - | -
+bhojpuri	adj	सुंदर	suMxara	सुंदर<adj><f><pl><nom>	coarse match	underspecified	suMxara<adj>	-	gender+number+case
+bhojpuri	adj	सुंदर	suMxara	सुंदर<adj><f><pl><obl>	coarse match	underspecified	suMxara<adj>	-	gender+number+case
+bhojpuri	adj	सुंदर	suMxara	सुंदर<adj><f><sg><nom>	coarse match	underspecified	suMxara<adj>	-	gender+number+case
+bhojpuri	adj	सुंदर	suMxara	सुंदर<adj><f><sg><obl>	coarse match	underspecified	suMxara<adj>	-	gender+number+case
+bhojpuri	adj	सुंदर	suMxara	सुंदर<adj><m><pl><nom>	coarse match	underspecified	suMxara<adj>	-	gender+number+case
+bhojpuri	adj	सुंदर	suMxara	सुंदर<adj><m><pl><obl>	coarse match	underspecified	suMxara<adj>	-	gender+number+case
+bhojpuri	adj	सुंदर	suMxara	सुंदर<adj><m><sg><nom>	coarse match	underspecified	suMxara<adj>	-	gender+number+case
+bhojpuri	adj	सुंदर	suMxara	सुंदर<adj><m><sg><obl>	coarse match	underspecified	suMxara<adj>	-	gender+number+case
+bhojpuri	n	सुझाव	suJAva	सुझाव<n><m><pl><nom>	noun features agree	compatible	suJAva<n><m><pl><nom><bmm_p3> | suJAva<n><m><sg><nom><bmm_p3> | suJAva<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	सुझाव	suJAva	सुझाव<n><m><sg><nom>	noun features agree	compatible	suJAva<n><m><pl><nom><bmm_p3> | suJAva<n><m><sg><nom><bmm_p3> | suJAva<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	सुझाव	suJAva	सुझाव<n><m><sg><obl>	noun features agree	compatible	suJAva<n><m><pl><nom><bmm_p3> | suJAva<n><m><sg><nom><bmm_p3> | suJAva<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	सुरक्षा	surakRA	सुरक्षा<n><f><pl><nom>	noun features agree	compatible	surakRA<n><f><pl><nom><bmm_p3> | surakRA<n><f><sg><nom><bmm_p3> | surakRA<n><f><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	सुरक्षा	surakRA	सुरक्षा<n><f><pl><obl>	noun features differ	conflict	surakRA<n><f><pl><nom><bmm_p3> | surakRA<n><f><sg><nom><bmm_p3> | surakRA<n><f><sg><obl><bmm_p3>	case | number+case | number	- | - | -
+bhojpuri	n	सुरक्षा	surakRA	सुरक्षा<n><f><sg><nom>	noun features agree	compatible	surakRA<n><f><pl><nom><bmm_p3> | surakRA<n><f><sg><nom><bmm_p3> | surakRA<n><f><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	सुरक्षा	surakRA	सुरक्षा<n><f><sg><obl>	noun features agree	compatible	surakRA<n><f><pl><nom><bmm_p3> | surakRA<n><f><sg><nom><bmm_p3> | surakRA<n><f><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	सूअर	sUara	सूअर<n><m><pl><nom>	noun features agree	compatible	sUara<n><f><sg><nom><bmm_p3> | sUara<n><f><sg><obl><bmm_p3> | sUara<n><f><sg><obl><bmm_p3><bmm_emph> | sUara<n><m><pl><nom><bmm_p3> | sUara<n><m><sg><nom><bmm_p3> | sUara<n><m><sg><obl><bmm_p3>	gender+number | gender+number+case | gender+number+case | - | number | number+case	- | - | - | - | - | -
+bhojpuri	n	सूअर	sUara	सूअर<n><m><sg><nom>	noun features agree	compatible	sUara<n><f><sg><nom><bmm_p3> | sUara<n><f><sg><obl><bmm_p3> | sUara<n><f><sg><obl><bmm_p3><bmm_emph> | sUara<n><m><pl><nom><bmm_p3> | sUara<n><m><sg><nom><bmm_p3> | sUara<n><m><sg><obl><bmm_p3>	gender | gender+case | gender+case | number | - | case	- | - | - | - | - | -
+bhojpuri	n	सूअर	sUara	सूअर<n><m><sg><obl>	noun features agree	compatible	sUara<n><f><sg><nom><bmm_p3> | sUara<n><f><sg><obl><bmm_p3> | sUara<n><f><sg><obl><bmm_p3><bmm_emph> | sUara<n><m><pl><nom><bmm_p3> | sUara<n><m><sg><nom><bmm_p3> | sUara<n><m><sg><obl><bmm_p3>	gender+case | gender | gender | number+case | case | -	- | - | - | - | - | -
+bhojpuri	n	सूचना	sUcanA	सूचना<n><f><pl><nom>	noun features agree	compatible	sUcanA<n><f><pl><nom><bmm_p3> | sUcanA<n><f><sg><nom><bmm_p3> | sUcanA<n><f><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	सूचना	sUcanA	सूचना<n><f><pl><obl>	noun features differ	conflict	sUcanA<n><f><pl><nom><bmm_p3> | sUcanA<n><f><sg><nom><bmm_p3> | sUcanA<n><f><sg><obl><bmm_p3>	case | number+case | number	- | - | -
+bhojpuri	n	सूचना	sUcanA	सूचना<n><f><sg><nom>	noun features agree	compatible	sUcanA<n><f><pl><nom><bmm_p3> | sUcanA<n><f><sg><nom><bmm_p3> | sUcanA<n><f><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	सूचना	sUcanA	सूचना<n><f><sg><obl>	noun features agree	compatible	sUcanA<n><f><pl><nom><bmm_p3> | sUcanA<n><f><sg><nom><bmm_p3> | sUcanA<n><f><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	सूची	sUcI	सूची<n><f><sg><nom>	noun features agree	compatible	sUcI<n><f><sg><nom><bmm_p3> | sUcI<n><f><sg><obl><bmm_p3>	- | case	- | -
+bhojpuri	n	सूची	sUcI	सूची<n><f><sg><obl>	noun features agree	compatible	sUcI<n><f><sg><nom><bmm_p3> | sUcI<n><f><sg><obl><bmm_p3>	case | -	- | -
+bhojpuri	n	सेना	senA	सेना<n><f><sg><nom>	noun features agree	compatible	senA<n><f><pl><nom><bmm_p3> | senA<n><f><sg><nom><bmm_p3> | senA<n><f><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	सेना	senA	सेना<n><f><sg><obl>	noun features agree	compatible	senA<n><f><pl><nom><bmm_p3> | senA<n><f><sg><nom><bmm_p3> | senA<n><f><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	सेनापति	senApawi	सेनापति<n><m><pl><nom>	noun features agree	compatible	senApawi<n><m><pl><nom><bmm_p3> | senApawi<n><m><sg><nom><bmm_p3> | senApawi<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	सेनापति	senApawi	सेनापति<n><m><sg><nom>	noun features agree	compatible	senApawi<n><m><pl><nom><bmm_p3> | senApawi<n><m><sg><nom><bmm_p3> | senApawi<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	सेनापति	senApawi	सेनापति<n><m><sg><obl>	noun features agree	compatible	senApawi<n><m><pl><nom><bmm_p3> | senApawi<n><m><sg><nom><bmm_p3> | senApawi<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	adj	सोलहवाँ	solahavAz	सोलहवाँ<adj><m><sg><nom>	coarse match	underspecified	solahavAz<adj><m>	-	number+case
+bhojpuri	n	सौभाग्य	sOBAgya	सौभाग्य<n><m><pl><nom>	noun features agree	compatible	sOBAgya<n><m><pl><nom><bmm_p3> | sOBAgya<n><m><sg><nom><bmm_p3> | sOBAgya<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	सौभाग्य	sOBAgya	सौभाग्य<n><m><sg><nom>	noun features agree	compatible	sOBAgya<n><m><pl><nom><bmm_p3> | sOBAgya<n><m><sg><nom><bmm_p3> | sOBAgya<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	सौभाग्य	sOBAgya	सौभाग्य<n><m><sg><obl>	noun features agree	compatible	sOBAgya<n><m><pl><nom><bmm_p3> | sOBAgya<n><m><sg><nom><bmm_p3> | sOBAgya<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	स्थल	sWala	स्थल<n><m><pl><nom>	noun features agree	compatible	sWala<n><m><pl><nom><bmm_p3> | sWala<n><m><sg><nom><bmm_p3> | sWala<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	स्थल	sWala	स्थल<n><m><sg><nom>	noun features agree	compatible	sWala<n><m><pl><nom><bmm_p3> | sWala<n><m><sg><nom><bmm_p3> | sWala<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	स्थल	sWala	स्थल<n><m><sg><obl>	noun features agree	compatible	sWala<n><m><pl><nom><bmm_p3> | sWala<n><m><sg><nom><bmm_p3> | sWala<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	स्वतंत्रता	svawaMwrawA	स्वतंत्रता<n><f><pl><nom>	noun features agree	compatible	svawaMwrawA<n><f><pl><nom><bmm_p3> | svawaMwrawA<n><f><sg><nom><bmm_p3> | svawaMwrawA<n><f><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	स्वतंत्रता	svawaMwrawA	स्वतंत्रता<n><f><pl><obl>	noun features differ	conflict	svawaMwrawA<n><f><pl><nom><bmm_p3> | svawaMwrawA<n><f><sg><nom><bmm_p3> | svawaMwrawA<n><f><sg><obl><bmm_p3>	case | number+case | number	- | - | -
+bhojpuri	n	स्वतंत्रता	svawaMwrawA	स्वतंत्रता<n><f><sg><nom>	noun features agree	compatible	svawaMwrawA<n><f><pl><nom><bmm_p3> | svawaMwrawA<n><f><sg><nom><bmm_p3> | svawaMwrawA<n><f><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	स्वतंत्रता	svawaMwrawA	स्वतंत्रता<n><f><sg><obl>	noun features agree	compatible	svawaMwrawA<n><f><pl><nom><bmm_p3> | svawaMwrawA<n><f><sg><nom><bmm_p3> | svawaMwrawA<n><f><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	स्वतंत्रता	svawaMwrawA	स्वतंत्रता<n><m><sg><nom>	noun features differ	conflict	svawaMwrawA<n><f><pl><nom><bmm_p3> | svawaMwrawA<n><f><sg><nom><bmm_p3> | svawaMwrawA<n><f><sg><obl><bmm_p3>	gender+number | gender | gender+case	- | - | -
+bhojpuri	n	स्वतंत्रते	svawaMwrawe	स्वतंत्रता<n><m><pl><nom>	noun features differ	conflict	svawaMwrawA<n><f><pl><nom><bmm_p3><bmm_emph> | svawaMwrawA<n><f><sg><nom><bmm_p3><bmm_emph> | svawaMwrawA<n><f><sg><obl><bmm_p3><bmm_emph>	gender | gender+number | gender+number+case	- | - | -
+bhojpuri	n	स्वतंत्रते	svawaMwrawe	स्वतंत्रता<n><m><sg><obl>	noun features differ	conflict	svawaMwrawA<n><f><pl><nom><bmm_p3><bmm_emph> | svawaMwrawA<n><f><sg><nom><bmm_p3><bmm_emph> | svawaMwrawA<n><f><sg><obl><bmm_p3><bmm_emph>	gender+number+case | gender+case | gender	- | - | -
+bhojpuri	n	स्वयं	svayaM	स्वयं<n><f><pl><nom>	noun features differ	conflict	svayaM<n><m><pl><nom><bmm_p3> | svayaM<n><m><sg><nom><bmm_p3> | svayaM<n><m><sg><obl><bmm_p3>	gender | gender+number | gender+number+case	- | - | -
+bhojpuri	n	स्वयं	svayaM	स्वयं<n><f><pl><obl>	noun features differ	conflict	svayaM<n><m><pl><nom><bmm_p3> | svayaM<n><m><sg><nom><bmm_p3> | svayaM<n><m><sg><obl><bmm_p3>	gender+case | gender+number+case | gender+number	- | - | -
+bhojpuri	n	स्वयं	svayaM	स्वयं<n><f><sg><nom>	noun features differ	conflict	svayaM<n><m><pl><nom><bmm_p3> | svayaM<n><m><sg><nom><bmm_p3> | svayaM<n><m><sg><obl><bmm_p3>	gender+number | gender | gender+case	- | - | -
+bhojpuri	n	स्वयं	svayaM	स्वयं<n><f><sg><obl>	noun features differ	conflict	svayaM<n><m><pl><nom><bmm_p3> | svayaM<n><m><sg><nom><bmm_p3> | svayaM<n><m><sg><obl><bmm_p3>	gender+number+case | gender+case | gender	- | - | -
+bhojpuri	n	स्वातंत्र्य	svAwaMwrya	स्वातंत्र्य<n><m><pl><nom>	noun features agree	compatible	svAwaMwrya<n><m><pl><nom><bmm_p3> | svAwaMwrya<n><m><sg><nom><bmm_p3> | svAwaMwrya<n><m><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	स्वातंत्र्य	svAwaMwrya	स्वातंत्र्य<n><m><sg><nom>	noun features agree	compatible	svAwaMwrya<n><m><pl><nom><bmm_p3> | svAwaMwrya<n><m><sg><nom><bmm_p3> | svAwaMwrya<n><m><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	स्वातंत्र्य	svAwaMwrya	स्वातंत्र्य<n><m><sg><obl>	noun features agree	compatible	svAwaMwrya<n><m><pl><nom><bmm_p3> | svAwaMwrya<n><m><sg><nom><bmm_p3> | svAwaMwrya<n><m><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	adj	हर	hara	हर<adj><f><pl><nom>	coarse match	underspecified	hara<adj>	-	gender+number+case
+bhojpuri	adj	हर	hara	हर<adj><f><pl><obl>	coarse match	underspecified	hara<adj>	-	gender+number+case
+bhojpuri	adj	हर	hara	हर<adj><f><sg><nom>	coarse match	underspecified	hara<adj>	-	gender+number+case
+bhojpuri	adj	हर	hara	हर<adj><f><sg><obl>	coarse match	underspecified	hara<adj>	-	gender+number+case
+bhojpuri	adj	हर	hara	हर<adj><m><pl><nom>	coarse match	underspecified	hara<adj>	-	gender+number+case
+bhojpuri	adj	हर	hara	हर<adj><m><pl><obl>	coarse match	underspecified	hara<adj>	-	gender+number+case
+bhojpuri	adj	हर	hara	हर<adj><m><sg><nom>	coarse match	underspecified	hara<adj>	-	gender+number+case
+bhojpuri	adj	हर	hara	हर<adj><m><sg><obl>	coarse match	underspecified	hara<adj>	-	gender+number+case
+bhojpuri	n	हार	hAra	हार<n><f><pl><nom>	noun features agree	compatible	hAra<n><f><pl><nom><bmm_p3> | hAra<n><f><sg><nom><bmm_p3> | hAra<n><f><sg><obl><bmm_p3>	- | number | number+case	- | - | -
+bhojpuri	n	हार	hAra	हार<n><f><pl><obl>	noun features differ	conflict	hAra<n><f><pl><nom><bmm_p3> | hAra<n><f><sg><nom><bmm_p3> | hAra<n><f><sg><obl><bmm_p3>	case | number+case | number	- | - | -
+bhojpuri	n	हार	hAra	हार<n><f><sg><nom>	noun features agree	compatible	hAra<n><f><pl><nom><bmm_p3> | hAra<n><f><sg><nom><bmm_p3> | hAra<n><f><sg><obl><bmm_p3>	number | - | case	- | - | -
+bhojpuri	n	हार	hAra	हार<n><f><sg><obl>	noun features agree	compatible	hAra<n><f><pl><nom><bmm_p3> | hAra<n><f><sg><nom><bmm_p3> | hAra<n><f><sg><obl><bmm_p3>	number+case | case | -	- | - | -
+bhojpuri	n	हालचाल	hAlacAla	हालचाल<n><m><pl><nom>	noun features differ	conflict	hAlacAla<n><f><pl><nom><bmm_p3> | hAlacAla<n><f><sg><nom><bmm_p3> | hAlacAla<n><f><sg><obl><bmm_p3>	gender | gender+number | gender+number+case	- | - | -
+bhojpuri	n	हालचाल	hAlacAla	हालचाल<n><m><sg><nom>	noun features differ	conflict	hAlacAla<n><f><pl><nom><bmm_p3> | hAlacAla<n><f><sg><nom><bmm_p3> | hAlacAla<n><f><sg><obl><bmm_p3>	gender+number | gender | gender+case	- | - | -
+bhojpuri	n	हालचाल	hAlacAla	हालचाल<n><m><sg><obl>	noun features differ	conflict	hAlacAla<n><f><pl><nom><bmm_p3> | hAlacAla<n><f><sg><nom><bmm_p3> | hAlacAla<n><f><sg><obl><bmm_p3>	gender+number+case | gender+case | gender	- | - | -
+magahi	n	अकादमी	akAxamI	akādmī<n><nom>	noun features agree	compatible	akAxamI<n><f><sg><nom><bmm_p3> | akAxamI<n><f><sg><obl><bmm_p3>	- | case	- | -
+magahi	n	अकादमी	akAxamI	akādmī<n><obl>	noun features agree	compatible	akAxamI<n><f><sg><nom><bmm_p3> | akAxamI<n><f><sg><obl><bmm_p3>	case | -	- | -
+magahi	adj	अलग	alaga	alag<adj>	coarse match	POS only	alaga<adj>	-	-
+magahi	n	अवाज	avAja	awāj<n><nom>	noun features agree	compatible	avAja<n><f><sg><nom><bmm_p3> | avAja<n><f><sg><obl><bmm_p3>	- | case	- | -
+magahi	n	अवाजन	avAjana	awāj<n><nom><pl>	noun features agree	compatible	avAja<n><f><pl><nom><bmm_p3> | avAja<n><f><pl><obl><bmm_p3>	- | case	- | -
+magahi	n	अवाजे	avAje	awāj<n><obl>	noun features agree	compatible	avAja<n><f><sg><nom><bmm_p3><bmm_emph> | avAja<n><f><sg><obl><bmm_p3><bmm_emph>	case | -	- | -
+magahi	n	आँख	AzKa	āṃkh<n><nom>	noun features agree	compatible	AzKa<n><f><pl><nom><bmm_p3> | AzKa<n><f><sg><nom><bmm_p3> | AzKa<n><f><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	आँखन	AzKana	āṃkh<n><nom><pl>	noun features differ	conflict	AzKa<n><f><pl><obl><bmm_p3>	case	-
+magahi	n	आँखे	AzKe	āṃkh<n><obl>	noun features agree	compatible	AzKa<n><f><pl><nom><bmm_p3><bmm_emph> | AzKa<n><f><sg><nom><bmm_p3><bmm_emph> | AzKa<n><f><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	आंख	AMKa	āṃkh<n><nom>	noun features agree	compatible	AMKa<n><f><pl><nom><bmm_p3> | AMKa<n><f><sg><nom><bmm_p3> | AMKa<n><f><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	आंखन	AMKana	āṃkh<n><nom><pl>	noun features differ	conflict	AMKa<n><f><pl><obl><bmm_p3>	case	-
+magahi	n	आंखे	AMKe	āṃkh<n><obl>	noun features agree	compatible	AMKa<n><f><pl><nom><bmm_p3><bmm_emph> | AMKa<n><f><sg><nom><bmm_p3><bmm_emph> | AMKa<n><f><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	आग	Aga	āg<n><nom>	noun features agree	compatible	Aga<n><f><pl><nom><bmm_p3> | Aga<n><f><sg><nom><bmm_p3> | Aga<n><f><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	आगन	Agana	āg<n><nom><pl>	noun features differ	conflict	Aga<n><f><pl><obl><bmm_p3>	case	-
+magahi	n	आगे	Age	āg<n><obl>	noun features agree	compatible	Aga<n><f><pl><nom><bmm_p3><bmm_emph> | Aga<n><f><sg><nom><bmm_p3><bmm_emph> | Aga<n><f><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	आदमी	AxamI	ādmī<n><nom>	noun features agree	compatible	AxamI<n><m><pl><nom><bmm_p3> | AxamI<n><m><sg><nom><bmm_p3> | AxamI<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	आदमी	AxamI	ādmī<n><obl>	noun features agree	compatible	AxamI<n><m><pl><nom><bmm_p3> | AxamI<n><m><sg><nom><bmm_p3> | AxamI<n><m><sg><obl><bmm_p3>	case | case | -	- | - | -
+magahi	n	आयल	Ayala	āyal<n><nom>	noun features agree	compatible	Ayala<n><m><pl><nom><bmm_p3> | Ayala<n><m><sg><nom><bmm_p3> | Ayala<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	आयलन	Ayalana	āyal<n><nom><pl>	noun features differ	conflict	Ayala<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	आयले	Ayale	āyal<n><obl>	noun features agree	compatible	Ayala<n><m><pl><nom><bmm_p3><bmm_emph> | Ayala<n><m><sg><nom><bmm_p3><bmm_emph> | Ayala<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	आवाज	AvAja	āwāj<n><nom>	noun features agree	compatible	AvAja<n><f><sg><nom><bmm_p3> | AvAja<n><f><sg><obl><bmm_p3>	- | case	- | -
+magahi	n	आवाजन	AvAjana	āwāj<n><nom><pl>	noun features agree	compatible	AvAja<n><f><pl><nom><bmm_p3> | AvAja<n><f><pl><obl><bmm_p3>	- | case	- | -
+magahi	n	आवाजे	AvAje	āwāj<n><obl>	noun features agree	compatible	AvAja<n><f><sg><nom><bmm_p3><bmm_emph> | AvAja<n><f><sg><obl><bmm_p3><bmm_emph>	case | -	- | -
+magahi	n	आशा	ASA	āśā<n><nom>	noun features agree	compatible	ASA<n><f><pl><nom><bmm_p3> | ASA<n><f><sg><nom><bmm_p3> | ASA<n><f><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	आशा	ASA	āśā<n><obl>	noun features agree	compatible	ASA<n><f><pl><nom><bmm_p3> | ASA<n><f><sg><nom><bmm_p3> | ASA<n><f><sg><obl><bmm_p3>	case | case | -	- | - | -
+magahi	adj	एक	eka	ek<adj>	coarse match	POS only	eka<adj>	-	-
+magahi	n	औरत	Orawa	aurat<n><nom>	noun features agree	compatible	Orawa<n><f><sg><nom><bmm_p3> | Orawa<n><f><sg><obl><bmm_p3>	- | case	- | -
+magahi	n	औरतन	Orawana	aurat<n><nom><pl>	noun features agree	compatible	Orawa<n><f><pl><nom><bmm_p3> | Orawa<n><f><pl><obl><bmm_p3>	- | case	- | -
+magahi	n	औरते	Orawe	aurat<n><obl>	noun features agree	compatible	Orawa<n><f><sg><nom><bmm_p3><bmm_emph> | Orawa<n><f><sg><obl><bmm_p3><bmm_emph>	case | -	- | -
+magahi	adj	कम	kama	kam<adj>	coarse match	POS only	kama<adj>	-	-
+magahi	n	कुरसी	kurasI	kurasī<n><nom>	noun features agree	compatible	kurasI<n><f><sg><nom><bmm_p3> | kurasI<n><f><sg><obl><bmm_p3>	- | case	- | -
+magahi	n	कुरसी	kurasI	kurasī<n><obl>	noun features agree	compatible	kurasI<n><f><sg><nom><bmm_p3> | kurasI<n><f><sg><obl><bmm_p3>	case | -	- | -
+magahi	adj	कोई	koI	koī<adj>	coarse match	POS only	koI<adj>	-	-
+magahi	adj	खुस	Kusa	khus<adj>	coarse match	POS only	Kusa<adj>	-	-
+magahi	adj	खूब	KUba	khūb<adj>	coarse match	POS only	KUba<adj>	-	-
+magahi	n	गगन	gagana	gagan<n><nom>	noun features agree	compatible	gagana<n><m><pl><nom><bmm_p3> | gagana<n><m><sg><nom><bmm_p3> | gagana<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	गगनन	gaganana	gagan<n><nom><pl>	noun features differ	conflict	gagana<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	गगने	gagane	gagan<n><obl>	noun features agree	compatible	gagana<n><m><pl><nom><bmm_p3><bmm_emph> | gagana<n><m><sg><nom><bmm_p3><bmm_emph> | gagana<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	adj	गरम	garama	garam<adj>	coarse match	POS only	garama<adj>	-	-
+magahi	n	गरहन	garahana	garHan<n><nom>	noun features agree	compatible	garahana<n><m><pl><nom><bmm_p3> | garahana<n><m><sg><nom><bmm_p3> | garahana<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	गरहनन	garahanana	garHan<n><nom><pl>	noun features differ	conflict	garahana<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	गरहने	garahane	garHan<n><obl>	noun features agree	compatible	garahana<n><m><pl><nom><bmm_p3><bmm_emph> | garahana<n><m><sg><nom><bmm_p3><bmm_emph> | garahana<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	गराम	garAma	garām<n><nom>	noun features agree	compatible	garAma<n><m><pl><nom><bmm_p3> | garAma<n><m><sg><nom><bmm_p3> | garAma<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	गरामन	garAmana	garām<n><nom><pl>	noun features differ	conflict	garAma<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	गरामे	garAme	garām<n><obl>	noun features agree	compatible	garAma<n><m><pl><nom><bmm_p3><bmm_emph> | garAma<n><m><sg><nom><bmm_p3><bmm_emph> | garAma<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	adj	गरीब	garIba	garīb<adj>	coarse match	POS only	garIba<adj>	-	-
+magahi	n	गाव	gAva	gāw<n><nom>	noun features agree	compatible	gAva<n><m><pl><nom><bmm_p3> | gAva<n><m><sg><nom><bmm_p3> | gAva<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	गावन	gAvana	gāw<n><nom><pl>	noun features differ	conflict	gAva<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	गावे	gAve	gāw<n><obl>	noun features agree	compatible	gAva<n><m><pl><nom><bmm_p3><bmm_emph> | gAva<n><m><sg><nom><bmm_p3><bmm_emph> | gAva<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	गीत	gIwa	gīt<n><nom>	noun features agree	compatible	gIwa<n><f><sg><nom><bmm_p3> | gIwa<n><f><sg><obl><bmm_p3> | gIwa<n><m><pl><nom><bmm_p3> | gIwa<n><m><sg><nom><bmm_p3> | gIwa<n><m><sg><obl><bmm_p3>	- | case | - | - | case	- | - | - | - | -
+magahi	n	गीतन	gIwana	gīt<n><nom><pl>	noun features agree	compatible	gIwa<n><f><pl><nom><bmm_p3> | gIwa<n><f><pl><obl><bmm_p3> | gIwa<n><m><pl><obl><bmm_p3>	- | case | case	- | - | -
+magahi	n	गीते	gIwe	gīt<n><obl>	noun features agree	compatible	gIwa<n><f><sg><nom><bmm_p3><bmm_emph> | gIwa<n><f><sg><obl><bmm_p3><bmm_emph> | gIwa<n><m><pl><nom><bmm_p3><bmm_emph> | gIwa<n><m><sg><nom><bmm_p3><bmm_emph> | gIwa<n><m><sg><obl><bmm_p3><bmm_emph>	case | - | case | case | -	- | - | - | - | -
+magahi	n	गुरू	gurU	gurū<n><nom>	noun features agree	compatible	gurU<n><m><pl><nom><bmm_p3> | gurU<n><m><sg><nom><bmm_p3> | gurU<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	गुरू	gurU	gurū<n><obl>	noun features agree	compatible	gurU<n><m><pl><nom><bmm_p3> | gurU<n><m><sg><nom><bmm_p3> | gurU<n><m><sg><obl><bmm_p3>	case | case | -	- | - | -
+magahi	n	गोड़	godZa	goṛ<n><nom>	noun features agree	compatible	godZa<n><m><pl><nom><bmm_p3> | godZa<n><m><sg><nom><bmm_p3> | godZa<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	गोड़	godZa	goṛ<n><obl>	noun features agree	compatible	godZa<n><m><pl><nom><bmm_p3> | godZa<n><m><sg><nom><bmm_p3> | godZa<n><m><sg><obl><bmm_p3>	case | case | -	- | - | -
+magahi	n	गोड़न	godZana	goṛ<n><nom><pl>	noun features differ	conflict	godZa<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	गोड़न	godZana	goṛ<n><obl><pl>	noun features agree	compatible	godZa<n><m><pl><obl><bmm_p3>	-	-
+magahi	n	गोड़े	godZe	goṛ<n><obl>	noun features agree	compatible	godZa<n><m><pl><nom><bmm_p3><bmm_emph> | godZa<n><m><sg><nom><bmm_p3><bmm_emph> | godZa<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	गोप	gopa	gop<n><nom>	noun features agree	compatible	gopa<n><m><pl><nom><bmm_p3> | gopa<n><m><sg><nom><bmm_p3> | gopa<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	गोपन	gopana	gop<n><nom><pl>	noun features differ	conflict	gopa<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	गोपे	gope	gop<n><obl>	noun features agree	compatible	gopa<n><m><pl><nom><bmm_p3><bmm_emph> | gopa<n><m><sg><nom><bmm_p3><bmm_emph> | gopa<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	गौरव	gOrava	gauraw<n><nom>	noun features agree	compatible	gOrava<n><m><pl><nom><bmm_p3> | gOrava<n><m><sg><nom><bmm_p3> | gOrava<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	गौरवन	gOravana	gauraw<n><nom><pl>	noun features differ	conflict	gOrava<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	गौरवे	gOrave	gauraw<n><obl>	noun features agree	compatible	gOrava<n><m><pl><nom><bmm_p3><bmm_emph> | gOrava<n><m><sg><nom><bmm_p3><bmm_emph> | gOrava<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	घर	Gara	ghar<n><nom>	noun features agree	compatible	Gara<n><m><pl><nom><bmm_p3> | Gara<n><m><sg><nom><bmm_p3> | Gara<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	घरन	Garana	ghar<n><nom><pl>	noun features differ	conflict	Gara<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	घरे	Gare	ghar<n><obl>	noun features agree	compatible	Gara<n><m><pl><nom><bmm_p3><bmm_emph> | Gara<n><m><sg><nom><bmm_p3><bmm_emph> | Gara<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	चीज	cIja	cīj<n><nom>	noun features agree	compatible	cIja<n><f><pl><nom><bmm_p3> | cIja<n><f><sg><nom><bmm_p3> | cIja<n><f><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	चीजन	cIjana	cīj<n><nom><pl>	noun features differ	conflict	cIja<n><f><pl><obl><bmm_p3>	case	-
+magahi	n	चीजे	cIje	cīj<n><obl>	noun features agree	compatible	cIja<n><f><pl><nom><bmm_p3><bmm_emph> | cIja<n><f><sg><nom><bmm_p3><bmm_emph> | cIja<n><f><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	adj	चुप	cupa	cup<adj>	coarse match	POS only	cupa<adj>	-	-
+magahi	n	चूक	cUka	cūk<n><nom>	noun features agree	compatible	cUka<n><f><sg><nom><bmm_p3> | cUka<n><f><sg><obl><bmm_p3>	- | case	- | -
+magahi	n	चूकन	cUkana	cūk<n><nom><pl>	noun features agree	compatible	cUka<n><f><pl><nom><bmm_p3> | cUka<n><f><pl><obl><bmm_p3>	- | case	- | -
+magahi	n	चूके	cUke	cūk<n><obl>	noun features agree	compatible	cUka<n><f><sg><nom><bmm_p3><bmm_emph> | cUka<n><f><sg><obl><bmm_p3><bmm_emph>	case | -	- | -
+magahi	n	चोर	cora	cor<n><nom>	noun features agree	compatible	cora<n><m><pl><nom><bmm_p3> | cora<n><m><sg><nom><bmm_p3> | cora<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	चोरन	corana	cor<n><nom><pl>	noun features differ	conflict	cora<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	चोरे	core	cor<n><obl>	noun features agree	compatible	cora<n><m><pl><nom><bmm_p3><bmm_emph> | cora<n><m><sg><nom><bmm_p3><bmm_emph> | cora<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	चौधरी	cOXarI	caudharī<n><nom>	noun features agree	compatible	cOXarI<n><m><pl><nom><bmm_p3> | cOXarI<n><m><sg><nom><bmm_p3> | cOXarI<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	चौधरी	cOXarI	caudharī<n><obl>	noun features agree	compatible	cOXarI<n><m><pl><nom><bmm_p3> | cOXarI<n><m><sg><nom><bmm_p3> | cOXarI<n><m><sg><obl><bmm_p3>	case | case | -	- | - | -
+magahi	adj	जवान	javAna	jawān<adj>	coarse match	POS only	javAna<adj>	-	-
+magahi	adj	ठीक	TIka	ṭhīk<adj>	coarse match	POS only	TIka<adj>	-	-
+magahi	n	डकैत	dakEwa	ḍakait<n><nom>	noun features agree	compatible	dakEwa<n><m><pl><nom><bmm_p3> | dakEwa<n><m><sg><nom><bmm_p3> | dakEwa<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	डकैतन	dakEwana	ḍakait<n><nom><pl>	noun features differ	conflict	dakEwa<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	डकैते	dakEwe	ḍakait<n><obl>	noun features agree	compatible	dakEwa<n><m><pl><nom><bmm_p3><bmm_emph> | dakEwa<n><m><sg><nom><bmm_p3><bmm_emph> | dakEwa<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	डर	dara	ḍar<n><nom>	noun features agree	compatible	dara<n><m><pl><nom><bmm_p3> | dara<n><m><sg><nom><bmm_p3> | dara<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	डरन	darana	ḍar<n><nom><pl>	noun features differ	conflict	dara<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	डरे	dare	ḍar<n><obl>	noun features agree	compatible	dara<n><m><pl><nom><bmm_p3><bmm_emph> | dara<n><m><sg><nom><bmm_p3><bmm_emph> | dara<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	डाका	dAkA	ḍākā<n><nom>	noun features agree	compatible	dAkA<n><m><pl><nom><bmm_p3> | dAkA<n><m><sg><nom><bmm_p3> | dAkA<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	डाका	dAkA	ḍākā<n><obl>	noun features agree	compatible	dAkA<n><m><pl><nom><bmm_p3> | dAkA<n><m><sg><nom><bmm_p3> | dAkA<n><m><sg><obl><bmm_p3>	case | case | -	- | - | -
+magahi	adj	तेज	weja	tej<adj>	coarse match	POS only	weja<adj>	-	-
+magahi	adj	तैयार	wEyAra	taiyār<adj>	coarse match	POS only	wEyAra<adj>	-	-
+magahi	adj	दूर	xUra	dūr<adj>	coarse match	POS only	xUra<adj>	-	-
+magahi	adj	देर	xera	der<adj>	coarse match	POS only	xera<adj>	-	-
+magahi	n	नगर	nagara	nagar<n><nom>	noun features agree	compatible	nagara<n><m><pl><nom><bmm_p3> | nagara<n><m><sg><nom><bmm_p3> | nagara<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	नगरन	nagarana	nagar<n><nom><pl>	noun features differ	conflict	nagara<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	नगरे	nagare	nagar<n><obl>	noun features agree	compatible	nagara<n><m><pl><nom><bmm_p3><bmm_emph> | nagara<n><m><sg><nom><bmm_p3><bmm_emph> | nagara<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	नजर	najara	najar<n><nom>	noun features agree	compatible	najara<n><f><sg><nom><bmm_p3> | najara<n><f><sg><obl><bmm_p3>	- | case	- | -
+magahi	n	नजरन	najarana	najar<n><nom><pl>	noun features agree	compatible	najara<n><f><pl><nom><bmm_p3> | najara<n><f><pl><obl><bmm_p3>	- | case	- | -
+magahi	n	नजरे	najare	najar<n><obl>	noun features agree	compatible	najara<n><f><sg><nom><bmm_p3><bmm_emph> | najara<n><f><sg><obl><bmm_p3><bmm_emph>	case | -	- | -
+magahi	n	नागरिक	nAgarika	nāgarik<n><nom>	noun features agree	compatible	nAgarika<n><m><pl><nom><bmm_p3> | nAgarika<n><m><sg><nom><bmm_p3> | nAgarika<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	नागरिकन	nAgarikana	nāgarik<n><nom><pl>	noun features differ	conflict	nAgarika<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	नागरिके	nAgarike	nāgarik<n><obl>	noun features agree	compatible	nAgarika<n><m><pl><nom><bmm_p3><bmm_emph> | nAgarika<n><m><sg><nom><bmm_p3><bmm_emph> | nAgarika<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	नाम	nAma	nām<n><nom>	noun features agree	compatible	nAma<n><m><pl><nom><bmm_p3> | nAma<n><m><sg><nom><bmm_p3> | nAma<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	नामन	nAmana	nām<n><nom><pl>	noun features differ	conflict	nAma<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	नामे	nAme	nām<n><obl>	noun features agree	compatible	nAma<n><m><pl><nom><bmm_p3><bmm_emph> | nAma<n><m><sg><nom><bmm_p3><bmm_emph> | nAma<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	नारी	nArI	nārī<n><nom>	noun features agree	compatible	nArI<n><f><sg><nom><bmm_p3> | nArI<n><f><sg><obl><bmm_p3>	- | case	- | -
+magahi	n	नारी	nArI	nārī<n><obl>	noun features agree	compatible	nArI<n><f><sg><nom><bmm_p3> | nArI<n><f><sg><obl><bmm_p3>	case | -	- | -
+magahi	n	निहोरा	nihorA	niHorā<n><nom>	noun features agree	compatible	nihorA<n><f><pl><nom><bmm_p3> | nihorA<n><f><sg><nom><bmm_p3> | nihorA<n><f><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	निहोरा	nihorA	niHorā<n><obl>	noun features agree	compatible	nihorA<n><f><pl><nom><bmm_p3> | nihorA<n><f><sg><nom><bmm_p3> | nihorA<n><f><sg><obl><bmm_p3>	case | case | -	- | - | -
+magahi	n	नेताजी	newAjI	netājī<n><nom>	noun features agree	compatible	newAjI<n><f><sg><nom><bmm_p3> | newAjI<n><f><sg><obl><bmm_p3>	- | case	- | -
+magahi	n	नेताजी	newAjI	netājī<n><obl>	noun features agree	compatible	newAjI<n><f><sg><nom><bmm_p3> | newAjI<n><f><sg><obl><bmm_p3>	case | -	- | -
+magahi	n	नोट	nota	noṭ<n><nom>	noun features agree	compatible	nota<n><m><pl><nom><bmm_p3> | nota<n><m><sg><nom><bmm_p3> | nota<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	नोटन	notana	noṭ<n><nom><pl>	noun features differ	conflict	nota<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	नोटे	note	noṭ<n><obl>	noun features agree	compatible	nota<n><m><pl><nom><bmm_p3><bmm_emph> | nota<n><m><sg><nom><bmm_p3><bmm_emph> | nota<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	पंकज	paMkaja	paṃkaj<n><nom>	noun features agree	compatible	paMkaja<n><m><pl><nom><bmm_p3> | paMkaja<n><m><sg><nom><bmm_p3> | paMkaja<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	पंकजन	paMkajana	paṃkaj<n><nom><pl>	noun features differ	conflict	paMkaja<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	पंकजे	paMkaje	paṃkaj<n><obl>	noun features agree	compatible	paMkaja<n><m><pl><nom><bmm_p3><bmm_emph> | paMkaja<n><m><sg><nom><bmm_p3><bmm_emph> | paMkaja<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	पंडित	paMdiwa	paṃḍit<n><nom>	noun features agree	compatible	paMdiwa<n><m><pl><nom><bmm_p3> | paMdiwa<n><m><sg><nom><bmm_p3> | paMdiwa<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	पंडितन	paMdiwana	paṃḍit<n><nom><pl>	noun features differ	conflict	paMdiwa<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	पंडिते	paMdiwe	paṃḍit<n><obl>	noun features agree	compatible	paMdiwa<n><m><pl><nom><bmm_p3><bmm_emph> | paMdiwa<n><m><sg><nom><bmm_p3><bmm_emph> | paMdiwa<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	पइसा	paisA	paisā<n><nom>	noun features agree	compatible	paisA<n><f><pl><nom><bmm_p3> | paisA<n><f><sg><nom><bmm_p3> | paisA<n><f><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	पइसा	paisA	paisā<n><obl>	noun features agree	compatible	paisA<n><f><pl><nom><bmm_p3> | paisA<n><f><sg><nom><bmm_p3> | paisA<n><f><sg><obl><bmm_p3>	case | case | -	- | - | -
+magahi	n	परिवार	parivAra	pariwār<n><nom>	noun features agree	compatible	parivAra<n><m><pl><nom><bmm_p3> | parivAra<n><m><sg><nom><bmm_p3> | parivAra<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	परिवारन	parivArana	pariwār<n><nom><pl>	noun features differ	conflict	parivAra<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	परिवारे	parivAre	pariwār<n><obl>	noun features agree	compatible	parivAra<n><m><pl><nom><bmm_p3><bmm_emph> | parivAra<n><m><sg><nom><bmm_p3><bmm_emph> | parivAra<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	पहाड़	pahAdZa	paHāṛ<n><nom>	noun features agree	compatible	pahAdZa<n><m><pl><nom><bmm_p3> | pahAdZa<n><m><sg><nom><bmm_p3> | pahAdZa<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	पहाड़	pahAdZa	paHāṛ<n><obl>	noun features agree	compatible	pahAdZa<n><m><pl><nom><bmm_p3> | pahAdZa<n><m><sg><nom><bmm_p3> | pahAdZa<n><m><sg><obl><bmm_p3>	case | case | -	- | - | -
+magahi	n	पहाड़न	pahAdZana	paHāṛ<n><nom><pl>	noun features differ	conflict	pahAdZa<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	पहाड़न	pahAdZana	paHāṛ<n><obl><pl>	noun features agree	compatible	pahAdZa<n><m><pl><obl><bmm_p3>	-	-
+magahi	n	पहाड़े	pahAdZe	paHāṛ<n><obl>	noun features agree	compatible	pahAdZa<n><m><pl><nom><bmm_p3><bmm_emph> | pahAdZa<n><m><sg><nom><bmm_p3><bmm_emph> | pahAdZa<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	पांच	pAMca	pāṃc<n><nom>	noun features agree	compatible	pAMca<n><m><pl><nom><bmm_p3> | pAMca<n><m><sg><nom><bmm_p3> | pAMca<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	पांचन	pAMcana	pāṃc<n><nom><pl>	noun features differ	conflict	pAMca<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	पांचे	pAMce	pāṃc<n><obl>	noun features agree	compatible	pAMca<n><m><pl><nom><bmm_p3><bmm_emph> | pAMca<n><m><sg><nom><bmm_p3><bmm_emph> | pAMca<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	पानी	pAnI	pānī<n><nom>	noun features agree	compatible	pAnI<n><m><pl><nom><bmm_p3> | pAnI<n><m><sg><nom><bmm_p3> | pAnI<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	पानी	pAnI	pānī<n><obl>	noun features agree	compatible	pAnI<n><m><pl><nom><bmm_p3> | pAnI<n><m><sg><nom><bmm_p3> | pAnI<n><m><sg><obl><bmm_p3>	case | case | -	- | - | -
+magahi	n	पाप	pApa	pāp<n><nom>	noun features agree	compatible	pApa<n><m><pl><nom><bmm_p3> | pApa<n><m><sg><nom><bmm_p3> | pApa<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	पापन	pApana	pāp<n><nom><pl>	noun features differ	conflict	pApa<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	पापे	pApe	pāp<n><obl>	noun features agree	compatible	pApa<n><m><pl><nom><bmm_p3><bmm_emph> | pApa<n><m><sg><nom><bmm_p3><bmm_emph> | pApa<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	adj	पावन	pAvana	pāwan<adj>	coarse match	POS only	pAvana<adj>	-	-
+magahi	n	पास	pAsa	pās<n><nom>	noun features agree	compatible	pAsa<n><m><pl><nom><bmm_p3> | pAsa<n><m><sg><nom><bmm_p3> | pAsa<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	पासन	pAsana	pās<n><nom><pl>	noun features differ	conflict	pAsa<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	पासे	pAse	pās<n><obl>	noun features agree	compatible	pAsa<n><m><pl><nom><bmm_p3><bmm_emph> | pAsa<n><m><sg><nom><bmm_p3><bmm_emph> | pAsa<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	adj	पूरा	pUrA	pūrā<adj>	coarse match	POS only	pUrA<adj><m>	-	-
+magahi	n	फर	Para	phar<n><nom>	noun features agree	compatible	Para<n><m><pl><nom><bmm_p3> | Para<n><m><sg><nom><bmm_p3> | Para<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	फरन	Parana	phar<n><nom><pl>	noun features differ	conflict	Para<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	फरे	Pare	phar<n><obl>	noun features agree	compatible	Para<n><m><pl><nom><bmm_p3><bmm_emph> | Para<n><m><sg><nom><bmm_p3><bmm_emph> | Para<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	फल	Pala	phal<n><nom>	noun features agree	compatible	Pala<n><m><pl><nom><bmm_p3> | Pala<n><m><sg><nom><bmm_p3> | Pala<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	फलन	Palana	phal<n><nom><pl>	noun features differ	conflict	Pala<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	फले	Pale	phal<n><obl>	noun features agree	compatible	Pala<n><m><pl><nom><bmm_p3><bmm_emph> | Pala<n><m><sg><nom><bmm_p3><bmm_emph> | Pala<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	adj	बड़ा	badZA	baṛā<adj>	coarse match	POS only	badZA<adj><m>	-	-
+magahi	n	बहिन	bahina	baHin<n><nom>	noun features agree	compatible	bahina<n><f><pl><nom><bmm_p3> | bahina<n><f><sg><nom><bmm_p3> | bahina<n><f><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	बहिनन	bahinana	baHin<n><nom><pl>	noun features differ	conflict	bahina<n><f><pl><obl><bmm_p3>	case	-
+magahi	n	बहिने	bahine	baHin<n><obl>	noun features agree	compatible	bahina<n><f><pl><nom><bmm_p3><bmm_emph> | bahina<n><f><sg><nom><bmm_p3><bmm_emph> | bahina<n><f><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	बात	bAwa	bāt<n><nom>	noun features agree	compatible	bAwa<n><f><pl><nom><bmm_p3> | bAwa<n><f><sg><nom><bmm_p3> | bAwa<n><f><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	बातन	bAwana	bāt<n><nom><pl>	noun features differ	conflict	bAwa<n><f><pl><obl><bmm_p3>	case	-
+magahi	n	बाते	bAwe	bāt<n><obl>	noun features agree	compatible	bAwa<n><f><pl><nom><bmm_p3><bmm_emph> | bAwa<n><f><sg><nom><bmm_p3><bmm_emph> | bAwa<n><f><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	adj	बुझा	buJA	bujhā<adj>	coarse match	POS only	buJA<adj><m>	-	-
+magahi	adj	बूढ़ा	bUDZA	būṛhā<adj>	coarse match	POS only	bUDZA<adj><m>	-	-
+magahi	adj	बेस	besa	bes<adj>	coarse match	POS only	besa<adj>	-	-
+magahi	adj	भला	BalA	bhalā<adj>	coarse match	POS only	BalA<adj><m> | BalA<adj><m><sg>	- | -	- | -
+magahi	n	भारत	BArawa	bhārat<n><nom>	noun features agree	compatible	BArawa<n><m><pl><nom><bmm_p3> | BArawa<n><m><sg><nom><bmm_p3> | BArawa<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	भारतन	BArawana	bhārat<n><nom><pl>	noun features differ	conflict	BArawa<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	भारते	BArawe	bhārat<n><obl>	noun features agree	compatible	BArawa<n><m><pl><nom><bmm_p3><bmm_emph> | BArawa<n><m><sg><nom><bmm_p3><bmm_emph> | BArawa<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	adj	भारी	BArI	bhārī<adj>	coarse match	POS only	BArI<adj>	-	-
+magahi	n	भासा	BAsA	bhāsā<n><nom>	noun features agree	compatible	BAsA<n><f><pl><nom><bmm_p3> | BAsA<n><f><sg><nom><bmm_p3> | BAsA<n><f><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	भासा	BAsA	bhāsā<n><obl>	noun features agree	compatible	BAsA<n><f><pl><nom><bmm_p3> | BAsA<n><f><sg><nom><bmm_p3> | BAsA<n><f><sg><obl><bmm_p3>	case | case | -	- | - | -
+magahi	n	मँदिर	mazxira	maṃdir<n><nom>	noun features agree	compatible	mazxira<n><m><pl><nom><bmm_p3> | mazxira<n><m><sg><nom><bmm_p3> | mazxira<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	मँदिरन	mazxirana	maṃdir<n><nom><pl>	noun features differ	conflict	mazxira<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	मँदिरे	mazxire	maṃdir<n><obl>	noun features agree	compatible	mazxira<n><m><pl><nom><bmm_p3><bmm_emph> | mazxira<n><m><sg><nom><bmm_p3><bmm_emph> | mazxira<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	मंच	maMca	maṃc<n><nom>	noun features agree	compatible	maMca<n><m><pl><nom><bmm_p3> | maMca<n><m><sg><nom><bmm_p3> | maMca<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	मंचन	maMcana	maṃc<n><nom><pl>	noun features differ	conflict	maMca<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	मंचे	maMce	maṃc<n><obl>	noun features agree	compatible	maMca<n><m><pl><nom><bmm_p3><bmm_emph> | maMca<n><m><sg><nom><bmm_p3><bmm_emph> | maMca<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	मंडप	maMdapa	maṃḍap<n><nom>	noun features agree	compatible	maMdapa<n><m><pl><nom><bmm_p3> | maMdapa<n><m><sg><nom><bmm_p3> | maMdapa<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	मंडपन	maMdapana	maṃḍap<n><nom><pl>	noun features differ	conflict	maMdapa<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	मंडपे	maMdape	maṃḍap<n><obl>	noun features agree	compatible	maMdapa<n><m><pl><nom><bmm_p3><bmm_emph> | maMdapa<n><m><sg><nom><bmm_p3><bmm_emph> | maMdapa<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	मंदिर	maMxira	maṃdir<n><nom>	noun features agree	compatible	maMxira<n><m><pl><nom><bmm_p3> | maMxira<n><m><sg><nom><bmm_p3> | maMxira<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	मंदिरन	maMxirana	maṃdir<n><nom><pl>	noun features differ	conflict	maMxira<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	मंदिरे	maMxire	maṃdir<n><obl>	noun features agree	compatible	maMxira<n><m><pl><nom><bmm_p3><bmm_emph> | maMxira<n><m><sg><nom><bmm_p3><bmm_emph> | maMxira<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	मगध	magaXa	magadha<n><nom>	noun features agree	compatible	magaXa<n><m><pl><nom><bmm_p3> | magaXa<n><m><sg><nom><bmm_p3> | magaXa<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	मगध	magaXa	magadha<n><obl>	noun features agree	compatible	magaXa<n><m><pl><nom><bmm_p3> | magaXa<n><m><sg><nom><bmm_p3> | magaXa<n><m><sg><obl><bmm_p3>	case | case | -	- | - | -
+magahi	n	मगही	magahI	magaHī<n><nom>	noun features agree	compatible	magahI<n><f><sg><nom><bmm_p3> | magahI<n><f><sg><obl><bmm_p3> | magahI<n><m><pl><nom><bmm_p3> | magahI<n><m><sg><nom><bmm_p3> | magahI<n><m><sg><obl><bmm_p3>	- | case | - | - | case	- | - | - | - | -
+magahi	n	मगही	magahI	magaHī<n><obl>	noun features agree	compatible	magahI<n><f><sg><nom><bmm_p3> | magahI<n><f><sg><obl><bmm_p3> | magahI<n><m><pl><nom><bmm_p3> | magahI<n><m><sg><nom><bmm_p3> | magahI<n><m><sg><obl><bmm_p3>	case | - | case | case | -	- | - | - | - | -
+magahi	n	मन	mana	man<n><nom>	noun features agree	compatible	mana<n><m><pl><nom><bmm_p3> | mana<n><m><sg><nom><bmm_p3> | mana<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	मनन	manana	man<n><nom><pl>	noun features differ	conflict	mana<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	मने	mane	man<n><obl>	noun features agree	compatible	mana<n><m><pl><nom><bmm_p3><bmm_emph> | mana<n><m><sg><nom><bmm_p3><bmm_emph> | mana<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	मरद	maraxa	marad<n><nom>	noun features agree	compatible	maraxa<n><m><pl><nom><bmm_p3> | maraxa<n><m><sg><nom><bmm_p3> | maraxa<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	मरदन	maraxana	marad<n><nom><pl>	noun features differ	conflict	maraxa<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	मरदे	maraxe	marad<n><obl>	noun features agree	compatible	maraxa<n><m><pl><nom><bmm_p3><bmm_emph> | maraxa<n><m><sg><nom><bmm_p3><bmm_emph> | maraxa<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	adj	महा	mahA	maHā<adj>	coarse match	POS only	mahA<adj>	-	-
+magahi	n	महाराज	mahArAja	maHārāj<n><nom>	noun features agree	compatible	mahArAja<n><m><pl><nom><bmm_p3> | mahArAja<n><m><sg><nom><bmm_p3> | mahArAja<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	महाराजन	mahArAjana	maHārāj<n><nom><pl>	noun features differ	conflict	mahArAja<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	महाराजे	mahArAje	maHārāj<n><obl>	noun features agree	compatible	mahArAja<n><m><pl><nom><bmm_p3><bmm_emph> | mahArAja<n><m><sg><nom><bmm_p3><bmm_emph> | mahArAja<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	महीना	mahInA	maHīnā<n><nom>	noun features agree	compatible	mahInA<n><m><sg><nom><bmm_p3> | mahInA<n><m><sg><obl><bmm_p3>	- | case	- | -
+magahi	n	महीना	mahInA	maHīnā<n><obl>	noun features agree	compatible	mahInA<n><m><sg><nom><bmm_p3> | mahInA<n><m><sg><obl><bmm_p3>	case | -	- | -
+magahi	n	माँझी	mAzJI	māṃjhī<n><nom>	noun features agree	compatible	mAzJI<n><m><pl><nom><bmm_p3> | mAzJI<n><m><sg><nom><bmm_p3> | mAzJI<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	माँझी	mAzJI	māṃjhī<n><obl>	noun features agree	compatible	mAzJI<n><m><pl><nom><bmm_p3> | mAzJI<n><m><sg><nom><bmm_p3> | mAzJI<n><m><sg><obl><bmm_p3>	case | case | -	- | - | -
+magahi	n	मांझी	mAMJI	māṃjhī<n><nom>	noun features agree	compatible	mAMJI<n><m><pl><nom><bmm_p3> | mAMJI<n><m><sg><nom><bmm_p3> | mAMJI<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	मांझी	mAMJI	māṃjhī<n><obl>	noun features agree	compatible	mAMJI<n><m><pl><nom><bmm_p3> | mAMJI<n><m><sg><nom><bmm_p3> | mAMJI<n><m><sg><obl><bmm_p3>	case | case | -	- | - | -
+magahi	n	माटी	mAtI	māṭī<n><nom>	noun features agree	compatible	mAtI<n><f><sg><nom><bmm_p3> | mAtI<n><f><sg><obl><bmm_p3>	- | case	- | -
+magahi	n	माटी	mAtI	māṭī<n><obl>	noun features agree	compatible	mAtI<n><f><sg><nom><bmm_p3> | mAtI<n><f><sg><obl><bmm_p3>	case | -	- | -
+magahi	n	माथा	mAWA	māthā<n><nom>	noun features agree	compatible	mAWA<n><m><pl><nom><bmm_p3> | mAWA<n><m><sg><nom><bmm_p3> | mAWA<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	माथा	mAWA	māthā<n><obl>	noun features agree	compatible	mAWA<n><m><pl><nom><bmm_p3> | mAWA<n><m><sg><nom><bmm_p3> | mAWA<n><m><sg><obl><bmm_p3>	case | case | -	- | - | -
+magahi	n	माय	mAya	māy<n><nom>	noun features agree	compatible	mAya<n><m><pl><nom><bmm_p3> | mAya<n><m><sg><nom><bmm_p3> | mAya<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	मायन	mAyana	māy<n><nom><pl>	noun features differ	conflict	mAya<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	माये	mAye	māy<n><obl>	noun features agree	compatible	mAya<n><m><pl><nom><bmm_p3><bmm_emph> | mAya<n><m><sg><nom><bmm_p3><bmm_emph> | mAya<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	माली	mAlI	mālī<n><nom>	noun features agree	compatible	mAlI<n><m><pl><nom><bmm_p3> | mAlI<n><m><sg><nom><bmm_p3> | mAlI<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	माली	mAlI	mālī<n><obl>	noun features agree	compatible	mAlI<n><m><pl><nom><bmm_p3> | mAlI<n><m><sg><nom><bmm_p3> | mAlI<n><m><sg><obl><bmm_p3>	case | case | -	- | - | -
+magahi	n	मुँह	muzha	muṃH<n><nom>	noun features agree	compatible	muzha<n><m><pl><nom><bmm_p3> | muzha<n><m><sg><nom><bmm_p3> | muzha<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	मुँहन	muzhana	muṃH<n><nom><pl>	noun features differ	conflict	muzha<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	मुँहे	muzhe	muṃH<n><obl>	noun features agree	compatible	muzha<n><m><pl><nom><bmm_p3><bmm_emph> | muzha<n><m><sg><nom><bmm_p3><bmm_emph> | muzha<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	मुकाम	mukAma	mukām<n><nom>	noun features agree	compatible	mukAma<n><m><pl><nom><bmm_p3> | mukAma<n><m><sg><nom><bmm_p3> | mukAma<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	मुकामन	mukAmana	mukām<n><nom><pl>	noun features differ	conflict	mukAma<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	मुकामे	mukAme	mukām<n><obl>	noun features agree	compatible	mukAma<n><m><pl><nom><bmm_p3><bmm_emph> | mukAma<n><m><sg><nom><bmm_p3><bmm_emph> | mukAma<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	मैडम	mEdama	maiḍam<n><nom>	noun features agree	compatible	mEdama<n><f><sg><nom><bmm_p3> | mEdama<n><f><sg><obl><bmm_p3>	- | case	- | -
+magahi	n	मैडमन	mEdamana	maiḍam<n><nom><pl>	noun features agree	compatible	mEdama<n><f><pl><nom><bmm_p3> | mEdama<n><f><pl><obl><bmm_p3>	- | case	- | -
+magahi	n	मैडमे	mEdame	maiḍam<n><obl>	noun features agree	compatible	mEdama<n><f><sg><nom><bmm_p3><bmm_emph> | mEdama<n><f><sg><obl><bmm_p3><bmm_emph>	case | -	- | -
+magahi	n	मोका	mokA	mokā<n><nom>	noun features agree	compatible	mokA<n><m><sg><nom><bmm_p3> | mokA<n><m><sg><obl><bmm_p3>	- | case	- | -
+magahi	n	मोका	mokA	mokā<n><obl>	noun features agree	compatible	mokA<n><m><sg><nom><bmm_p3> | mokA<n><m><sg><obl><bmm_p3>	case | -	- | -
+magahi	n	मोर	mora	mor<n><nom>	noun features agree	compatible	mora<n><m><pl><nom><bmm_p3> | mora<n><m><sg><nom><bmm_p3> | mora<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	मोरन	morana	mor<n><nom><pl>	noun features differ	conflict	mora<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	मोरे	more	mor<n><obl>	noun features agree	compatible	mora<n><m><pl><nom><bmm_p3><bmm_emph> | mora<n><m><sg><nom><bmm_p3><bmm_emph> | mora<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	राजा	rAjA	rājā<n><nom>	noun features agree	compatible	rAjA<n><m><pl><nom><bmm_p3> | rAjA<n><m><sg><nom><bmm_p3> | rAjA<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	राजा	rAjA	rājā<n><obl>	noun features agree	compatible	rAjA<n><m><pl><nom><bmm_p3> | rAjA<n><m><sg><nom><bmm_p3> | rAjA<n><m><sg><obl><bmm_p3>	case | case | -	- | - | -
+magahi	n	रात	rAwa	rāt<n><nom>	noun features agree	compatible	rAwa<n><f><pl><nom><bmm_p3> | rAwa<n><f><sg><nom><bmm_p3> | rAwa<n><f><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	रातन	rAwana	rāt<n><nom><pl>	noun features differ	conflict	rAwa<n><f><pl><obl><bmm_p3>	case	-
+magahi	n	राते	rAwe	rāt<n><obl>	noun features agree	compatible	rAwa<n><f><pl><nom><bmm_p3><bmm_emph> | rAwa<n><f><sg><nom><bmm_p3><bmm_emph> | rAwa<n><f><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	लइका	laikA	laikā<n><nom>	noun features agree	compatible	laikA<n><m><sg><nom><bmm_p3> | laikA<n><m><sg><obl><bmm_p3>	- | case	- | -
+magahi	n	लइका	laikA	laikā<n><obl>	noun features agree	compatible	laikA<n><m><sg><nom><bmm_p3> | laikA<n><m><sg><obl><bmm_p3>	case | -	- | -
+magahi	adj	लघु	laGu	laghu<adj>	coarse match	POS only	laGu<adj>	-	-
+magahi	n	लड़की	ladZakI	laṛakī<n><nom>	noun features agree	compatible	ladZakI<n><f><sg><nom><bmm_p3> | ladZakI<n><f><sg><obl><bmm_p3>	- | case	- | -
+magahi	n	लड़की	ladZakI	laṛakī<n><obl>	noun features agree	compatible	ladZakI<n><f><sg><nom><bmm_p3> | ladZakI<n><f><sg><obl><bmm_p3>	case | -	- | -
+magahi	adj	लाल	lAla	lāl<adj>	coarse match	POS only	lAla<adj>	-	-
+magahi	n	लेखनी	leKanI	lekhanī<n><nom>	noun features agree	compatible	leKanI<n><f><sg><nom><bmm_p3> | leKanI<n><f><sg><obl><bmm_p3>	- | case	- | -
+magahi	n	लेखनी	leKanI	lekhanī<n><obl>	noun features agree	compatible	leKanI<n><f><sg><nom><bmm_p3> | leKanI<n><f><sg><obl><bmm_p3>	case | -	- | -
+magahi	adj	सच	saca	sac<adj>	coarse match	POS only	saca<adj>	-	-
+magahi	adj	समान	samAna	samān<adj>	coarse match	POS only	samAna<adj>	-	-
+magahi	adj	साफ	sAPa	sāph<adj>	coarse match	POS only	sAPa<adj>	-	-
+magahi	n	सेवा	sevA	sewā<n><nom>	noun features agree	compatible	sevA<n><f><pl><nom><bmm_p3> | sevA<n><f><sg><nom><bmm_p3> | sevA<n><f><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	सेवा	sevA	sewā<n><obl>	noun features agree	compatible	sevA<n><f><pl><nom><bmm_p3> | sevA<n><f><sg><nom><bmm_p3> | sevA<n><f><sg><obl><bmm_p3>	case | case | -	- | - | -
+magahi	n	हजार	hajAra	Hajār<n><nom>	noun features agree	compatible	hajAra<n><m><pl><nom><bmm_p3> | hajAra<n><m><sg><nom><bmm_p3> | hajAra<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	हजारन	hajArana	Hajār<n><nom><pl>	noun features differ	conflict	hajAra<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	हजारे	hajAre	Hajār<n><obl>	noun features agree	compatible	hajAra<n><m><pl><nom><bmm_p3><bmm_emph> | hajAra<n><m><sg><nom><bmm_p3><bmm_emph> | hajAra<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
+magahi	n	हर	hara	Har<n><nom>	noun features agree	compatible	hara<n><m><pl><nom><bmm_p3> | hara<n><m><sg><nom><bmm_p3> | hara<n><m><sg><obl><bmm_p3>	- | - | case	- | - | -
+magahi	n	हरन	harana	Har<n><nom><pl>	noun features differ	conflict	hara<n><m><pl><obl><bmm_p3>	case	-
+magahi	n	हरे	hare	Har<n><obl>	noun features agree	compatible	hara<n><m><pl><nom><bmm_p3><bmm_emph> | hara<n><m><sg><nom><bmm_p3><bmm_emph> | hara<n><m><sg><obl><bmm_p3><bmm_emph>	case | case | -	- | - | -
