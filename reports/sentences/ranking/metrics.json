@@ -1,0 +1,106 @@
+{
+  "dataset": "bmm-context-v1",
+  "languages": {
+    "bhojpuri": {
+      "dev": {
+        "absent": 428,
+        "baseline_correct": 2657,
+        "conflict": 17,
+        "context_correct": 2685,
+        "eligible": 2785,
+        "improved": 54,
+        "multiple_pos": 4153,
+        "regressed": 26,
+        "tied": 0,
+        "unmapped": 923
+      },
+      "test": {
+        "absent": 447,
+        "baseline_correct": 2667,
+        "conflict": 10,
+        "context_correct": 2674,
+        "eligible": 2804,
+        "improved": 43,
+        "multiple_pos": 4192,
+        "regressed": 36,
+        "tied": 0,
+        "unmapped": 931
+      },
+      "train": {
+        "absent": 3271,
+        "conflict": 88,
+        "eligible": 21908,
+        "multiple_pos": 32404,
+        "unmapped": 7137
+      }
+    },
+    "magahi": {
+      "dev": {
+        "absent": 162,
+        "baseline_correct": 1386,
+        "conflict": 39,
+        "context_correct": 1385,
+        "eligible": 1432,
+        "improved": 20,
+        "multiple_pos": 2101,
+        "regressed": 21,
+        "tied": 0,
+        "unmapped": 468
+      },
+      "test": {
+        "absent": 153,
+        "baseline_correct": 1399,
+        "conflict": 50,
+        "context_correct": 1386,
+        "eligible": 1449,
+        "improved": 17,
+        "multiple_pos": 2200,
+        "regressed": 30,
+        "tied": 0,
+        "unmapped": 548
+      },
+      "train": {
+        "absent": 1250,
+        "conflict": 323,
+        "eligible": 11109,
+        "multiple_pos": 16918,
+        "unmapped": 4236
+      }
+    },
+    "maithili": {
+      "dev": {
+        "absent": 186,
+        "baseline_correct": 1385,
+        "conflict": 22,
+        "context_correct": 1396,
+        "eligible": 1565,
+        "improved": 73,
+        "multiple_pos": 2323,
+        "regressed": 62,
+        "tied": 0,
+        "unmapped": 550
+      },
+      "test": {
+        "absent": 174,
+        "baseline_correct": 1331,
+        "conflict": 26,
+        "context_correct": 1343,
+        "eligible": 1489,
+        "improved": 58,
+        "multiple_pos": 2192,
+        "regressed": 46,
+        "tied": 0,
+        "unmapped": 503
+      },
+      "train": {
+        "absent": 1297,
+        "conflict": 283,
+        "eligible": 12425,
+        "multiple_pos": 18278,
+        "unmapped": 4273
+      }
+    }
+  },
+  "profile": "hindi-extended-v1",
+  "version": "bmm-pos-v1"
+}

@@ -50,3 +50,5 @@ token text and ignores POS and line numbers. No classifier is trained here.
 See the [unknown-word audit and optional recovery layer](recovery/README.md) for source evidence, coverage and the `--recover` option.
 
 The [contextual annotation pilot](context/README.md) covers duplicate-safe splits, review decisions and versioned training labels.
+
+The [contextual ranking experiment](ranking/README.md) compares a word-majority baseline and a contextual POS model on the versioned splits.
