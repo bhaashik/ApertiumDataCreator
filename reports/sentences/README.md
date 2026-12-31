@@ -52,3 +52,5 @@ See the [unknown-word audit and optional recovery layer](recovery/README.md) for
 The [contextual annotation pilot](context/README.md) covers duplicate-safe splits, review decisions and versioned training labels.
 
 The [contextual ranking experiment](ranking/README.md) compares a word-majority baseline and a contextual POS model on the versioned splits.
+
+See the [three-language review workbooks](review/README.md), [coordinator instructions](review/coordinator.md) and [Magahi regression diagnosis](ranking/magahi/README.md).

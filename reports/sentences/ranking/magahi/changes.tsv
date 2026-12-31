@@ -1,0 +1,42 @@
+change	form	left	right	mapped_POS	baseline	context	support	training_counts	word_margin	neighbor_margin
+gain	अच्छा	""""	,	bmm_avy	adj	bmm_avy	33	"{""adj"": 25, ""adv"": 1, ""bmm_avy"": 7}"	-380248	898355
+gain	अच्छा	<START>	,	bmm_avy	adj	bmm_avy	33	"{""adj"": 25, ""adv"": 1, ""bmm_avy"": 7}"	-380248	578423
+gain	करारा	पर	प्रहार	adj	bmm_v	adj	0	{}	94511	168389
+gain	कोई	<START>	गुण	prn	adj	prn	5	"{""adj"": 2, ""adv"": 1, ""prn"": 2}"	32855	61988
+gain	कोई	न	सुनदरता	prn	adj	prn	5	"{""adj"": 2, ""adv"": 1, ""prn"": 2}"	32855	41478
+gain	खोस	<START>	=	adj	bmm_v	adj	0	{}	-147036	648382
+gain	घमासान	में	लड़ाई	adj	n	adj	0	{}	-156363	253557
+gain	घोर	जहर	देवल	bmm_v	adj	bmm_v	4	"{""adj"": 2, ""bmm_v"": 2}"	52841	577845
+gain	चुप	कुम्हार	हो	adj	adv	adj	8	"{""adj"": 3, ""adv"": 5}"	-171334	293707
+gain	जीता	के	जागता	adj	bmm_v	adj	0	{}	-27358	394463
+gain	धुँधला	=	,	adj	bmm_v	adj	0	{}	-101407	646920
+gain	पसीना	से	के	n	bmm_v	n	0	{}	185204	-178227
+gain	बचल	के	जिनगी	adj	bmm_v	adj	8	"{""adj"": 1, ""bmm_v"": 7}"	-383700	702114
+gain	बाद	के	कुच्छेक	post	adv	post	10	"{""adv"": 6, ""post"": 4}"	99914	243165
+gain	बाद	के	घरे	post	adv	post	10	"{""adv"": 6, ""post"": 4}"	99914	75904
+gain	बाद	के	वला	post	adv	post	10	"{""adv"": 6, ""post"": 4}"	99914	517954
+gain	बिगड़ल	रोख	,	bmm_v	adj	bmm_v	6	"{""adj"": 3, ""bmm_v"": 3}"	217058	61820
+gain	मस्त	में	हे	n	adj	n	1	"{""adj"": 1}"	318400	87109
+gain	मिलनसार	उनकर	विचार	adj	n	adj	0	{}	-190547	228429
+gain	लास	<START>	के	n	bmm_v	n	0	{}	339260	291357
+loss	अंगरेजी	लड़की	इस्कूल	n	n	adj	13	"{""adj"": 5, ""n"": 8}"	-245794	345216
+loss	अच्छा	<START>	,	adj	adj	bmm_avy	33	"{""adj"": 25, ""adv"": 1, ""bmm_avy"": 7}"	-380248	578423
+loss	अच्छा	<START>	,	adj	adj	bmm_avy	33	"{""adj"": 25, ""adv"": 1, ""bmm_avy"": 7}"	-380248	578423
+loss	अब	<START>	हम	adv	adv	bmm_avy	100	"{""adv"": 75, ""bmm_avy"": 24, ""post"": 1}"	-334234	576246
+loss	अब	कि	हम	adv	adv	bmm_avy	100	"{""adv"": 75, ""bmm_avy"": 24, ""post"": 1}"	-334234	448431
+loss	अब	भी	खुब्बे	adv	adv	bmm_avy	100	"{""adv"": 75, ""bmm_avy"": 24, ""post"": 1}"	-334234	338030
+loss	अरजल	7	=	bmm_v	bmm_v	adj	0	{}	-257792	452678
+loss	कम	बहुत	गेलइ	adj	adj	adv	5	"{""adj"": 5}"	-97926	121005
+loss	कूद	से	गेला	bmm_v	bmm_v	n	0	{}	183418	-40960
+loss	खरच	कउची	करो	n	n	bmm_v	4	"{""bmm_v"": 1, ""n"": 3}"	-337716	872410
+loss	गरम	अ॰क्रि॰	होना	adj	adj	n	8	"{""adj"": 6, ""n"": 2}"	60134	387312
+loss	गरम	स॰क्रि॰	करना	adj	adj	n	8	"{""adj"": 6, ""n"": 2}"	60134	395577
+loss	चीनी	=	जिनगी	n	n	adj	1	"{""n"": 1}"	-377214	488832
+loss	चुनाव	;	एम॰पी॰	n	n	bmm_v	1	"{""n"": 1}"	144024	-11664
+loss	तब	लगइबइन	ला	adv	adv	bmm_avy	24	"{""adv"": 13, ""bmm_avy"": 11}"	-129714	209596
+loss	पक्का	इ	बुझी	adj	adj	n	4	"{""adj"": 2, ""n"": 2}"	54976	-15122
+loss	बाद	के	वैदजी	adv	adv	post	10	"{""adv"": 6, ""post"": 4}"	99914	120043
+loss	भर	आँख	आएल	bmm_v	bmm_v	adj	27	"{""adj"": 7, ""adv"": 5, ""bmm_v"": 15}"	49740	0
+loss	लदल	से	नरेश	bmm_v	bmm_v	adj	5	"{""adj"": 2, ""bmm_v"": 3}"	-376404	442162
+loss	लिपटल	में	!	bmm_v	bmm_v	adj	1	"{""bmm_v"": 1}"	-296811	297084
+loss	हल्का	बोझ	करे	adj	adj	n	2	"{""adj"": 2}"	-33350	36615

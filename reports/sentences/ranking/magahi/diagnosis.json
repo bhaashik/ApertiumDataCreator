@@ -1,0 +1,162 @@
+{
+  "coverage": {
+    "absent": 162,
+    "conflict": 39,
+    "eligible": 1432,
+    "multiple_pos": 2101,
+    "unmapped": 468
+  },
+  "frozen_test": {
+    "support": {
+      "1–4": {
+        "gain": 4,
+        "loss": 13,
+        "same_accuracy": 68
+      },
+      "50+": {
+        "gain": 1,
+        "loss": 1,
+        "same_accuracy": 1134
+      },
+      "5–49": {
+        "gain": 8,
+        "loss": 12,
+        "same_accuracy": 186
+      },
+      "unseen": {
+        "gain": 4,
+        "loss": 4,
+        "same_accuracy": 14
+      }
+    },
+    "transitions": {
+      "adj / adv": {
+        "gain": 2,
+        "loss": 4
+      },
+      "adj / bmm_avy": {
+        "gain": 1,
+        "loss": 3
+      },
+      "adj / bmm_v": {
+        "gain": 3,
+        "loss": 6
+      },
+      "adj / n": {
+        "gain": 1,
+        "loss": 2
+      },
+      "adj / post": {
+        "loss": 1
+      },
+      "adv / bmm_avy": {
+        "gain": 1,
+        "loss": 1
+      },
+      "adv / bmm_v": {
+        "gain": 1
+      },
+      "adv / post": {
+        "gain": 1,
+        "loss": 6
+      },
+      "bmm_avy / prn": {
+        "loss": 1
+      },
+      "bmm_v / n": {
+        "gain": 7,
+        "loss": 6
+      }
+    }
+  },
+  "models": {
+    "full": {
+      "baseline_correct": 1386,
+      "context_correct": 1385,
+      "improved": 20,
+      "regressed": 21,
+      "tied": 0
+    },
+    "no_endings": {
+      "baseline_correct": 1386,
+      "context_correct": 1380,
+      "improved": 17,
+      "regressed": 23,
+      "tied": 0
+    },
+    "no_pairs": {
+      "baseline_correct": 1386,
+      "context_correct": 1386,
+      "improved": 18,
+      "regressed": 18,
+      "tied": 0
+    },
+    "word": {
+      "baseline_correct": 1386,
+      "context_correct": 1376,
+      "improved": 10,
+      "regressed": 20,
+      "tied": 0
+    },
+    "word_suffix": {
+      "baseline_correct": 1386,
+      "context_correct": 1376,
+      "improved": 9,
+      "regressed": 19,
+      "tied": 0
+    }
+  },
+  "support": {
+    "1–4": {
+      "gain": 2,
+      "loss": 6,
+      "same_accuracy": 61
+    },
+    "50+": {
+      "loss": 3,
+      "same_accuracy": 1118
+    },
+    "5–49": {
+      "gain": 10,
+      "loss": 10,
+      "same_accuracy": 191
+    },
+    "unseen": {
+      "gain": 8,
+      "loss": 2,
+      "same_accuracy": 21
+    }
+  },
+  "transitions": {
+    "adj / adv": {
+      "gain": 1,
+      "loss": 1
+    },
+    "adj / bmm_avy": {
+      "gain": 2,
+      "loss": 2
+    },
+    "adj / bmm_v": {
+      "gain": 7,
+      "loss": 4
+    },
+    "adj / n": {
+      "gain": 3,
+      "loss": 6
+    },
+    "adj / prn": {
+      "gain": 2
+    },
+    "adv / bmm_avy": {
+      "loss": 4
+    },
+    "adv / post": {
+      "gain": 3,
+      "loss": 1
+    },
+    "bmm_v / n": {
+      "gain": 2,
+      "loss": 3
+    }
+  }
+}
