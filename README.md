@@ -1,5 +1,7 @@
 # Bhaashik Morphological Analysis API
 
+[Codex Cloud handoff and current research status](HANDOFF.md)
+
 A comprehensive Java API for morphological analysis and generation, with support for multiple Indic languages and output formats including Apertium monodix (for FST-based analysis/generation).
 
 ## Overview
