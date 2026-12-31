@@ -27,3 +27,7 @@ Examples are proposals pending review. The proposed `bmm_*` prefix distinguishes
 5. **Publish and switch consumers.** Deliver a notation guide, machine-readable crosswalk, extension registry, per-language before/after examples and migration report. Update the upstream comparison, candidate lookup, training labels, setup and CI together. Version the analysis format in datasets. Retain the legacy profile and inverse converter until downstream users migrate. Switch defaults only after the full comparison passes and linguistic reviewers approve conditional mappings.
 
 **First deliverable:** the inventory and proposed crosswalk, with a small three-language fixture set. Review direct case, noun person and verb classification before changing the production writer. No merge or regeneration is part of this planning step.
+
+## Consumer migration status
+
+The [versioned annotation pilot](../sentences/context/README.md) implements the dataset portion of step 5. Legacy output remains the default pending review of conditional mappings.

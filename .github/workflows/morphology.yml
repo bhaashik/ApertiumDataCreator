@@ -1,0 +1,47 @@
+name: BMM morphology
+on:
+  pull_request:
+    paths:
+      - 'tools/**'
+      - 'reports/**'
+      - 'input/**'
+      - 'output/**'
+      - '.github/workflows/morphology.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check notation and annotation formats
+        run: python3 -B -m unittest discover -s tools -p 'test_*.py'
+
+  compiled:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the six published dictionaries
+        run: git lfs pull --include='output/*-monodix.dix,output/hindi-extended/*-monodix.dix'
+      - name: Install lttoolbox
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y lttoolbox lttoolbox-dev
+      - name: Compile the published snapshots and verify candidate datasets
+        run: |
+          export LEGACY="$RUNNER_TEMP/legacy" EXTENDED="$RUNNER_TEMP/extended"
+          mkdir -p "$LEGACY" "$EXTENDED"
+          for lang in bhojpuri magahi maithili; do
+            for dir in lr rl; do
+              lt-comp "$dir" "output/$lang-monodix.dix" "$LEGACY/$lang.$dir.bin"
+              lt-comp "$dir" "output/hindi-extended/$lang-monodix.dix" "$EXTENDED/$lang.$dir.bin"
+            done
+          done
+          bash tools/verify_sentences.sh

@@ -21,3 +21,8 @@ for report in reports/sentences/recovery/{bhojpuri,magahi,maithili}-{unknown,spa
     cmp "$report" "$target/recovery/${report##*/}"
 done
 echo "Supplemental FST, span readings and unknown counts verified."
+python3 -B tools/annotation_data.py "$target" "$target/context"
+for file in manifest.json pilot.jsonl; do
+    cmp "reports/sentences/context/$file" "$target/context/$file"
+done
+echo "Versioned sentence partitions and annotation pilot verified."

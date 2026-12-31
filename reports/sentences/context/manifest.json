@@ -1,0 +1,93 @@
+{
+  "languages": {
+    "bhojpuri": {
+      "dev": {
+        "ambiguous": 10295,
+        "candidates": 39779,
+        "groups": 1164,
+        "sentences": 1395,
+        "tokens": 23981
+      },
+      "test": {
+        "ambiguous": 10288,
+        "candidates": 39316,
+        "groups": 1216,
+        "sentences": 2134,
+        "tokens": 24462
+      },
+      "train": {
+        "ambiguous": 80408,
+        "candidates": 307861,
+        "groups": 9625,
+        "sentences": 11730,
+        "tokens": 186230
+      }
+    },
+    "magahi": {
+      "dev": {
+        "ambiguous": 6233,
+        "candidates": 23693,
+        "groups": 786,
+        "sentences": 1419,
+        "tokens": 17113
+      },
+      "test": {
+        "ambiguous": 6465,
+        "candidates": 25823,
+        "groups": 795,
+        "sentences": 1322,
+        "tokens": 17813
+      },
+      "train": {
+        "ambiguous": 50491,
+        "candidates": 194486,
+        "groups": 6347,
+        "sentences": 12273,
+        "tokens": 143242
+      }
+    },
+    "maithili": {
+      "dev": {
+        "ambiguous": 8638,
+        "candidates": 46169,
+        "groups": 864,
+        "sentences": 1287,
+        "tokens": 20880
+      },
+      "test": {
+        "ambiguous": 7674,
+        "candidates": 39977,
+        "groups": 808,
+        "sentences": 1319,
+        "tokens": 18808
+      },
+      "train": {
+        "ambiguous": 73649,
+        "candidates": 386665,
+        "groups": 6786,
+        "sentences": 10455,
+        "tokens": 179889
+      }
+    }
+  },
+  "pilot": {
+    "bhojpuri": {
+      "features": 10,
+      "lemma": 10,
+      "pos": 10
+    },
+    "magahi": {
+      "features": 10,
+      "lemma": 10,
+      "pos": 10
+    },
+    "maithili": {
+      "features": 10,
+      "lemma": 10,
+      "pos": 10
+    }
+  },
+  "profile": "hindi-extended-v1",
+  "split": "sha256-mod10-8/1/1",
+  "version": "bmm-context-v1"
+}
